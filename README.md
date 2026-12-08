@@ -1,4 +1,4 @@
-# daBook — mathematical research archive
+# math — mathematical research archive
 
 A versioned catalogue of theorems, lemmas, conjectures, counterexamples, failed
 approaches, and proof gaps from the **daBook** mathematical research project.
