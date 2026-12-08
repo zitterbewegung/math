@@ -1,0 +1,83 @@
+Update and compile the current Computational Complexity Conference (CCC) manuscript on free-quandle expression equality. Make the edits in the manuscript itself. Deliver the revised PDF and a reproducible source ZIP. Use the mathematical claims below as a checklist to audit against the proofs before incorporating them.
+1. Locate the manuscript and source material
+Identify the current CCC manuscript, its main LaTeX entry point, its bibliography, and the build command. Use the conference designation and document metadata to distinguish it from the STOC, journal, and standalone research-note versions. If the editable CCC source cannot be identified, report exactly what is missing and ask for that source before modifying a different manuscript.
+Use these four files:
+• Exact size of comb-spine representatives in a free quandle — proof note
+  https://chatgpt.com/library?file_id=libfile_fde3_f-eba6e71bb83881918842f20692586918_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal
+• quandle_representative_bounds.zip — editable proof, full Python checker, and verification results
+  https://chatgpt.com/library?file_id=libfile_fde3_f-6baca9cd46f4819183331be7c6e26882_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal
+• Equality, letter lookup and cancellation in free-quandle spines — proof addendum
+  https://chatgpt.com/library?file_id=libfile_fde3_f-42b2b4bc4d7c8191bb5e5e75be59e99f_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal
+• quandle_spine_addendum.zip — editable LaTeX sections, full Python checkers, and verification results
+  https://chatgpt.com/library?file_id=libfile_fde3_f-d538795e04748191a10fd8f451b4cf88_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal
+The earlier project audit supplies the single-run spine grammar, its AC¹ comparison algorithm, the fixed-K indexed-descriptor result, and the marked-rank pointer construction:
+https://chatgpt.com/library?file_id=libfile_fde3_f-9e8c596f0a648191b2aa694f339b13d8_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal
+Use the archives’ LaTeX proofs and scripts when checking details. Preserve the current manuscript’s verified results, notation, anonymity settings, figures, and unrelated text. Where an existing claim conflicts with a checked proof, correct the claim and identify the change in the handoff.
+2. Frame the contribution around the question we actually investigated
+Given arbitrary explicit signed free-quandle trees S and T over the same generators, can we find explicit trees A and B in a tractable grammar such that A represents S, B represents T, and the known comparison algorithm applies to (A,B)? Allow the construction to inspect both inputs before choosing its representatives. Require polynomial total output size in the original input length.
+For the audited comb-spine grammar, the answer is negative. The proof gives an exact exponential size gap. At the same time, equality of two whole mixed right combs has a direct AC⁰ algorithm on indexed descriptors. Use this distinction to explain why a fast comparison algorithm for a structural class does not automatically give an efficient conversion into that class.
+Integrate this contribution with the existing paper. Do not replace the paper’s main subject with braid equality, knot recognition, or knot equivalence.
+3. Fix definitions and encodings before stating complexity results
+Define arbitrary signed trees, signed right combs with varying left generators (“mixed right combs”), single-run right combs, and left spines with such right operands. Give the grammar where it prevents ambiguity. Use the manuscript’s signed-operation convention consistently and explain its free-group realization. Under the convention in the notes, u ▷ᵉ v = v⁻ᵉ u vᵉ for e ∈ {−1,+1}.
+For the exact size theorem, count leaves in explicit, unshared trees. Explain the relation to node count and to prefix length over a fixed alphabet. Keep shared DAG or straight-line-program encodings separate.
+Distinguish these representations wherever the answer depends on them:
+• Indexed, ordered, end-padded operand descriptors.
+• Dense signed prefix strings with no internal blank tokens.
+• Valid node tables in which every child precedes its parent.
+• Valid node tables with arbitrary record numbering and a designated root.
+For node-table promises, specify that the trees are unshared, every record is reachable, and child order is given. Let K be the public maximum number of main-spine operands on EACH tree. State circuit uniformity and reduction type. In particular, distinguish constant-depth AC⁰ oracle reductions from AC⁰ many-one reductions.
+4. Add the exact representative-size theorem with both matching bounds
+For distinct generators a and b, define
+    H₀ = (b ▷ a) ▷ a,
+    Hₖ₊₁ = b ▷ Hₖ.
+For every k ≥ 0, prove all three assertions:
+• The minimum number of leaves in any unrestricted signed tree representing Hₖ is k + 3.
+• The minimum number of leaves in a signed left spine with arbitrary signed right-comb operands representing Hₖ is 2^(k+1) + 1.
+• The structured minimum is attained using only single-run operands. The exact minimum number of spine operands is 2^k + 1.
+Include the proof ingredients needed for exactness:
+(a) Compute the freely reduced word w₀ = a⁻²ba² and the recurrence wₖ₊₁ = wₖ⁻¹bwₖ. Prove that |wₖ| = 6·2^k − 1. Use the maximum spelling length of an r-leaf tree to prove unrestricted optimality.
+(b) Count adjacent letters in a reduced word with the same underlying generator. Prove that a signed right comb has count zero and bound the contribution from concatenation and cancellation. Explain why this yields an exponential lower bound.
+(c) For the sharp count, pass to the normalized conjugator of the head b. Prove that each signed operand contributes at most one surviving contiguous piece. Partition the normalized conjugator at repeated-generator adjacencies and count the edge singletons and interior triples. Give the matching construction using one- and two-leaf operands. Treat k = 0 explicitly.
+(d) State why seeing both inputs cannot improve the bound. Apply the result to an unequal pair such as (Hₖ,b) and to an equal pair with distinct syntax, such as (Hₖ,(Hₖ ▷ a) ◁ a). One side still requires an exponentially large representative. If space permits, give the concrete example that 23 unrestricted leaves require 2,097,153 structured leaves.
+The lower bound concerns representing each original element literally in the specified grammar. It leaves room for reductions using a common injective recoding, shared output, or multiple queries that preserve the equality decision. If the substitution example is included, state its positive scope: a fixed injective substitution with logspace-decodable literal blocks transfers an L comparison algorithm to pairs promised to lie in that same substitution image.
+5. Handle the four previously reported L subclasses carefully
+The four working descriptions are prefix-incomparable conjugators, a fixed number of arbitrarily deep operands, short extensions of prefix-minimal combs, and deep operands in a specified high logarithmic-width window.
+Check the original formal definitions if `structured-free-quandle-logspace.zip` or its source manuscript is available. For each subclass to which the lower bound is applied, verify the required containment and whether the promise restricts both sides or only one side of a comparison. If only the informal descriptions are available, state that the result is unconditional for the audited comb-spine grammar and conditional for the union of the four L promises. Keep any independently sourced L upper bounds already in the paper. Missing definitions are a source limitation, not a reason to reopen the research program.
+6. Add the positive whole-comb equality theorem
+Prove that equality of two whole signed mixed right combs belongs to uniform AC⁰ on indexed, ordered instruction lists.
+Show why initial operations whose left generator equals the seed may be removed. Prove that the represented value uniquely determines the seed and the remaining generator-sign instructions. Explain how the circuit compares the trimmed lists without expanding the represented group words. Cover generator-only inputs, both operation signs, and unequal effective lengths.
+State explicitly that one spine operation with a mixed right-comb operand is itself a mixed right comb. This resolves the K ≤ 1 case on indexed descriptors. Leave the wider mixed-operand problem at the strongest bound actually proved.
+7. Integrate the additional complexity results from the addendum
+Use one concise table in the main text. Put the longer proofs in the appendix or full version where the applicable CCC rules permit. Keep proof dependencies available for every claimed result.
+A. Mixed-comb lookup and longest common prefix
+• Arbitrary-offset signed-letter lookup on ordered mixed-comb descriptors is TC⁰-complete under constant-depth AC⁰ oracle reductions.
+• Explain the lower bound. A fixed merge level gives a two-query MOD₃ obstruction. Allowing the merge level to depend on input length lets one parallel batch of cap-one queries recover the Hamming weight, hence MAJORITY.
+• Explain the upper bound. Describe which raw positions disappear in free reduction, compute the surviving-position rank, and use threshold arithmetic and division to find the desired raw letter.
+• Extend the TC⁰ upper bound to longest-common-prefix queries whose cap is polynomial in the encoded input length. The arbitrary-offset lower bound already holds at cap one. A matching upper bound for an exponentially large cap remains open in this analysis.
+B. The cancellation-stack counterexample
+• For every nonempty interval [p,q) of a fixed depth-d single-run comb W, construct an explicit spine with O((d+1)²) leaves for which that interval is the sole surviving stack record.
+• Give the construction W = PMQ and the legal operand sequence spelling P⁻¹, W, Q⁻¹. Explain why P and Q decompose into O(d) whole lower-level factors, and why the surviving interval belongs to the original occurrence of W.
+• State exactly what fails: the proposed bound on the number of binary runs in local endpoints. Input-relative descriptions and other LogDCFL algorithms remain possible.
+• If reporting the experiment, specify that the depth-128 example with 64 one-runs uses 4,355 leaves on one spine. The named original `spine_eq.py` was unavailable to the audit; its checker reconstructed the sequential fold.
+C. Dependence on pointer representation
+For the audited single-run spine family, verify and state these bounds:
+• Ordered indexed descriptors, any fixed K: equality is in uniform AC⁰.
+• Topologically ordered node tables, fixed 1 ≤ K ≤ 4: equality is TC⁰-complete under constant-depth AC⁰ oracle reductions.
+• Topologically ordered node tables, each fixed K ≥ 5: equality is NC¹-complete under uniform AC⁰ many-one reductions.
+• Topologically ordered node tables, variable K: equality is L-hard under uniform AC⁰ many-one reductions and is in logspace-uniform AC¹.
+• Arbitrarily numbered valid node tables, each fixed K ≥ 1: equality is L-complete under uniform AC⁰ many-one reductions, already for one comb.
+Explain the cutoff at five. Give the bound on the number of internal edges crossing a cut, the partial-transformation argument for at most four tracks, and the width-five permutation construction. Verify that each hardness gadget yields a valid tree with all records reachable. Explain how arbitrary numbering permits a permutation path within one comb. If including the bounded-K dense-prefix upper bound, state the no-internal-padding assumption.
+8. State the remaining complexity questions precisely and briefly
+For an unbounded ordered list of single-run operands, retain the verified logspace-uniform AC¹ upper bound. State the reduction from the explicit F₂ word problem using right-depth-one trees. An NC¹ upper bound on ordered descriptors would put that word problem in NC¹. On topologically ordered tables with unbounded K, the L-hardness result gives a different implication: an NC¹ algorithm would give uniform NC¹ = L under the stated convention.
+The reverse reduction from ordered single-run spine equality to the ordinary F₂ word problem has not been proved here. The known reduction for free-group power words is relevant prior work. Membership in L or LogDCFL for the full ordered spine family remains unresolved in these notes. Unrestricted TREE-QEQ membership in L also remains unresolved. Keep the manuscript’s separately verified bounds for unrestricted trees and DAGs tied to their actual definitions and sources.
+9. Verify prior art, proofs, and computational evidence
+Perform a targeted primary-literature check before making novelty claims. Cover the free-quandle/free-group realization, known normal-form conversions, compressed free-group words and power words, free-group word-problem bounds, paperfolding words, uniform threshold division, modular circuit lower bounds, width-five branching programs, solvable finite monoids, directed-line order, and the published string-versus-pointer result for tree isomorphism. Cite the classical results where they enter the proofs. An unsuccessful search is insufficient to establish priority.
+Rerun `check_representatives.py`, `mixed_check.py`, `mixed_single_check.py`, `offset_check.py`, and `pointer_check.py` from the supplied archives. Compare their outputs with the archived JSON. Investigate any discrepancy before reporting a count. Label exhaustive finite checks, randomized checks, mathematical proofs, and proof-assistant verification separately. Preserve existing Lean material where applicable. Claim Lean verification only for statements actually formalized and checked.
+10. Finish the CCC revision and stop
+Update the abstract, introduction, contribution list, theorem statements, complexity table, appendix, bibliography, and conclusion as needed for consistency. Verify the current official CCC requirements for the intended submission year, including formatting, anonymity, page limits, appendix treatment, and any applicable disclosure rules. Preserve the manuscript’s required declarations. Keep author-identifying information out of an anonymous submission and check the compiled PDF metadata.
+Build the manuscript from its source. Check citations, theorem and figure references, table legibility, page limits, and the rendered PDF. If a claimed theorem has a proof defect, narrow or withhold the affected statement, preserve the independently supported results, and name the defect in the handoff.
+Return:
+• The revised compiled CCC PDF.
+• One ZIP containing the complete editable manuscript, bibliography, required local styles and figures, full verification scripts, result logs, and build instructions.
+• A short handoff identifying the CCC source used, the theorem statements added or corrected, the checks that passed, and any claim withheld with its specific reason.
+This is a manuscript revision with a stopping rule. Complete it when the supported results are accurately stated, proved, cited, checked, compiled, and packaged. Do not start a new attempt to settle unrestricted TREE-QEQ in L, general braid equality, knot equivalence, or exponential-cap mixed-comb LCP.

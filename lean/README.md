@@ -13,3 +13,7 @@ See `formalization.yaml`. Candidate formalization order:
 
 A formalization should pin Lean and Mathlib versions, record imports, contain
 no `sorry`, and pass kernel checking with audited axioms.
+
+## Quandle historical formalization inventory
+
+See [inventory](QUANDLE_INVENTORY_2026-12-04.md). No historical proof replay is claimed.

@@ -1,0 +1,39 @@
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,hyperref}
+\title{daBook: Research Family Overview}
+\date{November 30, 2026}
+\begin{document}
+\maketitle
+This is a source-limited archive of eight research families and forty indexed
+claims. Exact statements and proofs are in the two Markdown manuscripts;
+this overview introduces no additional theorems or novelty claims.
+\begin{enumerate}
+\item F001: projected Segre geometry and shifted-hyperbola identities.
+\item F002: convex geometry and marked witness correspondences.
+\item F003: Erd\H{o}s 1061 and fixed-ratio divisor classifications.
+\item F004: Erd\H{o}s 886 and short divisor windows.
+\item F005: Erd\H{o}s 1, historical attempts and missing lemmas.
+\item F006: ECDLP, elliptic energy and Coppersmith reductions.
+\item F007: M\"obius transformations, split quadrics and rational phases.
+\item F008: Ulam prime sequences.
+\end{enumerate}
+For $A\subseteq\mathbb F_p$, put $n=|A|$ and
+$r_m(K)=\#\{(a,b)\in A^2:(a-m)(b-m)=K\}$.
+The F001 manuscript proves
+\[
+\sum_{m,K\in\mathbb F_p} r_m(K)^2
+=n^4-E_+(A)+p(2n^2-n).
+\]
+Ordered-pair multiplicities differ from distinct projected-point counts.
+The unrestricted cubic estimate $\sum r_m(K)^3\ll n^4+n^6/p$ is false:
+a singleton gives left side $p$. No replacement bound is claimed.
+For a convex polygon, F002 proves bisector arc intersection, a separated-gap
+injection, and its finite-cycle counting consequence. The global closure
+claims remain unverified.
+
+There are no checked Lean proofs. Missing transcripts, definitions and
+computational certificates remain documented gaps. The August 14 central
+report is historical evidence and ends mid-sentence in Section 19.8.
+See \texttt{CONTENTS.md}, \texttt{STATUS.md} and \texttt{metadata/claims.json}.
+\end{document}

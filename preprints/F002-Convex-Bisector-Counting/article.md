@@ -70,8 +70,8 @@ one bisector intersection on each boundary arc.
 Let `A_1,...,A_t` be nonempty finite subsets of connected boundary
 gaps `G_1,...,G_t`. Interpret subscripts modulo `t`. For each `i`
 fix a point `s_i∈∂P` such that `G_i` avoids `{s_i}∪G_{i+1}`;
-assume every `q∈A_{i+1}` differs from `s_i`. Suppose every
-`p∈A_i` has at least `k_i≥1` distinct `q∈A_{i+1}` obeying
+assume every `q∈A_{i+1}` differs from `s_i`. Fix positive integers
+`k_i≥1`. Suppose every `p∈A_i` has at least `k_i` distinct `q∈A_{i+1}` obeying
 
 \[
 |p-q|=|p-s_i|.

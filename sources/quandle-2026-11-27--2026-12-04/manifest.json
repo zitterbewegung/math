@@ -1,0 +1,1360 @@
+{
+  "date_range": [
+    "2026-11-27",
+    "2026-12-04"
+  ],
+  "source_count": 133,
+  "published_original_count": 117,
+  "files": [
+    {
+      "archive_path": "quandle-week-originals/CLAUDE_QUANDLE_MANUSCRIPT_HANDOFF.md",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/CLAUDE_QUANDLE_MANUSCRIPT_HANDOFF.md",
+      "sha256": "8e1ebfbdf706b11a173568a15db251d4939a34c9cde7b343d1733bfb2364d68a",
+      "size_bytes": 16681,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/CLAUDE_TREE_QEQ_RESOLUTION_PROMPT.md",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/CLAUDE_TREE_QEQ_RESOLUTION_PROMPT.md",
+      "sha256": "ec005e2abaeea5a75c14e91203531ba8f3224de9114bf8830c8dd3b6f92b5759",
+      "size_bytes": 28998,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/CLAUDE_TYPED_BRAID_CIRCUITS_PROMPT.md",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/CLAUDE_TYPED_BRAID_CIRCUITS_PROMPT.md",
+      "sha256": "740256aa376db9db86c0acad58eb1b60a7b10f514f57b866398d93430c5a277e",
+      "size_bytes": 13503,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/Displacement.lean",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/Displacement.lean",
+      "sha256": "d7a2fe050082a32687f29bf1eb1d24bfc65297ffa3a44ec0412874446e190f43",
+      "size_bytes": 1132,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/From braid twists to three-component links.png",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/From braid twists to three-component links.png",
+      "sha256": "0d37c89666641bfe625f41d36c3e861b4dd4d510b88001898129c6cd5ffc7ab8",
+      "size_bytes": 1467482,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/HANDOFF_SEP_4.md",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/HANDOFF_SEP_4.md",
+      "sha256": "2564c85161d47b64182712f20fec3aed8298f6074f96589d7b4b6b3f45547ec2",
+      "size_bytes": 9258,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/Orbit.lean",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/Orbit.lean",
+      "sha256": "d78aa115bd57ae8199ca47cee583fe5e5242150d1b71d0ed8b3b413f82f892cc",
+      "size_bytes": 1109,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/Pasted text(1).txt",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/Pasted text(1).txt",
+      "sha256": "23e3ae719e1ceb7d43abcc96643d2ba44919ff3cae4b41bf1e927dc69fd8ce0b",
+      "size_bytes": 22111,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/Pasted text(2).txt",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/Pasted text(2).txt",
+      "sha256": "23e3ae719e1ceb7d43abcc96643d2ba44919ff3cae4b41bf1e927dc69fd8ce0b",
+      "size_bytes": 22111,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/Pasted text(3).txt",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/Pasted text(3).txt",
+      "sha256": "b8feea47da86ba47167a2e92eb359561f665f7b5264139196ba2d8d3b9ecdb4b",
+      "size_bytes": 16908,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/Pasted text(4).txt",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/Pasted text(4).txt",
+      "sha256": "ca46ef0fd7beb761ac0f0a594b7b0c35b4a435a2d17c923c5da055319d8f2d28",
+      "size_bytes": 23542,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/Pasted text(5).txt",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/Pasted text(5).txt",
+      "sha256": "1b728af40e7acd0b4c5b8deb7ce9d33427cb9e47372ba030ded236ead5cbd8dc",
+      "size_bytes": 16309,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/Pasted text.txt",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/Pasted text.txt",
+      "sha256": "685a8f53c56836f2ebb34b14bfbea616b0351e59b9a7befd83518b077fb7f9f7",
+      "size_bytes": 18183,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/Quandle equality: trees versus DAGs.png",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/Quandle equality: trees versus DAGs.png",
+      "sha256": "83b3b8db2f844d5de850e70511730d2f75d7ffb8f0b82a4bcbbd6762a764e935",
+      "size_bytes": 1364048,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/Quandle link outcomes diagram.png",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/Quandle link outcomes diagram.png",
+      "sha256": "c01edc58c01eee6e4e226d213365b4618f4f8e279e6887d44a941c526cac47de",
+      "size_bytes": 1487008,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/README(20261203-210910).md",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/README(20261203-210910).md",
+      "sha256": "924762a67908a6683c08199023e4bbe00fdfe1ea94cfab777b4e230986dafaa2",
+      "size_bytes": 508,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/README(20261203-210914).md",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/README(20261203-210914).md",
+      "sha256": "924762a67908a6683c08199023e4bbe00fdfe1ea94cfab777b4e230986dafaa2",
+      "size_bytes": 508,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/REPORT.md",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/REPORT.md",
+      "sha256": "f1cfd8f6338616d34668976bafe1c3601c75ebf28c81d845541c6767eaad78cc",
+      "size_bytes": 2194,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/Transformer-style braided architecture diagram.png",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/Transformer-style braided architecture diagram.png",
+      "sha256": "fb3debec0ef9db5eb21ed192a98d9cd66538dc511203f9af1d645a9ed2c2c6f5",
+      "size_bytes": 1487912,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/Two braid closures in quandle R₃.png",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/Two braid closures in quandle R₃.png",
+      "sha256": "d9b9f6c96cde4394c12e8b0f751f75ffb5cffe188d7783c426504ffc05686485",
+      "size_bytes": 1501254,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/ac1-spine-audit.pdf",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/ac1-spine-audit.pdf",
+      "sha256": "70c72d5bd0a8e6ce5f198e6a2aeaaec23a64e378c4e06750d2e276edb2207b90",
+      "size_bytes": 224991,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/ac1-spine-audit.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/ac1-spine-audit.zip",
+      "sha256": "6c887556247362f505a75dd87485f968ad30162b100bbad70abcf61fbc39f5f4",
+      "size_bytes": 195624,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 7,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/alexander_ablation.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/alexander_ablation.zip",
+      "sha256": "4de7ea0483658876513eb235d799f382a76c8589fa86eddd981c0a252bbc6f7c",
+      "size_bytes": 31663,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 16,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/alexander_decider.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/alexander_decider.zip",
+      "sha256": "88b2c17f924d7773da40c0665c7ae23ade5a28afad69b33713e117089cc4de4c",
+      "size_bytes": 19700,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 19,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/boolean_braid_formalization.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/boolean_braid_formalization.zip",
+      "sha256": "e4a9cb298c94d1cc8fbd8c55be7b9c5c55c4a5b9597461784878086d573aa45f",
+      "size_bytes": 16137,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 10,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/braid-tree-qeq-research.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/braid-tree-qeq-research.zip",
+      "sha256": "f8e0c0b8ad2232cc1606120c9362405ff6bbbc37f5d1fd140ab2e49d921837b5",
+      "size_bytes": 161755,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 16,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/braid-tree-qeq.pdf",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/braid-tree-qeq.pdf",
+      "sha256": "31f80d10a4308985aa517aa74bddd4f6bda904303970eed6c819e9967cee4b24",
+      "size_bytes": 168776,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/braid_certificates.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/braid_certificates.zip",
+      "sha256": "c6e15b9cc76c1488304376767afb038ee48fad35e34bed016420d3b885c815ef",
+      "size_bytes": 6493,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 10,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/braid_decision_audit.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/braid_decision_audit.zip",
+      "sha256": "ce402b0502e1522026b82b87b5205a4d37c403a63a0cf756cf2025d9a5f43281",
+      "size_bytes": 132832,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 28,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/braid_research_note.pdf",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/braid_research_note.pdf",
+      "sha256": "2295241029f94fc1ad05d055e9fa4ca35ec4ed7589cf4a994ea2f55310c8eac6",
+      "size_bytes": 124902,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/ccc-revision-instructions.txt",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/ccc-revision-instructions.txt",
+      "sha256": "99e2dc7253eef9e4f32084dc52cdccbc373c82f8891cdc077c267af90eae6fcf",
+      "size_bytes": 15413,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/ccc-spine-revision.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/ccc-spine-revision.zip",
+      "sha256": "9bdd1a758acfdd2174bf3f3f48e8ca6711d268aabf32f40edb381eb13147b480",
+      "size_bytes": 137147,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 20,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/centralizer-cancellation-study.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/centralizer-cancellation-study.zip",
+      "sha256": "0f9b30eeac713466d5c572a1e15ba0c1ad6d3391a1a2e64ad47d9f78d19926cd",
+      "size_bytes": 327475,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 56,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/check.py",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/check.py",
+      "sha256": "75064fba4ad39806742c72121c18f1be96f57fd3e65b3b3ca8a0489cb3b1e8eb",
+      "size_bytes": 1395,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/comb_separation_proof.md",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/comb_separation_proof.md",
+      "sha256": "605878d78e01d5924331b06fbe18476d6b31d67dd8b80a25d4070383b287219c",
+      "size_bytes": 7707,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/example.pdf",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/example.pdf",
+      "sha256": "1e48861aef7e83ff7efab53cf6abfe8ffccb8f5a71d519e3f84cde71cefc4142",
+      "size_bytes": 187411,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/finite-quandle-classification.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/finite-quandle-classification.zip",
+      "sha256": "c7be95e7f3c54ed7bf6bb05bb37ec2de67a3db29a6cad7b1998e37dd568e5b00",
+      "size_bytes": 196835,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 10,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/finite_cover_paper.zip",
+      "preserved_path": null,
+      "sha256": "eb560b74a88dc6448c5c68cd51ceee25817c5b5c1f69ecd5b32bbb1563c12d50",
+      "size_bytes": 29133851,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 10,
+      "publication_review_flags": {
+        "author-identifiers": 2
+      },
+      "publication_status": "withheld: known privacy flags in prepared manifest"
+    },
+    {
+      "archive_path": "quandle-week-originals/finite_cover_paper_ai_revision.zip",
+      "preserved_path": null,
+      "sha256": "eb64ab7d344f6aae2c15d08869e79a2c429c906c8fe6672b71e503a45218d528",
+      "size_bytes": 28583995,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 11,
+      "publication_review_flags": {
+        "author-identifiers": 2
+      },
+      "publication_status": "withheld: known privacy flags in prepared manifest"
+    },
+    {
+      "archive_path": "quandle-week-originals/finite_cover_paper_anonymous.zip",
+      "preserved_path": null,
+      "sha256": "7228aa8bf8f9be42c331e6a1fc92e59b8bd054264f3dc60cca2e7990375ceb26",
+      "size_bytes": 28583107,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 11,
+      "publication_review_flags": {},
+      "publication_status": "withheld: bundled external census or catalogue material; rights not established"
+    },
+    {
+      "archive_path": "quandle-week-originals/finite_quandle_separation.md",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/finite_quandle_separation.md",
+      "sha256": "3265a94af4208dc1a9572938469a3f998c93d54705e51192d21f6b08862b8766",
+      "size_bytes": 6436,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/first_separating_degree(1).pdf",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/first_separating_degree(1).pdf",
+      "sha256": "0ddc80d4bfd6735e5f04223e8cfa9e14767aca923b08996413c6ec73f1848334",
+      "size_bytes": 461698,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/first_separating_degree(2).pdf",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/first_separating_degree(2).pdf",
+      "sha256": "089364955837a821949a140944608772e00f49b8371a96523bc4abaea6b0a381",
+      "size_bytes": 461698,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/first_separating_degree.pdf",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/first_separating_degree.pdf",
+      "sha256": "a3e319224f502d742b40801b6c7e872e11fea788750f7a8077852be450cc0143",
+      "size_bytes": 463951,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/first_separating_degree_anonymous.pdf",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/first_separating_degree_anonymous.pdf",
+      "sha256": "24cb0f8aa5f997a1f38d33e62fbb17b7352087375d8787c90f99e3a2ba68ada6",
+      "size_bytes": 460791,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/fixed-prime-modular-DAG-QEQ.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/fixed-prime-modular-DAG-QEQ.zip",
+      "sha256": "393d49e82226f3991b25e4aa2beb12c703f940b3289be698718caf06e42945ad",
+      "size_bytes": 183264,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 7,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/free_quandle_equality_paper(1).zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/free_quandle_equality_paper(1).zip",
+      "sha256": "6154c54f0b1b143143d006ef26b0c33c033fb7c279d2a459c1ac7f8b0178ddce",
+      "size_bytes": 1312442,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 106,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/free_quandle_equality_paper.zip",
+      "preserved_path": null,
+      "sha256": "86e239c86b21c668ac11f177209928b9ce9aec3ff4c305dd10583ebb4ae9982d",
+      "size_bytes": 761922,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 20,
+      "publication_review_flags": {
+        "author-identifiers": 2
+      },
+      "publication_status": "withheld: known privacy flags in prepared manifest"
+    },
+    {
+      "archive_path": "quandle-week-originals/free_quandle_equality_paper_ai_revision.zip",
+      "preserved_path": null,
+      "sha256": "0ea2d69d2854c76bf6a0327920aad0d79d2b5e916511ea431f5bf698639e24ac",
+      "size_bytes": 902722,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 21,
+      "publication_review_flags": {
+        "author-identifiers": 2
+      },
+      "publication_status": "withheld: known privacy flags in prepared manifest"
+    },
+    {
+      "archive_path": "quandle-week-originals/free_quandle_equality_paper_anonymous.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/free_quandle_equality_paper_anonymous.zip",
+      "sha256": "01ebee0715c9afc0d63c0b93f4223ab2aeb49782af2ad152cdbab27bc8206b02",
+      "size_bytes": 906919,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 23,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/garside_prefix_check.py",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/garside_prefix_check.py",
+      "sha256": "2bd26588093eea7a1b6ec3467528ce80ee19236ebe0c362cd2c11cf4b186c2be",
+      "size_bytes": 2679,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/garside_prefix_results.json",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/garside_prefix_results.json",
+      "sha256": "242b60745f378922790a43c57cc52efffd5f8b97680e516b5d760191b76439bb",
+      "size_bytes": 294,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/geometric_free_quandles.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/geometric_free_quandles.zip",
+      "sha256": "0f1c5c51a7e605179f3143856e7b94e3bed224c0a5f28a8c77e9c3e0260396bf",
+      "size_bytes": 19015,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 28,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/geometric_free_quandles_displacement.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/geometric_free_quandles_displacement.zip",
+      "sha256": "cd3f2b017b1a09fd39c5108f892ed27ad310af362031a362a974e60243598926",
+      "size_bytes": 19474,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 28,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/geometric_free_quandles_verification_update.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/geometric_free_quandles_verification_update.zip",
+      "sha256": "cdd924c6c2b7b09e5ea434c671adf50e88d177393f62f97705cb33c73669df0c",
+      "size_bytes": 18220,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 27,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/initialized_braid_theorem_audit.md",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/initialized_braid_theorem_audit.md",
+      "sha256": "0b55e5293906624f4ff9491ba0dfdc9094707d2fd75dafdd2c09dfa1acf7eb82",
+      "size_bytes": 13530,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/journal_build(1).md",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/journal_build(1).md",
+      "sha256": "e9d0b8b853c0b20e4d6bf9f85121adb627338b79c4f9c383760c5d58bc8709f2",
+      "size_bytes": 514,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/journal_build.md",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/journal_build.md",
+      "sha256": "e9d0b8b853c0b20e4d6bf9f85121adb627338b79c4f9c383760c5d58bc8709f2",
+      "size_bytes": 514,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/knot-comparison-compact.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/knot-comparison-compact.zip",
+      "sha256": "56b98df52d687da7693a2a460cec6369a9a9e93b9fe392713eec7b65c8fa0ea3",
+      "size_bytes": 89949,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 5,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/knot_blindspot_benchmark.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/knot_blindspot_benchmark.zip",
+      "sha256": "af1839c2c6ec43080931e96ce33d6bf614a10fe66accee962ae8cafea38fb96c",
+      "size_bytes": 15468,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 17,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/knot_certified_runtime_benchmark.zip",
+      "preserved_path": null,
+      "sha256": "21a6e1cc9a12f9f6aca6ce664348b94f4ce66513f4418ffd6567a96b656a0bc5",
+      "size_bytes": 168950,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 76,
+      "publication_review_flags": {},
+      "publication_status": "withheld: bundled external census or catalogue material; rights not established"
+    },
+    {
+      "archive_path": "quandle-week-originals/knot_counterexamples.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/knot_counterexamples.zip",
+      "sha256": "bed00418be867881770dd111c2395aaafe7984c09d98a61ea9d8a0d26f99c3b6",
+      "size_bytes": 2654,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 2,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/knot_cover_frontier_15.zip",
+      "preserved_path": null,
+      "sha256": "d9d140172cabfdd91c2be9e8abf671bb204d03ee9fe8d892f810aaeae940f792",
+      "size_bytes": 28686129,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 581,
+      "publication_review_flags": {
+        "absolute-user-path": 2
+      },
+      "publication_status": "withheld: known privacy flags in prepared manifest"
+    },
+    {
+      "archive_path": "quandle-week-originals/knot_decider.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/knot_decider.zip",
+      "sha256": "e1d055e1f0c49e1924556260986f84367becb450080db8497039e816857bbf6d",
+      "size_bytes": 8879,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 14,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/knot_equivalence_gap_closure.zip",
+      "preserved_path": null,
+      "sha256": "ffd7d71ee12b5f50cd404d861ced6dfd933164e6e597c9519eba118cb6f234ec",
+      "size_bytes": 790644,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 316,
+      "publication_review_flags": {},
+      "publication_status": "withheld: bundled external census or catalogue material; rights not established"
+    },
+    {
+      "archive_path": "quandle-week-originals/knot_invariant_interactive_proofs.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/knot_invariant_interactive_proofs.zip",
+      "sha256": "ddcde362932548b6eaf9e01768650efaedc9a410cf3d06b12f98caaa7ebcfbb6",
+      "size_bytes": 51322,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 26,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/knot_runtime_benchmark.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/knot_runtime_benchmark.zip",
+      "sha256": "ae4e7095f0cc8e9295df754f457b29fa65d818f2502782008619055ed54e0554",
+      "size_bytes": 13056,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 10,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/knot_runtime_survey.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/knot_runtime_survey.zip",
+      "sha256": "9b80f581fb616fa30806008da38c4eac4e89aa6be74615ad09eb9bc6718f11f3",
+      "size_bytes": 27924,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 23,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/knot_table_without_polynomials.zip",
+      "preserved_path": null,
+      "sha256": "3607c1013f89b7b8d06a884df8270187b55ac9ff6786ff12f296f4eac40802a2",
+      "size_bytes": 975488,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 344,
+      "publication_review_flags": {},
+      "publication_status": "withheld: bundled external census or catalogue material; rights not established"
+    },
+    {
+      "archive_path": "quandle-week-originals/knot_witness_explorer.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/knot_witness_explorer.zip",
+      "sha256": "982d8e7c673d0352922ad059763e10e443ea9dfcf80b448ec2fcf57ea6cb19fa",
+      "size_bytes": 17560,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 18,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/knottheory-audit.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/knottheory-audit.zip",
+      "sha256": "29655a8d20fb87df30e535634c4c5c4e2b0cb01f5cc27448512ea3c4e0f504ea",
+      "size_bytes": 60839,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 4,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/knottheory-minimum-crossings.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/knottheory-minimum-crossings.zip",
+      "sha256": "b88671c72c37bef6e6c4a1ad3482f0e12e98917c65c44eb58e1af20329d1cc42",
+      "size_bytes": 11114,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 5,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/knottheory-ordered-types.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/knottheory-ordered-types.zip",
+      "sha256": "24ef489df81c7d3bd3092ef8e67c7acb5cba0c71845d6b52864b1b174591bbd1",
+      "size_bytes": 9219,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 3,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/long_knot_qeq_investigation.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/long_knot_qeq_investigation.zip",
+      "sha256": "03f5a9fa3e1dd7da2ad55464f5f9942431e5c110a03e85ae511a236b18d15245",
+      "size_bytes": 18030,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 8,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/longitude_degree_followup.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/longitude_degree_followup.zip",
+      "sha256": "fd335198aa536a25c26b5f3b698630c6d3e61e70ce088bc8be1230e10eb663f4",
+      "size_bytes": 15112,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 4,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/longitude_witness_study.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/longitude_witness_study.zip",
+      "sha256": "5d0c854d0b6a9f5cf1d8d14f6a40a6e31e5bf38d026a431cff29e29af22476f2",
+      "size_bytes": 60876,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 3,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/main.tex",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/main.tex",
+      "sha256": "276f78e3569be3609d775b623da35909586ed8134bfca95f9a19cc7d915bc29d",
+      "size_bytes": 16047,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/make_quandle_braid.py",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/make_quandle_braid.py",
+      "sha256": "dbe18f4b153f0301379cb015246e5bbf28a3fdf1cdcac2d9386d3d27d02c166d",
+      "size_bytes": 95831,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/musick-lemma-3-3-counterexample.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/musick-lemma-3-3-counterexample.zip",
+      "sha256": "e76bff2c4b4154bcfa18cd0cc1596c2599c8d801649f74fd7423f4623d4969e4",
+      "size_bytes": 36720,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 37,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/novelty_assessment.md",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/novelty_assessment.md",
+      "sha256": "6c87e6e022f4f288386434b0620d045845633b877c0138a5e3291156b5ed6245",
+      "size_bytes": 696,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/one-switch-separation.pdf",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/one-switch-separation.pdf",
+      "sha256": "aaa6ff452ac415ef2ee1d72ba99bc07f1fdb0602a7d2d2ff516025199f1e2432",
+      "size_bytes": 325425,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/oriented_knot_equivalence_recovery.zip",
+      "preserved_path": null,
+      "sha256": "478834ac2bf1967f020cc5b74a93850526abb9ceb054d314ded2aab4c71d818f",
+      "size_bytes": 311902,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 152,
+      "publication_review_flags": {},
+      "publication_status": "withheld: bundled external census or catalogue material; rights not established"
+    },
+    {
+      "archive_path": "quandle-week-originals/practical_benchmark.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/practical_benchmark.zip",
+      "sha256": "7d00044c2b0286f798deaf2cd39ce142f76ff28764b863cc9a44ea60c25c332c",
+      "size_bytes": 3850,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 4,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/python.txt",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/python.txt",
+      "sha256": "e4cd92dd0150cb99e81b65388e6dbb4a0291778adb133c4f63ff1eca229d35db",
+      "size_bytes": 96,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/qeq_problem_definitions.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/qeq_problem_definitions.zip",
+      "sha256": "bb2d5792d85de52e831aecc79f016adb7169324dc77fecc9b7924334e6cb44c4",
+      "size_bytes": 198615,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 5,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/qeq_problem_definitions_corrected.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/qeq_problem_definitions_corrected.zip",
+      "sha256": "638168b06666a7b650f814c1659e0443a44b7e9cf422f6e49e160d593fac6a78",
+      "size_bytes": 153753,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 5,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/qeq_problem_definitions_final.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/qeq_problem_definitions_final.zip",
+      "sha256": "841122b4a4ec76d2d40049eda4e81d66c307bf06560146ed8bbff0d3d729aacd",
+      "size_bytes": 153985,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 5,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/qeq_problem_definitions_revised.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/qeq_problem_definitions_revised.zip",
+      "sha256": "e14beb1cb28ffd2b50b6f325f065531930aa45a6bbd3125b36bc19e22c0a247f",
+      "size_bytes": 155439,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 5,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/qeq_solver.py",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/qeq_solver.py",
+      "sha256": "d8b681684d55502f5d9853b6ee46e273188f048118bba8247843c84cd450f7a1",
+      "size_bytes": 2207,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/qmin_complexity_research_2026-11-27.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/qmin_complexity_research_2026-11-27.zip",
+      "sha256": "8c1ce63206000d4c9a5d91b1c857d8ef3d5779a98e902c4676afd41f14dafa6f",
+      "size_bytes": 90119,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 41,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/qmin_qeq_prior_art_audit.md",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/qmin_qeq_prior_art_audit.md",
+      "sha256": "cd35ef2664b9c75d1750c38f614d78559d7243a35fd847f9092a66ecc7363be8",
+      "size_bytes": 24198,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/qmin_qeq_round2_2026-11-27.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/qmin_qeq_round2_2026-11-27.zip",
+      "sha256": "f2387d81567498621b16afff239168543ba92cef1c3fb7a2184e905b5b91156c",
+      "size_bytes": 210583,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 93,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/qmin_qeq_round2_report.md",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/qmin_qeq_round2_report.md",
+      "sha256": "77342c9aea507b7172b8974bdaeb2b21ebd229fa1b0db0adfe83d8c8a68589da",
+      "size_bytes": 21418,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/quandle-braid-build-kit.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/quandle-braid-build-kit.zip",
+      "sha256": "8759e3980dc3d6cf41bd9072566dd4242f6e8c907eb9fcf7975c8cc34b884284",
+      "size_bytes": 833066,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 43,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/quandle-braid-lean-paper.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/quandle-braid-lean-paper.zip",
+      "sha256": "cfae2f607f2aa8e58655495fa2546afa90a11aef9acc5e42aefc5a4944f6f034",
+      "size_bytes": 768106,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 42,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/quandle-diagrams.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/quandle-diagrams.zip",
+      "sha256": "9227446bfd9065898a16e407b6d16ea1929144394cc133228b873013cb26d80e",
+      "size_bytes": 696688,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 11,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/quandle-folds-opus-prompt.md",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/quandle-folds-opus-prompt.md",
+      "sha256": "b4dc7b577ea4327d019ee31255d49caac6e8071d7b8561224fcf73eae3155d87",
+      "size_bytes": 4117,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/quandle-lean-formalization.zip",
+      "preserved_path": null,
+      "sha256": "97d8354ff8b6bb7c889597da0e5d320a42a0a24fac0ab735464e15a92ff8ade8",
+      "size_bytes": 97108,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 47,
+      "publication_review_flags": {
+        "author-identifiers": 1
+      },
+      "publication_status": "withheld: known privacy flags in prepared manifest"
+    },
+    {
+      "archive_path": "quandle-week-originals/quandle-paper-and-lean-revision.zip",
+      "preserved_path": null,
+      "sha256": "8c1f8b148f927672945b9f9d3ad2c907bcac24d96794d6dd92b7abb0a9d9da66",
+      "size_bytes": 929902,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 66,
+      "publication_review_flags": {
+        "author-identifiers": 3
+      },
+      "publication_status": "withheld: known privacy flags in prepared manifest"
+    },
+    {
+      "archive_path": "quandle-week-originals/quandle-two-regressions.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/quandle-two-regressions.zip",
+      "sha256": "d4f3744315e52ed85bebba1fdd7da91c09845a51594854d162c38b68ccc99f4a",
+      "size_bytes": 10496,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 8,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/quandle_equality_manuscript(1).pdf",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/quandle_equality_manuscript(1).pdf",
+      "sha256": "a872bc6194bf8ee46c66415e37b48ff662f973b855f2527747e2c338fd737705",
+      "size_bytes": 500001,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/quandle_equality_manuscript(2).pdf",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/quandle_equality_manuscript(2).pdf",
+      "sha256": "c52dbe1213300c56f0c9b04f6b4c7d8b61638a0ec30a68877ec77e364dbe27bd",
+      "size_bytes": 500001,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/quandle_equality_manuscript(3).pdf",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/quandle_equality_manuscript(3).pdf",
+      "sha256": "b4ca12a2665b36a7ed1d544acb62418a4ce094de0547e877b2e7aac7b42b312b",
+      "size_bytes": 641060,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/quandle_equality_manuscript.pdf",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/quandle_equality_manuscript.pdf",
+      "sha256": "06aba14a0c319dfd93392c4988be07f0e85a22506c2c623b9c291a007f6a04a2",
+      "size_bytes": 426868,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/quandle_equality_manuscript_anonymous.pdf",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/quandle_equality_manuscript_anonymous.pdf",
+      "sha256": "13dee1b5d5b38f1fc2971e15a2378a0d8f0b8b919891ee04343db5b90c416c20",
+      "size_bytes": 499623,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/quandle_equality_stoc_full_version(1).pdf",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/quandle_equality_stoc_full_version(1).pdf",
+      "sha256": "f6d871025ebf5d90b9c4e5004d9913df27813f26e7665652b0f5833fa7a4109c",
+      "size_bytes": 499980,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/quandle_equality_stoc_full_version(2).pdf",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/quandle_equality_stoc_full_version(2).pdf",
+      "sha256": "22229534cd80e09e64adefff67ec3efce06a66c2e689d493cfec9f5af59fbc7f",
+      "size_bytes": 499980,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/quandle_equality_stoc_full_version(3).pdf",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/quandle_equality_stoc_full_version(3).pdf",
+      "sha256": "b71d52c393a6fdb3e7694bf2f450cf0dcfd531b09f73d21dc8a5193f73955a30",
+      "size_bytes": 641259,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/quandle_equality_stoc_full_version.pdf",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/quandle_equality_stoc_full_version.pdf",
+      "sha256": "1048aacd46adeb5a2aff112b54e1765811c1ad957e021f500629ee5808c34c53",
+      "size_bytes": 426725,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/quandle_equality_stoc_full_version_anonymous.pdf",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/quandle_equality_stoc_full_version_anonymous.pdf",
+      "sha256": "051bcc8fc43724e53595e9cdf734475e64e77c8859ad5aecb708b6ced98897a3",
+      "size_bytes": 499602,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/quandle_knot_reductions.zip",
+      "preserved_path": null,
+      "sha256": "ea576cf6760398e4e9225cdb93a187596880eb86dfb28ee51df72ad8f44a4782",
+      "size_bytes": 214462,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 79,
+      "publication_review_flags": {
+        "absolute-user-path": 1
+      },
+      "publication_status": "withheld: known privacy flags in prepared manifest"
+    },
+    {
+      "archive_path": "quandle-week-originals/quandle_lambda_research_2026-11-27.zip",
+      "preserved_path": null,
+      "sha256": "cd9881d449659699f492513b20ee4b0923439c91f1001c5a8e37cd621b929ca3",
+      "size_bytes": 150930,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 46,
+      "publication_review_flags": {
+        "absolute-user-path": 1
+      },
+      "publication_status": "withheld: known privacy flags in prepared manifest"
+    },
+    {
+      "archive_path": "quandle-week-originals/quandle_representative_bounds.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/quandle_representative_bounds.zip",
+      "sha256": "dccbb1740fccd1b45abcbf41a1e828de5ab323ceab6fdfba135f55a38d44c6ab",
+      "size_bytes": 69229,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 4,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/quandle_spine_addendum.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/quandle_spine_addendum.zip",
+      "sha256": "80136da6e7d19500714a9d9d39e4c3c3fee177b9c862d0863f5ec2c4c90d8f3e",
+      "size_bytes": 129811,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 14,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/regina-knot-census-pilot.zip",
+      "preserved_path": null,
+      "sha256": "950a75bc5ee709237938638298690fa31672d688a49106b841f5f16161800a7e",
+      "size_bytes": 1839952,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 12,
+      "publication_review_flags": {},
+      "publication_status": "withheld: bundled external census or catalogue material; rights not established"
+    },
+    {
+      "archive_path": "quandle-week-originals/representative_bounds.pdf",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/representative_bounds.pdf",
+      "sha256": "9430812f97e4ed8575bd00fba98853fe42453fa9d03c12deb14f3d22471a756c",
+      "size_bytes": 93046,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/research_prompt.md",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/research_prompt.md",
+      "sha256": "bd2b5eae2bf19f2cdcfdc5e164b2211e1c20373f4069548a95dbf6d7c43cca6d",
+      "size_bytes": 1450,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/separation_checkpoint4.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/separation_checkpoint4.zip",
+      "sha256": "399ed63c27443cbde94f1da932cd846b96588c75cf3db7c043440688bc652145",
+      "size_bytes": 326874,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 25,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/spine-revision-preview.pdf",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/spine-revision-preview.pdf",
+      "sha256": "bb98fa2b2de4ee5de70378b1471c5302a09759b1c68f2918818341da313fabb2",
+      "size_bytes": 145532,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/spine_addendum.pdf",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/spine_addendum.pdf",
+      "sha256": "caa7d4573df79ccc69532486291bd24b4870cd804e8b119a3e8be56b289f0963",
+      "size_bytes": 147497,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/submission_checklist.md",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/submission_checklist.md",
+      "sha256": "0aa6f827fd6ed7888e60eff0c6635bebc4807153248db7e1aefb43b4a8c04f65",
+      "size_bytes": 736,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/theorem_audit.md",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/theorem_audit.md",
+      "sha256": "d36dc2afaf11d32d135796632793ce337bfc96a5b3bd9baa3da6c22dd30cc992",
+      "size_bytes": 1235,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/torus_swap_decider.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/torus_swap_decider.zip",
+      "sha256": "669a502ca7a9377ee4a86289a763da28f103537933b5493cde22a2e5a336dbac",
+      "size_bytes": 17267,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 19,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/tree-qeq-parity-investigation.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/tree-qeq-parity-investigation.zip",
+      "sha256": "49804c86aa0c9eece1788b3f2ff6e979f4d58cbfc5fb5209dc49daff8a36a8c7",
+      "size_bytes": 279901,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 36,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/tree_qeq.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/tree_qeq.zip",
+      "sha256": "7e415b30b50d0d73cd892cc3a4f77fc9195b4451daffb730627b5622cadab218",
+      "size_bytes": 2648,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 4,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/tree_qeq_representatives_prompt.md",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/tree_qeq_representatives_prompt.md",
+      "sha256": "42897a6554de6e3f3840490e200fea99d5f381976a0fb44934725c25079571cc",
+      "size_bytes": 4827,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/treeqeq_research.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/treeqeq_research.zip",
+      "sha256": "babd5bb29e43d6aba79d8849eb2eecca2dcd7ffabfe48f2b2ae6444f503c3c6f",
+      "size_bytes": 3613728,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 156,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/unknot_completeness_counterexample.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/unknot_completeness_counterexample.zip",
+      "sha256": "cf333f8b8fa1a035b9098b1ffebeba3295349f480a0bbeacbf01d274e5cbf895",
+      "size_bytes": 110522,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 53,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/unknot_endpoint_investigation.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/unknot_endpoint_investigation.zip",
+      "sha256": "a13bc04c0e30f54dbebf2620a2402132952e42ba508f0884630e4a31157d2dd7",
+      "size_bytes": 82104,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 30,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/unknot_recognition_audit.zip",
+      "preserved_path": null,
+      "sha256": "15d8935a8fdbe9e949515c5745ff055461d6462f86fe3eb2ee99b3ec4149137e",
+      "size_bytes": 40068,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 17,
+      "publication_review_flags": {
+        "absolute-user-path": 2
+      },
+      "publication_status": "withheld: known privacy flags in prepared manifest"
+    },
+    {
+      "archive_path": "quandle-week-originals/variable-prime-qeq.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/variable-prime-qeq.zip",
+      "sha256": "69c6dfd5f64f39ff379ecebf14d6be3f6447e9e6f3603309d7a1b43c8cbdd860",
+      "size_bytes": 286286,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 9,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/variable-prime.pdf",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/variable-prime.pdf",
+      "sha256": "cc6faa72d08a72be54dedb4cf0707de5ceaf51bdd4d9adf767f9a3fdaef39a4e",
+      "size_bytes": 319678,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": null,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    },
+    {
+      "archive_path": "quandle-week-originals/yang-baxter-parallel-audit.zip",
+      "preserved_path": "sources/quandle-2026-11-27--2026-12-04/originals/yang-baxter-parallel-audit.zip",
+      "sha256": "9bdd55d7905a1f4dfc6d8155e013babe318c448c15c9d69d117b09739ef9408b",
+      "size_bytes": 197148,
+      "origin": "ChatGPT Library, created within 2026-11-27 to 2026-12-04 UTC; original bytes",
+      "zip_members": 27,
+      "publication_review_flags": {},
+      "publication_status": "published: passed automatic source screening"
+    }
+  ]
+}

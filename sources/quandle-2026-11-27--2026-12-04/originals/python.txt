@@ -1,0 +1,1 @@
+375 elements; 140625 translation-length checks; 562500 orbit checks; partial conjugation passed

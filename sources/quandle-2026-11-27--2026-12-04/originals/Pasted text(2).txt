@@ -1,0 +1,705 @@
+# Research project: TREE-QEQ-assisted SAT solving for knot distinction
+
+## 1. Primary objective
+
+Develop, implement, and experimentally evaluate a knot distinction algorithm combining:
+
+- Free-quandle expression equality (TREE-QEQ).
+- Partially ordered constraint processing.
+- SAT/SMT solving.
+- Finite-quandle coloring invariants.
+- Compressed algebraic representations.
+- Independently verifiable knot-distinction certificates.
+
+Determine whether free-quandle equality and partially ordered constraint preprocessing can materially improve the computational efficiency of existing knot-coloring algorithms.
+
+The objective is to produce a defensible original research result, not merely another implementation of an established knot invariant.
+
+Do not assume that TREE-QEQ belongs to deterministic uniform NC². Treat that statement as a separate unresolved conjecture.
+
+## 2. Prior-art investigation
+
+Before implementing the algorithm, conduct a comprehensive prior-art search covering:
+
+- Computational complexity of free-quandle word problems.
+- Compressed word problems for free groups.
+- Artin representations and compressed braid combing.
+- Algorithms for computing quandle-coloring invariants.
+- SAT-based and SMT-based knot distinction.
+- Constraint satisfaction over finite quandles.
+- Algebraic constraint preprocessing.
+- Partially ordered constraint solving.
+- Congruence closure and equality saturation.
+- Symmetry breaking in quandle-coloring problems.
+- Treewidth-based algorithms for knot invariants.
+- Finite-quandle homomorphism counting.
+- Existing knot distinction certificates.
+
+Investigate relevant work by Joyce, Matveev, Fenn, Rourke, Dehornoy, and researchers working on compressed braid representations and computational knot theory.
+
+For each closely related publication, document:
+
+- Bibliographic information and DOI or stable URL.
+- Mathematical result.
+- Algorithm and computational complexity.
+- Relationship to the proposed algorithm.
+- Whether the proposed contribution is already known.
+- Remaining opportunities for novelty.
+
+Do not fabricate citations or claim novelty merely because an exact combination of terminology does not appear in the literature.
+
+If the proposed approach is already known, identify a stronger or genuinely different research direction before continuing.
+
+## 3. Mathematical foundations
+
+Use the quandle operations
+
+\[
+x\triangleright y,\qquad x\triangleleft y
+\]
+
+satisfying idempotence, invertibility, and self-distributivity.
+
+Represent the free quandle using its faithful embedding into the conjugation quandle of a free group:
+
+\[
+G(x_i)=x_i,
+\]
+
+\[
+G(s\triangleright t)=G(t)^{-1}G(s)G(t),
+\]
+
+\[
+G(s\triangleleft t)=G(t)G(s)G(t)^{-1}.
+\]
+
+Define TREE-QEQ as
+
+\[
+\operatorname{TREE\text{-}QEQ}(s,t)
+=
+[G(s)=G(t)].
+\]
+
+Verify the mathematical foundations against primary literature.
+
+Distinguish carefully between:
+
+1. Equality of unshared free-quandle expression trees.
+2. Equality of shared expression DAGs.
+3. Equality in a finitely presented knot quandle.
+4. Equality under a particular finite-quandle interpretation.
+5. Equivalence of braids.
+6. Equivalence of knot closures.
+
+Do not treat these as interchangeable decision problems.
+
+## 4. Knot-coloring formulation
+
+For a finite quandle \(X\) and an oriented knot diagram \(D\), introduce a variable for each arc.
+
+At each crossing, impose the appropriate relation
+
+\[
+x_{\mathrm{out}}
+=
+x_{\mathrm{in}}\triangleright x_{\mathrm{over}}
+\]
+
+or its inverse, depending on the crossing convention.
+
+Define the coloring invariant as
+
+\[
+C_X(K)
+=
+|\operatorname{Hom}(Q(K),X)|.
+\]
+
+Two knots are distinguished whenever
+
+\[
+C_X(K_1)\neq C_X(K_2).
+\]
+
+Also investigate the existence of nonconstant colorings as a simpler decision invariant.
+
+For braid representations, construct the free-quandle action using
+
+\[
+R(a,b)=(b,a\triangleright b),
+\]
+
+\[
+R^{-1}(a,b)=(b\triangleleft a,a).
+\]
+
+Introduce closure constraints by identifying the corresponding input and output strands.
+
+Verify invariance under Reidemeister moves and both Markov moves.
+
+## 5. Proposed algorithm
+
+Implement the following pipeline:
+
+```text
+Knot diagram or braid
+          |
+          v
+Quandle constraint extraction
+          |
+          v
+Expression tree / DAG construction
+          |
+          v
+TREE-QEQ equivalence detection
+          |
+          v
+Partially ordered constraint preprocessing
+          |
+          v
+Constraint propagation and symmetry breaking
+          |
+          v
+SAT / SMT / model counting
+          |
+          v
+Quandle-coloring invariant
+          |
+          v
+Knot-distinction certificate
+```
+
+Every preprocessing transformation must preserve the intended invariant.
+
+For decision problems, prove preservation of satisfiability.
+
+For counting problems, prove preservation of the number of solutions or provide a mathematically justified reconstruction procedure.
+
+Do not assume that equisatisfiability implies preservation of model counts.
+
+## 6. TREE-QEQ implementation
+
+Implement multiple equality backends.
+
+### Backend A: Explicit free-group reduction
+
+Expand expressions into free-group words and cancel adjacent inverse generators.
+
+Use this as a correctness reference for small instances.
+
+Enforce memory and expansion limits.
+
+### Backend B: Shared expression DAG
+
+Use hash-consing and structural sharing to avoid unnecessary expression duplication.
+
+Implement memoization, inverse-expression caching, and canonical structural identifiers.
+
+Structural equality alone must not be treated as complete free-quandle equality.
+
+### Backend C: Compressed free-group equality
+
+Investigate established compressed word algorithms for free groups and implement a justified practical backend using existing libraries wherever possible.
+
+Use straight-line programs or equivalent compressed representations.
+
+Do not claim polynomial complexity unless the implementation actually satisfies the assumptions of a proven polynomial-time algorithm.
+
+### Backend D: Magnus fingerprints
+
+Investigate characteristic-two truncated Magnus expansions:
+
+\[
+\mu(x_i)=1+X_i.
+\]
+
+Use noncommutative truncation to degree \(d\).
+
+A differing coefficient may certify inequality.
+
+Matching truncated expansions must not be treated as proof of equality.
+
+Use fingerprints as filters before exact equality checking.
+
+Benchmark the contribution of each backend independently.
+
+## 7. Partially ordered constraint preprocessing
+
+Develop a mathematically sound partial-order structure over expression dependencies and constraint transformations.
+
+Investigate at least the following:
+
+### A. Dependency partial order
+
+Construct a DAG in which an expression depends on its subexpressions.
+
+Use topological ordering to determine when expressions can be evaluated, compared, or simplified.
+
+For cyclic closure constraints, identify strongly connected components and construct the condensation DAG.
+
+Do not assume that the original knot constraint graph is acyclic.
+
+### B. Equivalence-class quotienting
+
+Use TREE-QEQ to merge universally equivalent expressions.
+
+Construct a quotient dependency structure.
+
+Handle any cycles introduced by quotienting correctly.
+
+### C. Domain propagation
+
+Represent possible colors of each variable as a finite set.
+
+Order domain assignments by componentwise inclusion.
+
+Implement monotone, sound domain-reduction operations.
+
+Investigate generalized arc consistency and fixed-point propagation.
+
+### D. Constraint subsumption
+
+Determine when one constraint is logically implied by others.
+
+Remove constraints only when redundancy is established.
+
+Do not infer logical implication merely from expression size, syntactic containment, or dependency order.
+
+### E. Symmetry reduction
+
+Investigate automorphisms of finite quandles.
+
+Use symmetry breaking to reduce redundant search where appropriate.
+
+For counting invariants, reconstruct the correct counts using orbit sizes or another rigorously justified method.
+
+### F. Structural decomposition
+
+Investigate:
+
+- Connected components.
+- Strongly connected components.
+- Separators.
+- Treewidth.
+- Variable elimination order.
+- Independent constraint regions.
+
+Determine whether these structures improve SAT solving or model counting.
+
+## 8. Existing Python libraries
+
+Use established Python libraries rather than implementing an entire SAT solver, graph library, or knot database from scratch.
+
+Investigate and use appropriate versions of:
+
+- `spherogram`: knot and link diagrams, braid representations, and knot tables.
+- `snappy`: knot complement and link-related functionality.
+- `regina`: computational topology and independent validation where supported.
+- `python-sat`: SAT solving through established solver backends.
+- `z3-solver`: SMT solving and independent constraint validation.
+- `networkx`: dependency graphs, strongly connected components, and structural analysis.
+- `sympy`: symbolic algebra and permutation-group operations.
+- `numpy`: finite-quandle operation tables and vectorized calculations.
+- `scipy`: statistical analysis.
+- `pandas`: experimental result processing.
+- `matplotlib`: publication-quality plots.
+- `pytest`: unit and integration testing.
+- `hypothesis`: property-based testing.
+- `psutil`: runtime and memory instrumentation.
+
+Investigate existing model-counting tools such as ApproxMC and exact model counters with Python interfaces.
+
+Verify current library APIs and platform compatibility before implementation.
+
+Use exact model counting for primary correctness comparisons. Approximate counting may be investigated separately with explicitly stated confidence guarantees.
+
+Support macOS ARM64 and Linux where practical.
+
+Provide a reproducible Python environment and dependency lockfile.
+
+## 9. Finite-quandle database
+
+Construct or import a collection of finite quandles, including:
+
+- Trivial quandles.
+- Dihedral quandles.
+- Alexander quandles.
+- Conjugation quandles of finite groups.
+- Connected finite quandles from established databases.
+
+Validate every operation table against the quandle axioms.
+
+Investigate established databases such as Rig and determine whether their data can be imported into Python.
+
+For each quandle, record:
+
+- Order.
+- Connectedness.
+- Faithfulness.
+- Automorphism group where feasible.
+- Construction or database identifier.
+- Source and provenance.
+
+Do not assume that dihedral or Alexander quandles alone provide sufficient distinguishing power.
+
+## 10. Experimental knot dataset
+
+Use established knot tables, including available Regina and Spherogram datasets.
+
+Include:
+
+- The unknot.
+- Trefoil.
+- Figure-eight knot.
+- Prime knots through at least ten crossings where feasible.
+- Higher-crossing knots.
+- Torus knots.
+- Composite knots.
+- Mirror pairs.
+- Mutant pairs.
+- Knots sharing Alexander or Jones polynomials.
+- Equivalent diagrams with different crossing counts.
+- Randomly transformed braid representations of the same knot.
+
+Include difficult examples where conventional quandle-coloring invariants are expensive to compute.
+
+Do not select only examples favorable to the proposed algorithm.
+
+Separate development and held-out evaluation datasets.
+
+## 11. Baselines and ablation studies
+
+Compare the following configurations:
+
+| Configuration | Method |
+|---|---|
+| B0 | Exhaustive finite-quandle coloring |
+| B1 | Direct SAT encoding |
+| B2 | Direct SMT encoding |
+| B3 | SAT with standard solver preprocessing |
+| B4 | SAT with conventional constraint propagation |
+| B5 | SAT with structural decomposition |
+| E1 | SAT with TREE-QEQ preprocessing |
+| E2 | SAT with partial-order preprocessing |
+| E3 | SAT with TREE-QEQ and partial-order preprocessing |
+| E4 | Full proposed algorithm with symmetry reduction and compressed equality |
+
+Ensure that all comparable configurations compute the same mathematical invariant.
+
+Use the same solver backend and solver settings for controlled preprocessing comparisons.
+
+Include preprocessing runtime in total end-to-end runtime.
+
+Compare both cold-start and repeated-query performance.
+
+Measure whether TREE-QEQ discovers useful equivalences beyond those already found by conventional simplification and solver preprocessing.
+
+## 12. Correctness verification
+
+Implement independent verification of:
+
+- Free-quandle identities.
+- Free-group word equality.
+- Crossing conventions.
+- Braid relations.
+- Reidemeister invariance.
+- Markov invariance.
+- Finite-quandle axioms.
+- Constraint preprocessing.
+- SAT encoding.
+- Model-count preservation.
+- Knot-distinction certificates.
+
+Use exhaustive enumeration for small instances.
+
+Use property-based testing to generate equivalent quandle expressions through randomly applied valid axioms.
+
+Generate adversarial examples involving:
+
+- Deeply nested expressions.
+- Exponentially expanding free-group words.
+- Nonidentical expressions with matching truncated Magnus expansions.
+- Cyclic dependencies.
+- Redundant constraints.
+- Knots not distinguished by the selected finite quandles.
+- Symmetry-breaking cases that would produce incorrect raw model counts.
+
+Every correctness failure must be investigated before experimental performance claims are made.
+
+## 13. Certificates
+
+Design independently verifiable certificates for knot distinction.
+
+A certificate should include:
+
+- Input knot diagrams.
+- Finite-quandle operation table.
+- Constraint encoding.
+- Preprocessing transformations.
+- Coloring counts or another justified invariant value.
+- Evidence supporting the claimed difference.
+
+A satisfying coloring is a certificate of existence, not a certificate of an exact coloring count.
+
+For exact count differences, investigate independently checkable counting evidence.
+
+For SAT-based distinction using existence versus nonexistence, investigate solver proof formats and independent proof checking.
+
+Distinguish clearly between:
+
+- Certificates of quandle equality.
+- Certificates of quandle inequality.
+- Certificates of nonconstant coloring.
+- Certificates of absence of nonconstant colorings.
+- Certificates of differing exact coloring counts.
+
+## 14. Computational complexity analysis
+
+Analyze complexity using the following parameters:
+
+- \(c\): number of crossings.
+- \(a\): number of arc variables.
+- \(b\): braid index.
+- \(n\): expression-tree size.
+- \(s\): compressed expression size.
+- \(q\): finite-quandle order.
+- \(w\): constraint graph treewidth.
+- \(d\): Magnus truncation degree.
+- \(r\): number of constraints.
+
+Derive bounds for each pipeline stage.
+
+Separate:
+
+- Worst-case sequential complexity.
+- Parallel complexity.
+- Parameterized complexity.
+- Memory complexity.
+- Output-sensitive complexity.
+- Empirical scaling.
+
+Investigate whether a conditional result can be proved:
+
+If TREE-QEQ belongs to uniform NC², under what representation and preprocessing assumptions does a useful portion of the knot-coloring pipeline also belong to NC²?
+
+Do not infer that SAT solving, model counting, knot equivalence, or unknot recognition belongs to NC² merely because TREE-QEQ does.
+
+Investigate whether a meaningful fixed-parameter tractability result can be established using quandle order, treewidth, braid index, or compressed expression size.
+
+## 15. Experimental measurements
+
+Record:
+
+- Total runtime.
+- Preprocessing runtime.
+- Solver runtime.
+- Peak memory.
+- Number of variables.
+- Number of constraints.
+- Number of SAT clauses.
+- Number of equality queries.
+- Number of proven equivalences.
+- Number of eliminated constraints.
+- Number of merged expressions.
+- Number of solver decisions.
+- Number of conflicts.
+- Number of propagations.
+- Number of distinguished knot pairs.
+- Timeout rate.
+- Certificate size.
+- Certificate verification runtime.
+
+Produce scaling plots against crossing number, quandle order, expression size, and treewidth.
+
+Report median and geometric-mean speedups, paired confidence intervals, and performance distributions.
+
+Account explicitly for timeouts and failed instances.
+
+## 16. Research success criteria
+
+Pre-register the following outcome categories before the main benchmark.
+
+### T0 — Incorrect construction
+
+A mathematical or implementation error prevents preservation of the invariant.
+
+### T1 — Correct but no improvement
+
+The algorithm is correct but provides no meaningful advantage over conventional baselines.
+
+### T2 — Scoped computational improvement
+
+The algorithm provides reproducible improvements on a clearly characterized class of knots or quandles.
+
+### T3 — General computational improvement
+
+The algorithm provides substantial end-to-end improvements across diverse held-out datasets.
+
+### T4 — New mathematical result
+
+The investigation establishes a previously unknown complexity bound, structural theorem, certificate result, or algorithmic reduction.
+
+### T5 — New knot-theoretic invariant
+
+The investigation establishes a genuinely new invariant with proven diagram independence and demonstrated distinguishing power.
+
+Do not classify an acceleration of an existing invariant as a new invariant.
+
+As an initial empirical target, investigate whether the proposed method achieves at least a 2× geometric-mean end-to-end speedup over the strongest comparable baseline on a predeclared held-out dataset.
+
+Treat this threshold as an experimental target, not an assumed result.
+
+## 17. Python project structure
+
+Create a complete installable Python project:
+
+```text
+quandle-knot-sat/
+├── pyproject.toml
+├── README.md
+├── requirements.lock
+├── src/
+│   └── quandle_knot_sat/
+│       ├── __init__.py
+│       ├── cli.py
+│       ├── expressions.py
+│       ├── free_group.py
+│       ├── tree_qeq.py
+│       ├── compressed_words.py
+│       ├── magnus.py
+│       ├── quandles.py
+│       ├── knot_import.py
+│       ├── braid_action.py
+│       ├── constraints.py
+│       ├── dependency_poset.py
+│       ├── preprocessing.py
+│       ├── propagation.py
+│       ├── symmetry.py
+│       ├── sat_backend.py
+│       ├── smt_backend.py
+│       ├── model_counting.py
+│       ├── invariants.py
+│       ├── certificates.py
+│       └── verification.py
+├── tests/
+├── benchmarks/
+├── datasets/
+├── results/
+├── scripts/
+├── docs/
+└── paper/
+```
+
+Modify this structure if justified by actual implementation requirements.
+
+Do not include empty placeholder modules or unimplemented algorithms presented as completed work.
+
+## 18. Command-line interface
+
+Provide working commands comparable to:
+
+```bash
+quandle-knot-sat validate-quandles
+
+quandle-knot-sat color 3_1 --quandle dihedral:3
+
+quandle-knot-sat distinguish 3_1 4_1 \
+    --quandle dihedral:3 \
+    --backend sat \
+    --preprocess tree-qeq,poset
+
+quandle-knot-sat benchmark \
+    --dataset prime-knots \
+    --max-crossings 10 \
+    --all-baselines
+
+quandle-knot-sat verify-certificate certificate.json
+
+quandle-knot-sat report --results results/
+```
+
+Include machine-readable JSON output and human-readable summaries.
+
+## 19. Execution plan
+
+Execute the research rather than only proposing it.
+
+Proceed in stages:
+
+1. Complete the prior-art investigation.
+2. Verify the mathematical foundations.
+3. Implement a minimal correct reference algorithm.
+4. Implement direct SAT and SMT baselines.
+5. Implement TREE-QEQ preprocessing.
+6. Implement partial-order preprocessing.
+7. Prove or verify preservation of the invariant.
+8. Execute exhaustive small-instance correctness tests.
+9. Execute pilot benchmarks.
+10. Investigate bottlenecks and failed hypotheses.
+11. Freeze the experimental protocol.
+12. Execute held-out benchmarks.
+13. Perform statistical analysis.
+14. Assess novelty and publication potential.
+15. Produce the complete reproducible research package.
+
+Use a modest initial computational budget suitable for a MacBook Pro with 48 GB unified memory.
+
+Make resource limits configurable.
+
+Avoid expensive exhaustive searches when a preliminary result already falsifies the relevant hypothesis.
+
+## 20. Stopping conditions
+
+Stop and report a terminal outcome when:
+
+- A mathematical obstruction invalidates the proposed approach.
+- The closest prior art already establishes the same contribution and no meaningful extension is found.
+- TREE-QEQ preprocessing provides no material benefit over strong baselines after the planned experiments.
+- A reproducible scoped or general improvement is established.
+- A new mathematical theorem is proved.
+- The computational budget is exhausted.
+
+Do not repeatedly modify the success criteria to obtain a positive result.
+
+## 21. Deliverables
+
+Produce:
+
+1. Complete Python source code.
+2. Reproducible installation instructions.
+3. Dependency lockfile.
+4. Mathematical foundations document.
+5. Prior-art report with verified citations.
+6. Correctness proofs and test results.
+7. Raw benchmark data.
+8. Statistical analysis.
+9. Publication-quality figures.
+10. Example knot-distinction certificates.
+11. Independent certificate verifier.
+12. Research findings and limitations.
+13. A potential paper suitable for an appropriate journal or conference, if justified by the results.
+14. A single ZIP archive containing the complete project.
+
+The paper should distinguish established results, original theorems, empirical findings, conjectures, and negative results.
+
+Do not limit publication consideration to any previously targeted venue.
+
+## 22. Final research question
+
+Determine whether TREE-QEQ provides a computationally meaningful advantage in knot theory when used as an algebraic preprocessing primitive for finite-quandle constraint solving.
+
+If it does, characterize precisely:
+
+- Why it works.
+- When it works.
+- When it fails.
+- Whether the advantage is asymptotic or empirical.
+- Whether it is genuinely different from existing techniques.
+- Which knot-theoretic problems benefit.
+- Whether the results support a publishable contribution.
+
+If the approach fails, identify the mathematical or computational reason and determine whether a stronger related construction is justified.
+
+Do not manufacture a positive research outcome.

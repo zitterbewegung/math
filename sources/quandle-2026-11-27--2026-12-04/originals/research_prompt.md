@@ -1,0 +1,7 @@
+# Research prompt
+
+For ordinary signed Artin words, determine whether the restriction to logarithmically many negative letters can be removed from deterministic-logspace testing of classical Garside positivity and left divisibility. Attack the conjecture from both directions. Check Krammer's exact basis and variable conventions, and look for a falsifier of any claimed one-pass summary. Distinguish deciding a prefix predicate, recovering a specified or bounded prefix, and writing the complete standard normal form. Locate the original open questions and check for subsequent prior art.
+
+Investigate the larger free-quandle question using the same standard of proof. Can tests of a specified endpoint on two marked braids be compiled, separately on each side, into polynomially many explicit TREE-QEQ comparisons of logarithmic-space type? Track fixed and variable index, preprocessing versus query evaluation, signed words versus compressed inputs, literal endpoint size versus decision data, and the effect of closure. Reject circular compilers that first decide the equality under study. Reuse existing semantic lower bounds without treating them as new.
+
+Check the positive results against an independently implemented Garside algorithm, exercise small signed words, include a repeatable counterexample search, and make any remaining gap mathematically specific. Deliver the proofs, full checker source, test results and prior-art references.

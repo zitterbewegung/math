@@ -75,6 +75,19 @@ class TestProjectedSegre(unittest.TestCase):
                     self.assertEqual((x-m)*(y-m) % p == 0,
                                      x == m or y == m)
 
+    def test_vertical_section_is_parameterized_parabola(self):
+        for p in (2, 3, 5, 7):
+            for c in range(p):
+                points = {(t, (c-t) % p, t*(c-t) % p) for t in range(p)}
+                direct = {(x, y, z) for x,y,z in product(range(p), repeat=3)
+                          if (x+y-c) % p == 0 and (z-x*y) % p == 0}
+                self.assertEqual(points, direct)
+                self.assertEqual({x for x,y,z in points}, set(range(p)))
+                if p > 2:
+                    # Three parameter values are noncollinear in the x,z plane.
+                    z0, z1, z2 = (t*(c-t) % p for t in (0,1,2))
+                    self.assertNotEqual((z2-z0-2*(z1-z0)) % p, 0)
+
 
 if __name__ == '__main__':
     unittest.main()

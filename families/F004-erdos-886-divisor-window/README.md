@@ -6,7 +6,7 @@
 
 - `WM-001` **OPEN_GAP:** The exponent range `0<epsilon<1/4`, where
   known `n^(1/4)`-scale results do not settle the problem.
-- `WM-002` **EXTERNAL_RESULT:** Erdős--Rosenfeld established a
+- `WM-002` **REPORTED_UNVERIFIED:** Erdős--Rosenfeld established a
   `1+C^2`-type upper bound for divisors in a `Cn^(1/4)` window; in
   particular this covers `epsilon≥1/4`. This is not a daBook proof.
 - `WM-003` **OPEN_GAP:** The proposed *sieve-lcm antichain theorem for

@@ -1,0 +1,20 @@
+[
+  {
+    "strands": 3,
+    "words": 300,
+    "prefix_checks": 1800,
+    "positive_cases": 48
+  },
+  {
+    "strands": 4,
+    "words": 300,
+    "prefix_checks": 1800,
+    "positive_cases": 16
+  },
+  {
+    "strands": 5,
+    "words": 300,
+    "prefix_checks": 1800,
+    "positive_cases": 22
+  }
+]

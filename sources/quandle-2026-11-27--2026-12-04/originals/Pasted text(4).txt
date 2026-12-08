@@ -1,0 +1,770 @@
+# Research Investigation: Knot Equivalence Through Subset Decomposition and TREE-QEQ
+
+## 1. Primary objective
+
+Develop a mathematical construction that leverages existing complexity results for free-quandle expression equality (TREE-QEQ) to solve or improve knot equivalence, braid equivalence, and related computational topology problems.
+
+The principal idea is to decompose two knots or their braid representations into subsets of algebraic data, compare those subsets using TREE-QEQ, and combine the results into an exact equivalence decision.
+
+Investigate whether this construction can exploit the existing L, NC¹, AC⁰, AC¹, LogDCFL, and P results for free-quandle expression equality.
+
+Do not assume that knot equivalence reduces to TREE-QEQ. Establish the reduction rigorously or determine its precise limitations.
+
+The objective is actual mathematical discovery, not a research proposal.
+
+## 2. Recover existing research
+
+Read the available research archives and manuscripts, including:
+
+- `structured-free-quandle-logspace.zip`
+- `onefork_audit.zip`
+- `ac1-spine-audit.zip`
+- `onefork_checkpoint.zip`
+- `routes_checkpoint.zip`
+- `separation_checkpoint4.zip`
+- Existing link-determinant and crossing-number manuscripts.
+- Existing finite-quandle complexity classifications.
+- Existing fundamental-quandle research.
+- Existing Lean formalizations.
+
+Recover the precise statements, proofs, input encodings, and structural promises.
+
+The reported baseline includes:
+
+- Unrestricted free TREE-QEQ is NC¹-hard and in P.
+- Free DAG-QEQ is P-complete.
+- Logarithmic-right-depth TREE-QEQ is in L.
+- Mixed signed right-comb equality is in AC⁰ for ordered step-list representations.
+- Structured spines over single-run combs admit logspace-uniform AC¹ algorithms.
+- Fixed-spine prefix equality is in AC⁰.
+- Arbitrary pointer-table equality is reportedly L-complete even with one spine step.
+- Four additional substantial subclasses admit deterministic logspace algorithms despite exponentially long expanded group words.
+- The associated-link construction translates certain free-quandle equality instances into determinant-zero and unlink-recognition instances.
+- Certain recursively described associated links have exponentially large minimum crossing numbers.
+
+Treat reported results as requiring verification against their original proofs.
+
+Do not repeat completed investigations unless necessary to establish a new connection.
+
+## 3. Mathematical foundations
+
+Let \(FQ(X)\) denote the free quandle on generators
+
+\[
+X=\{x_1,\ldots,x_m\}.
+\]
+
+Use the faithful embedding into the free group \(F(X)\), with operations
+
+\[
+x\triangleright y=y^{-1}xy,
+\qquad
+x\triangleleft y=yxy^{-1}.
+\]
+
+For a braid \(\beta\in B_m\), consider its induced action on the free quandle.
+
+Under an appropriate convention, an elementary braid generator acts by
+
+\[
+\sigma_i:
+(x_i,x_{i+1})
+\longmapsto
+(x_{i+1},x_i\triangleright x_{i+1}).
+\]
+
+Derive and verify the inverse action and the braid relations.
+
+Represent the full braid action as
+
+\[
+\Phi_\beta=
+(t_{\beta,1},\ldots,t_{\beta,m}),
+\]
+
+where each coordinate is a free-quandle expression.
+
+Establish the precise relationship between:
+
+- Equality of free-quandle expressions.
+- Equality of induced quandle automorphisms.
+- Braid equality.
+- Braid conjugacy.
+- Markov equivalence.
+- Ambient isotopy of braid closures.
+- Isomorphism of fundamental knot quandles.
+
+Do not conflate these problems.
+
+## 4. Route A: Generator-subset decomposition
+
+For each nonempty subset
+
+\[
+S\subseteq X,
+\]
+
+and designated generator \(s_0\in S\), define
+
+\[
+\pi_{S,s_0}:FQ(X)\longrightarrow FQ(S)
+\]
+
+by
+
+\[
+\pi_{S,s_0}(x)=
+\begin{cases}
+x,&x\in S,\\
+s_0,&x\notin S.
+\end{cases}
+\]
+
+The universal property of free quandles gives
+
+\[
+u=v
+\implies
+\pi_{S,s_0}(u)=\pi_{S,s_0}(v).
+\]
+
+Investigate the converse for braid-induced expressions.
+
+Define the family of rank-\(r\) projections
+
+\[
+\mathcal P_r=
+\{\pi_{S,s_0}:|S|\leq r,\ s_0\in S\}.
+\]
+
+Determine whether
+
+\[
+\forall\pi\in\mathcal P_r,\quad
+\pi(u)=\pi(v)
+\]
+
+implies \(u=v\) for any of the following families:
+
+- Arbitrary free-quandle expressions.
+- Braid-induced coordinate expressions.
+- Positive braids.
+- Alternating braids.
+- Pure braids.
+- Closed three-braids.
+- Rational knots.
+- Torus knots.
+- Bounded-width braids.
+- Braids with restricted crossing patterns.
+
+Investigate fixed \(r\), logarithmically growing \(r\), and adaptive subset selection.
+
+If completeness fails, construct explicit counterexamples and infinite counterexample families.
+
+Investigate Brunnian braids, iterated commutators, and elements invisible under lower-rank projections as possible obstructions.
+
+Distinguish identifying generators from deleting braid strands. These operations are not generally equivalent.
+
+## 5. Route B: Generalized rank-two substitutions
+
+Use the known embedding
+
+\[
+\iota(x_i)=b^{-i}ab^i.
+\]
+
+Express this as a rank-two quandle term using repeated right operations by \(b\).
+
+Prove that the conjugates freely generate a free subgroup and that the induced quandle homomorphism is injective.
+
+Consequently,
+
+\[
+u=v
+\iff
+\iota(u)=\iota(v).
+\]
+
+Investigate:
+
+- Exact output tree size.
+- Logspace constructibility.
+- Uniformity of the reduction.
+- Right-depth growth.
+- Preservation of structured comb families.
+- Preservation of the four recently established logspace subclasses.
+- Whether different generator encodings yield smaller trees.
+- Whether balanced or variable-length substitutions improve the construction.
+
+The main question is not merely whether arbitrary-rank equality reduces to rank-two equality. That is already understood.
+
+The main question is whether the reduction preserves enough structure to exploit the stronger existing TREE-QEQ algorithms.
+
+## 6. Route C: Decompose braid actions into TREE-QEQ instances
+
+Braid actions naturally generate shared expression DAGs.
+
+Determine whether a braid action can instead be represented by a polynomial-size collection of explicit expression trees whose equality can be checked independently or combined efficiently.
+
+For a braid of length \(\ell\) on \(m\) strands, seek a construction of the form
+
+\[
+\beta=\gamma
+\iff
+\bigwedge_{j=1}^{N}
+\mathrm{TREE\text{-}QEQ}(u_j,v_j),
+\]
+
+or a more general Boolean combination, where:
+
+- \(N\) is polynomial in the input size.
+- Each tree has polynomial size.
+- The reduction is computable in logarithmic space or another explicitly justified complexity class.
+- The resulting trees belong to useful structural subclasses whenever possible.
+
+Investigate:
+
+- Divide-and-conquer decomposition of braid words.
+- Subsets of active strands.
+- Local crossing blocks.
+- Dependency graphs.
+- Tree contraction.
+- Balanced braid composition.
+- Shared subexpression elimination.
+- Boundary-state summaries.
+- Compressed conjugator descriptions.
+- Recursive separator constructions.
+- Adaptive TREE-QEQ oracle queries.
+
+Do not silently unfold exponentially large expression DAGs.
+
+For every construction, account for the total size of all generated trees, not merely the number of queries.
+
+Determine whether the resulting reduction is many-one, nonadaptive truth-table, or adaptive Turing.
+
+Analyze the complexity of combining the answers.
+
+## 7. Route D: Crossing-subset and braid-block iteration
+
+Investigate the original subset-iteration idea directly.
+
+Given two braids or knot diagrams, select subsets of:
+
+- Crossings.
+- Strands.
+- Arcs.
+- Braid generators.
+- Consecutive braid blocks.
+- Quandle generators.
+- Quandle relations.
+- Recursive construction nodes.
+
+Define precisely what algebraic object is associated with each subset.
+
+For each subset construction, determine:
+
+1. Whether equality of the full objects implies equality of the selected objects.
+2. Whether inequality of selected objects certifies inequality of the full objects.
+3. Whether the complete family of subset comparisons determines the full object.
+4. Whether the construction is compatible with braid relations.
+5. Whether the construction is compatible with Markov moves.
+6. Whether the resulting equality instances belong to TREE-QEQ subclasses.
+
+Do not assume that deleting arbitrary crossings preserves equivalence.
+
+Investigate whether subsets should instead be selected from an algebraic dependency structure that is invariant under the relevant transformations.
+
+Seek a decomposition that avoids enumerating all \(2^n\) subsets.
+
+## 8. Route E: Partial orders and monotonic pruning
+
+Construct a partially ordered family of subset comparisons.
+
+Investigate whether the following implication can be established for an appropriate construction:
+
+\[
+\text{failure at subset }S
+\implies
+\text{failure for every admissible extension of }S.
+\]
+
+If this holds, use it to prune entire branches of the search.
+
+Investigate:
+
+- Minimal distinguishing subsets.
+- Maximal indistinguishable subsets.
+- Antichains.
+- Closure operators.
+- Dependency propagation.
+- Constraint satisfaction.
+- SAT and SMT encodings.
+- Incremental equality solving.
+- Memoization of TREE-QEQ results.
+- Adaptive subset selection.
+
+Define a possible separation parameter
+
+\[
+d_{\mathrm{sub}}(u,v)
+=
+\min\{
+|S|:
+\exists s_0\in S,
+\pi_{S,s_0}(u)\ne\pi_{S,s_0}(v)
+\},
+\]
+
+with value infinity when no such subset exists.
+
+Determine whether this parameter has useful upper or lower bounds for braid-induced expressions.
+
+Investigate whether the parameter can grow with braid index or crossing number.
+
+Do not call it a knot invariant unless independence from braid presentation and Markov moves is proved.
+
+## 9. Route F: Braid conjugacy through TREE-QEQ
+
+Braid equality alone does not solve knot equivalence.
+
+Investigate whether braid conjugacy can be expressed using the induced quandle actions.
+
+For braids \(\beta,\gamma\in B_m\), conjugacy asks whether there exists \(\alpha\in B_m\) such that
+
+\[
+\alpha^{-1}\beta\alpha=\gamma.
+\]
+
+Under the faithful quandle action, this becomes an equation involving automorphisms of the free quandle.
+
+Investigate whether the unknown conjugating braid can be recovered through:
+
+- Subset comparisons.
+- Partial correspondences between generator images.
+- Quandle expression equations.
+- Centralizer computations.
+- Garside normal forms.
+- Canonical braid representatives.
+- Bounded conjugator searches.
+- Constraint solving.
+- Compressed word equations.
+
+Determine whether TREE-QEQ can serve as an efficient verification primitive inside an exact conjugacy algorithm.
+
+Compare against established braid conjugacy algorithms.
+
+Do not claim an improved complexity bound merely because the verification subroutine is efficient.
+
+## 10. Route G: Extend to knot equivalence
+
+Use Markov's theorem to investigate the relationship between braid closure equivalence and quandle expression equality.
+
+Two braid closures may be equivalent even when the braids are neither equal nor conjugate.
+
+Investigate both Markov moves:
+
+- Conjugation.
+- Stabilization and destabilization.
+
+Determine how each move changes the induced quandle expressions and closure relations.
+
+For a braid \(\beta\), the fundamental quandle of its closure has a presentation of the form
+
+\[
+Q(\widehat\beta)
+=
+\langle
+x_1,\ldots,x_m
+\mid
+x_i=t_{\beta,i},\ 1\leq i\leq m
+\rangle.
+\]
+
+Investigate whether this presentation can be compressed while retaining exact topological information.
+
+Explore:
+
+- Markov-invariant collections of TREE-QEQ instances.
+- Stable equivalence of quandle presentations.
+- Tietze transformations.
+- Canonical generating subsets.
+- Bounded stabilization for restricted knot families.
+- Presentation-independent algebraic summaries.
+- Peripheral structures.
+- Fundamental-group and fundamental-quandle isomorphism.
+
+Seek a theorem of the form
+
+\[
+K_1\simeq K_2
+\iff
+\mathcal C(K_1,K_2)
+\]
+
+where \(\mathcal C\) is an explicitly defined collection of TREE-QEQ tests and other justified computational operations.
+
+If the construction only detects inequivalence, state that limitation precisely.
+
+If it solves only braid equivalence, state that limitation precisely.
+
+Account for knot orientation, mirrors, and the precise completeness theorem for fundamental quandles.
+
+## 11. Route H: Reverse the existing associated-link construction
+
+Recover the established construction that associates a link to two free-quandle expressions.
+
+The reported construction has the form
+
+\[
+L_{s,t}
+=
+\widehat{\iota(G(s)G(t)^{-1})},
+\]
+
+with
+
+\[
+\iota(a)=\sigma_1^2,
+\qquad
+\iota(b)=\sigma_2^{-2}.
+\]
+
+The existing research reportedly establishes
+
+\[
+s=t
+\iff
+L_{s,t}\text{ is the three-component unlink},
+\]
+
+together with an exact determinant formula on this constructed family.
+
+Investigate the reverse direction.
+
+Can a given knot or link be transformed into one or more instances of this associated-link family while preserving the relevant equivalence question?
+
+Investigate:
+
+- Pure three-braid closures.
+- Closed three-braid links.
+- Brunnian links.
+- Links with vanishing pairwise linking numbers.
+- Rational links.
+- Satellite constructions.
+- Band sums.
+- Connected sums.
+- Single-component modifications of the associated links.
+
+Determine whether there is a topology-preserving transformation from general knot equivalence to equality of associated links or free-quandle expressions.
+
+If the reverse reduction fails, characterize exactly which links are representable by the existing construction.
+
+Investigate whether a generalized construction enlarges that family.
+
+Do not assume that joining components preserves the unlink-recognition equivalence.
+
+## 12. Route I: Compressed knot equivalence
+
+Define the compressed input model explicitly.
+
+Investigate knots and links represented by:
+
+- Binary-exponent braid words.
+- Braid straight-line programs.
+- Recursive braid expressions.
+- Quandle-generated braid expressions.
+- Compressed rational tangles.
+- Recursive satellite constructions.
+
+Measure complexity relative to compressed input size, not expanded crossing count.
+
+For each model, investigate:
+
+- Braid equality.
+- Braid conjugacy.
+- Knot equivalence.
+- Unknot recognition.
+- Link equivalence.
+- Fundamental-quandle equality.
+- Crossing-number computation.
+- Knot invariant evaluation.
+
+Determine which problems reduce to TREE-QEQ and which require DAG-QEQ.
+
+The existing crossing-number results demonstrate that certain small recursive descriptions can represent links with exponentially large minimum crossing numbers.
+
+Investigate whether exact equivalence of such objects can nevertheless be decided using polynomial-size TREE-QEQ instances.
+
+## 13. Start with mathematically tractable knot families
+
+Investigate all of the following, rather than choosing one without comparison.
+
+### Torus knots
+
+Use their arithmetic classification as a correctness benchmark.
+
+Determine whether a TREE-QEQ construction recovers the classification directly from compressed braid expressions.
+
+### Rational and two-bridge knots
+
+Investigate continued-fraction descriptions, rational tangle operations, and known equivalence classifications.
+
+Determine whether the associated expressions belong to comb-like TREE-QEQ families.
+
+### Closed three-braids
+
+Investigate the relationship between braid normal forms, free-group representations, SL₂ matrix representations, and existing closure classifications.
+
+### Alternating knots
+
+Investigate whether flype equivalence, Tait graphs, and reduced alternating diagrams permit a useful subset decomposition.
+
+### Brunnian links
+
+Investigate their role both as candidate applications and as counterexamples to low-rank subset completeness.
+
+### General knots
+
+Identify the exact obstacles preventing the restricted constructions from extending to arbitrary knots.
+
+For each family, compare against the strongest existing exact algorithm.
+
+## 14. Prior-art investigation
+
+Conduct a comprehensive primary-literature search before claiming novelty.
+
+Investigate:
+
+- Artin's faithful braid-group representation.
+- Joyce and Matveev on fundamental quandles.
+- Braid actions on free quandles.
+- Markov's theorem.
+- Braid conjugacy and Garside theory.
+- Closed three-braid classification.
+- Birman–Menasco results.
+- Rational and two-bridge knot equivalence.
+- Flype equivalence of alternating knots.
+- Brunnian braids and links.
+- Residual properties of braid groups.
+- Compressed braid word problems.
+- Compressed group conjugacy problems.
+- Straight-line-program representations of knots and braids.
+- Succinct computational topology.
+- Knot equivalence complexity.
+- Quandle isomorphism and presentation equivalence.
+- Subquandle invariants.
+- Reconstruction from sublinks and strand subsets.
+- Existing reductions between group word problems and topological decision problems.
+
+Maintain `PRIOR_ART.md`.
+
+For every proposed contribution, identify the closest established theorem and explain the precise mathematical difference.
+
+Do not claim novelty solely because a new problem name has been introduced.
+
+## 15. Computational experiments
+
+Implement an independent reference system in Python.
+
+Include:
+
+- Free-group word reduction.
+- Free-quandle expression evaluation.
+- Explicit TREE-QEQ.
+- Shared DAG-QEQ.
+- Braid actions on free quandles.
+- Rank-two substitutions.
+- Generator-subset projections.
+- Braid-block decomposition.
+- Partial-order pruning.
+- Compressed braid representations.
+
+Integrate existing TREE-QEQ implementations rather than replacing them unnecessarily.
+
+Use available knot datasets, including Regina or KnotInfo where appropriate.
+
+Test:
+
+- Known equivalent braids.
+- Known inequivalent braids.
+- Different braids with equivalent closures.
+- Markov stabilization examples.
+- Torus knots.
+- Rational knots.
+- Closed three-braids.
+- Alternating knots.
+- Brunnian examples.
+- Adversarial expressions.
+- Exponentially compressed braid words.
+
+Measure:
+
+- Number of TREE-QEQ queries.
+- Total generated tree size.
+- Maximum right depth.
+- Maximum comb depth.
+- Spine length.
+- Percentage of instances belonging to established L subclasses.
+- Percentage belonging to the audited AC¹ family.
+- Number of subsets explored.
+- Number of subsets pruned.
+- Runtime.
+- Peak memory.
+- False positives and false negatives for incomplete filters.
+
+Compare against existing exact braid and knot algorithms.
+
+Do not present agreement on a finite dataset as a proof of completeness.
+
+## 16. Complexity classification
+
+Maintain separate classifications for:
+
+| Problem | Input representation |
+|---|---|
+| Free-quandle equality | Explicit trees |
+| Free-quandle equality | Shared DAGs |
+| Braid equality | Explicit braid words |
+| Braid equality | Compressed braid words |
+| Braid conjugacy | Explicit braid words |
+| Braid conjugacy | Compressed braid words |
+| Knot equivalence | Explicit diagrams |
+| Knot equivalence | Compressed braid descriptions |
+| Link equivalence | Associated-link family |
+| Unknot recognition | Explicit and compressed inputs |
+
+For each established result, record:
+
+- Upper bound.
+- Lower bound.
+- Completeness result.
+- Reduction type.
+- Uniformity.
+- Structural restrictions.
+- Sequential runtime.
+- Auxiliary space.
+- Parallel circuit depth.
+- Compressed versus expanded input size.
+
+Investigate L, NC¹, LogDCFL, AC¹, NC², P, and other justified complexity classes without choosing a predetermined destination.
+
+Do not include speculative complexity-class collapse discussions in manuscript-ready material.
+
+## 17. Mandatory continuation protocol
+
+This investigation must not terminate merely because a direct reduction from knot equivalence to TREE-QEQ fails.
+
+When an approach fails:
+
+1. Identify the exact mathematical obstruction.
+2. Determine whether it applies to the specific construction or a broader family.
+3. Attempt a modified construction.
+4. Investigate the reverse reduction.
+5. Investigate restricted knot families.
+6. Execute the next viable approach.
+
+Do not end the session by recommending another approach that has not been attempted.
+
+Continue until one or more of the following outcomes is established:
+
+- An exact reduction from knot equivalence to TREE-QEQ for a substantial knot family.
+- An exact polynomial-size decomposition of braid equality into structured TREE-QEQ instances.
+- A new complexity classification for compressed knot or braid equivalence.
+- A complete subset-based equivalence theorem.
+- A provable parameterized algorithm using subset decomposition.
+- A rigorous obstruction to bounded-rank subset completeness.
+- A new reverse reduction involving the associated-link construction.
+- An independently useful theorem about compressed braid actions.
+- Documented exhaustion of available execution resources after multiple distinct approaches have been executed.
+
+Do not manufacture results to satisfy these stopping conditions.
+
+A known result reproduced under new terminology is not sufficient.
+
+## 18. Formal verification
+
+Formalize the completed algebraic constructions in Lean where feasible.
+
+Prioritize:
+
+- Free-quandle substitution correctness.
+- Injectivity of rank-two embeddings.
+- Subset-projection soundness.
+- Braid action identities.
+- Braid relation preservation.
+- Monotonic pruning.
+- Counterexamples to subset completeness.
+- Decomposition correctness.
+- Reduction-size bounds.
+- Associated-link algebraic identities.
+
+Distinguish machine-checked algebraic lemmas from machine-checked topological and complexity theorems.
+
+Run clean builds without `sorry`, `admit`, or unreported axioms.
+
+## 19. Research management
+
+Update the existing research ledger instead of starting another disconnected research project.
+
+Maintain:
+
+- `RESEARCH_LEDGER.md`
+- `COMPLEXITY_TABLE.md`
+- `PRIOR_ART.md`
+- `FAILED_APPROACHES.md`
+- `SUBSET_DECOMPOSITION.md`
+- `KNOT_EQUIVALENCE_REDUCTIONS.md`
+- `COUNTEREXAMPLES.md`
+- `EXPERIMENTS.md`
+- `LEAN_STATUS.md`
+- `HANDOFF_LATEST.md`
+
+Preserve stable theorem identifiers.
+
+Record which results belong in the existing free-quandle complexity paper, link-determinant paper, or a possible new compressed knot-equivalence paper.
+
+Do not create an additional manuscript unless the new mathematical contributions justify it.
+
+## 20. Deliverables
+
+Produce a complete ZIP containing:
+
+- Manuscript-ready LaTeX.
+- Compiled PDF.
+- Complete mathematical proofs.
+- Full Python implementations.
+- Lean formalizations.
+- Verification logs.
+- Experimental datasets.
+- Benchmark results.
+- Counterexamples.
+- Prior-art assessment.
+- Updated complexity classifications.
+- Reproduction instructions.
+- A self-contained continuation handoff.
+
+Preserve existing valid code and proofs.
+
+## 21. Final report
+
+Lead with the strongest genuinely new mathematical result.
+
+Report each investigation in the following format:
+
+| Approach | Executed | New theorem or counterexample | Complexity | Limitations | Verification status |
+
+Explicitly answer:
+
+1. Can knot equivalence be decomposed into TREE-QEQ instances?
+2. For which knot families?
+3. Can generator or crossing subsets provide complete equivalence tests?
+4. Can the existing L and AC¹ algorithms be applied?
+5. Does the decomposition avoid exponential tree expansion?
+6. Can braid equality be extended to conjugacy and Markov equivalence?
+7. Can the existing associated-link construction be reversed?
+8. Does the resulting algorithm improve on established algorithms?
+9. Which mathematical results are genuinely novel?
+
+Begin the investigation now.
+
+The central objective is to use our existing TREE-QEQ results to obtain substantive new computational topology results, particularly for compressed knot equivalence, rather than treating TREE-QEQ as an isolated algebraic decision problem.

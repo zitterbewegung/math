@@ -173,14 +173,16 @@ Consider the affine surface `Σ={(x,y,z)∈F^3:z=xy}` and the projection
 For `K=0` it is the union of the two affine lines `x=m` and `y=m`.
 For `K≠0` the polynomial `(x-m)(y-m)-K` is irreducible in
 `F[x,y]` and defines an affine hyperbola. The preimage of a vertical
-target line `x+y=c` is an affine line.
+target line `x+y=c` is isomorphic to the affine line (an embedded parabola in the plane `x+y=c`).
 
 **Proof.** The nonvertical assertion is PS-002. For `K≠0`, after
 translation let `X=x-m`, `Y=y-m`. The polynomial `XY-K` is degree one
 in `X` over the domain `F[Y]`; a nontrivial factor independent of `X`
 would divide both `Y` and `K`, hence be a unit. Thus `XY-K` is
 irreducible. A vertical line preimage satisfies `x+y=c` with
-`z=xy` determined, an affine line. \(\square\)
+`z=x(c-x)` determined. The polynomial parameterization
+`t ↦ (t,c-t,t(c-t))` has inverse `(x,y,z) ↦ x`, so it is
+isomorphic to the affine line; it is not a straight line in `F^3`. \(\square\)
 
 ## Dependencies and research frontier
 
@@ -195,3 +197,6 @@ original divisor-sum problem Erdős #1061 remains conjectural.
 For general finite-field second moments see Murphy--Petridis,
 https://arxiv.org/abs/1601.03981. This article makes no novelty or
 precedence claim about the elementary specializations above.
+
+**Revision 2026-11-30:** PS-010 now distinguishes an affine-line isomorphism
+from an embedded straight line. The original wording is preserved in the source snapshot and Git history.

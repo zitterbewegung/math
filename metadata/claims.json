@@ -6,7 +6,28 @@
     "title": "Unordered-fiber injectivity",
     "file": "families/F001-projected-segre/README.md",
     "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
-    "proof": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md"
+    "proof": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "legacy_status": "PROVED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": [],
+    "dependency_note": "Local proof dependencies only; elementary background is in manuscript.",
+    "statement_ref": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "proof_location_note": "Theorem section PS-001",
+    "definitions_ref": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "limitations_ref": "families/F001-projected-segre/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Written proof inspected; no formal verification.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F001-projected-segre/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "PS-002",
@@ -15,7 +36,30 @@
     "title": "Exact line fibers with diagonals and verticals",
     "file": "families/F001-projected-segre/README.md",
     "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
-    "proof": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md"
+    "proof": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "legacy_status": "PROVED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": [
+      "PS-001"
+    ],
+    "dependency_note": "Local proof dependencies only; elementary background is in manuscript.",
+    "statement_ref": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "proof_location_note": "Theorem section PS-002",
+    "definitions_ref": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "limitations_ref": "families/F001-projected-segre/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Written proof inspected; no formal verification.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F001-projected-segre/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "PS-003",
@@ -24,7 +68,30 @@
     "title": "Shifted-hyperbola exact second moment",
     "file": "families/F001-projected-segre/README.md",
     "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
-    "proof": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md"
+    "proof": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "legacy_status": "PROVED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": [
+      "PS-001"
+    ],
+    "dependency_note": "Local proof dependencies only; elementary background is in manuscript.",
+    "statement_ref": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "proof_location_note": "Theorem section PS-003",
+    "definitions_ref": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "limitations_ref": "families/F001-projected-segre/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Written proof inspected; no formal verification.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F001-projected-segre/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "PS-004",
@@ -33,15 +100,60 @@
     "title": "Corrected collinear-triple sum",
     "file": "families/F001-projected-segre/README.md",
     "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
-    "proof": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md"
+    "proof": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "legacy_status": "PROVED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": [
+      "PS-002"
+    ],
+    "dependency_note": "Local proof dependencies only; elementary background is in manuscript.",
+    "statement_ref": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "proof_location_note": "Theorem section PS-004",
+    "definitions_ref": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "limitations_ref": "families/F001-projected-segre/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Written proof inspected; no formal verification.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F001-projected-segre/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "PS-005",
     "family": "F001",
-    "status": "FAILED_DISPROVED",
+    "status": "DISPROVED",
     "title": "Unqualified third-moment conjecture fails",
     "file": "families/F001-projected-segre/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "FAILED_DISPROVED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": [],
+    "dependency_note": "Local proof dependencies only; elementary background is in manuscript.",
+    "statement_ref": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "proof": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "proof_location_note": "Theorem section PS-005",
+    "definitions_ref": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "limitations_ref": "families/F001-projected-segre/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Written proof inspected; no formal verification.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F001-projected-segre/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "PS-006",
@@ -49,7 +161,28 @@
     "status": "OPEN_GAP",
     "title": "Sharp corrected third moment",
     "file": "families/F001-projected-segre/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F001-projected-segre/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F001-projected-segre/README.md",
+    "limitations_ref": "families/F001-projected-segre/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F001-projected-segre/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "PS-007",
@@ -57,7 +190,28 @@
     "status": "REPORTED_UNVERIFIED",
     "title": "Structured Mobius conjugation",
     "file": "families/F001-projected-segre/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F001-projected-segre/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F001-projected-segre/README.md",
+    "limitations_ref": "families/F001-projected-segre/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F001-projected-segre/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "PS-008",
@@ -65,7 +219,28 @@
     "status": "OPEN_GAP",
     "title": "Uniform PGL2 slice summation",
     "file": "families/F001-projected-segre/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F001-projected-segre/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F001-projected-segre/README.md",
+    "limitations_ref": "families/F001-projected-segre/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F001-projected-segre/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "PS-009",
@@ -73,7 +248,28 @@
     "status": "OPEN_GAP",
     "title": "Explicit power-saving three-point line estimate",
     "file": "families/F001-projected-segre/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F001-projected-segre/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F001-projected-segre/README.md",
+    "limitations_ref": "families/F001-projected-segre/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F001-projected-segre/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "PS-010",
@@ -82,7 +278,30 @@
     "title": "Plane-section factorization",
     "file": "families/F001-projected-segre/README.md",
     "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
-    "proof": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md"
+    "proof": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "legacy_status": "PROVED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": [
+      "PS-002"
+    ],
+    "dependency_note": "Local proof dependencies only; elementary background is in manuscript.",
+    "statement_ref": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "proof_location_note": "Theorem section PS-010",
+    "definitions_ref": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "limitations_ref": "families/F001-projected-segre/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Written proof inspected; no formal verification.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F001-projected-segre/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "CV-001",
@@ -91,7 +310,28 @@
     "title": "Bisector crosses both boundary arcs",
     "file": "families/F002-convex-bisectors/README.md",
     "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
-    "proof": "preprints/F002-Convex-Bisector-Counting/article.md"
+    "proof": "preprints/F002-Convex-Bisector-Counting/article.md",
+    "legacy_status": "PROVED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": [],
+    "dependency_note": "Local proof dependencies only; elementary background is in manuscript.",
+    "statement_ref": "preprints/F002-Convex-Bisector-Counting/article.md",
+    "proof_location_note": "Theorem section CV-001",
+    "definitions_ref": "preprints/F002-Convex-Bisector-Counting/article.md",
+    "limitations_ref": "families/F002-convex-bisectors/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Written proof inspected; no formal verification.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F002-convex-bisectors/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "CV-002",
@@ -100,7 +340,30 @@
     "title": "Gap-target injection and kA ≤ B",
     "file": "families/F002-convex-bisectors/README.md",
     "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
-    "proof": "preprints/F002-Convex-Bisector-Counting/article.md"
+    "proof": "preprints/F002-Convex-Bisector-Counting/article.md",
+    "legacy_status": "PROVED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": [
+      "CV-001"
+    ],
+    "dependency_note": "Local proof dependencies only; elementary background is in manuscript.",
+    "statement_ref": "preprints/F002-Convex-Bisector-Counting/article.md",
+    "proof_location_note": "Theorem section CV-002",
+    "definitions_ref": "preprints/F002-Convex-Bisector-Counting/article.md",
+    "limitations_ref": "families/F002-convex-bisectors/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Written proof inspected; no formal verification.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F002-convex-bisectors/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "CV-003",
@@ -109,7 +372,30 @@
     "title": "Cycle product obstruction",
     "file": "families/F002-convex-bisectors/README.md",
     "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
-    "proof": "preprints/F002-Convex-Bisector-Counting/article.md"
+    "proof": "preprints/F002-Convex-Bisector-Counting/article.md",
+    "legacy_status": "PROVED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": [
+      "CV-002"
+    ],
+    "dependency_note": "Local proof dependencies only; elementary background is in manuscript.",
+    "statement_ref": "preprints/F002-Convex-Bisector-Counting/article.md",
+    "proof_location_note": "Theorem section CV-003",
+    "definitions_ref": "preprints/F002-Convex-Bisector-Counting/article.md",
+    "limitations_ref": "families/F002-convex-bisectors/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Written proof inspected; no formal verification.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F002-convex-bisectors/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "CV-004",
@@ -117,7 +403,28 @@
     "status": "REPORTED_UNVERIFIED",
     "title": "Closed marked correspondence",
     "file": "families/F002-convex-bisectors/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F002-convex-bisectors/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F002-convex-bisectors/README.md",
+    "limitations_ref": "families/F002-convex-bisectors/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F002-convex-bisectors/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "CV-005",
@@ -125,7 +432,28 @@
     "status": "REPORTED_UNVERIFIED",
     "title": "Four-curvature separator",
     "file": "families/F002-convex-bisectors/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F002-convex-bisectors/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F002-convex-bisectors/README.md",
+    "limitations_ref": "families/F002-convex-bisectors/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F002-convex-bisectors/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "CV-006",
@@ -133,15 +461,57 @@
     "status": "REPORTED_UNVERIFIED",
     "title": "Unbounded local two-circle construction",
     "file": "families/F002-convex-bisectors/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F002-convex-bisectors/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F002-convex-bisectors/README.md",
+    "limitations_ref": "families/F002-convex-bisectors/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F002-convex-bisectors/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "CV-007",
     "family": "F002",
-    "status": "EXTERNAL_RESULT",
+    "status": "REPORTED_UNVERIFIED",
     "title": "Kruer-Kohlmeyer-Price 2026 reported disproof",
     "file": "families/F002-convex-bisectors/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "EXTERNAL_RESULT",
+    "attribution": "external literature report",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F002-convex-bisectors/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F002-convex-bisectors/README.md",
+    "limitations_ref": "families/F002-convex-bisectors/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F002-convex-bisectors/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "DV-001",
@@ -149,7 +519,28 @@
     "status": "REPORTED_UNVERIFIED",
     "title": "Log moment S_k(H) bound",
     "file": "families/F003-erdos-1061-divisor/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F003-erdos-1061-divisor/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F003-erdos-1061-divisor/README.md",
+    "limitations_ref": "families/F003-erdos-1061-divisor/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F003-erdos-1061-divisor/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "DV-002",
@@ -157,7 +548,28 @@
     "status": "REPORTED_UNVERIFIED",
     "title": "Fermat-prime ratio classification",
     "file": "families/F003-erdos-1061-divisor/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F003-erdos-1061-divisor/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F003-erdos-1061-divisor/README.md",
+    "limitations_ref": "families/F003-erdos-1061-divisor/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F003-erdos-1061-divisor/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "DV-003",
@@ -165,7 +577,28 @@
     "status": "REPORTED_UNVERIFIED",
     "title": "Mersenne-prime ratio classification",
     "file": "families/F003-erdos-1061-divisor/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F003-erdos-1061-divisor/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F003-erdos-1061-divisor/README.md",
+    "limitations_ref": "families/F003-erdos-1061-divisor/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F003-erdos-1061-divisor/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "DV-004",
@@ -173,7 +606,28 @@
     "status": "REPORTED_UNVERIFIED",
     "title": "Ratio 1:8 classification",
     "file": "families/F003-erdos-1061-divisor/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F003-erdos-1061-divisor/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F003-erdos-1061-divisor/README.md",
+    "limitations_ref": "families/F003-erdos-1061-divisor/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F003-erdos-1061-divisor/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "DV-005",
@@ -181,7 +635,28 @@
     "status": "COMPUTATIONAL_EVIDENCE",
     "title": "Reported local-core seeds",
     "file": "families/F003-erdos-1061-divisor/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "COMPUTATIONAL_EVIDENCE",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F003-erdos-1061-divisor/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F003-erdos-1061-divisor/README.md",
+    "limitations_ref": "families/F003-erdos-1061-divisor/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Reported seed values only. Scripts, predicate definitions and certificates unavailable; not reproduced.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F003-erdos-1061-divisor/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "DV-006",
@@ -189,7 +664,28 @@
     "status": "OPEN_GAP",
     "title": "Opposite-sign coefficient energy",
     "file": "families/F003-erdos-1061-divisor/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F003-erdos-1061-divisor/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F003-erdos-1061-divisor/README.md",
+    "limitations_ref": "families/F003-erdos-1061-divisor/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F003-erdos-1061-divisor/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "DV-007",
@@ -197,7 +693,28 @@
     "status": "OPEN_GAP",
     "title": "Erdos 1061 asymptotic",
     "file": "families/F003-erdos-1061-divisor/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F003-erdos-1061-divisor/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F003-erdos-1061-divisor/README.md",
+    "limitations_ref": "families/F003-erdos-1061-divisor/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F003-erdos-1061-divisor/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "WM-001",
@@ -205,15 +722,57 @@
     "status": "OPEN_GAP",
     "title": "Erdos 886 open exponent range",
     "file": "families/F004-erdos-886-divisor-window/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F004-erdos-886-divisor-window/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F004-erdos-886-divisor-window/README.md",
+    "limitations_ref": "families/F004-erdos-886-divisor-window/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F004-erdos-886-divisor-window/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "WM-002",
     "family": "F004",
-    "status": "EXTERNAL_RESULT",
+    "status": "REPORTED_UNVERIFIED",
     "title": "Erdos-Rosenfeld quarter-power bound",
     "file": "families/F004-erdos-886-divisor-window/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "EXTERNAL_RESULT",
+    "attribution": "external literature report",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F004-erdos-886-divisor-window/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F004-erdos-886-divisor-window/README.md",
+    "limitations_ref": "families/F004-erdos-886-divisor-window/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F004-erdos-886-divisor-window/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "WM-003",
@@ -221,7 +780,28 @@
     "status": "OPEN_GAP",
     "title": "Sieve-lcm antichain",
     "file": "families/F004-erdos-886-divisor-window/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F004-erdos-886-divisor-window/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F004-erdos-886-divisor-window/README.md",
+    "limitations_ref": "families/F004-erdos-886-divisor-window/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F004-erdos-886-divisor-window/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "ED1-001",
@@ -229,7 +809,28 @@
     "status": "OPEN_GAP",
     "title": "Erdos problem 1 target",
     "file": "families/F005-erdos-1/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F005-erdos-1/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F005-erdos-1/README.md",
+    "limitations_ref": "families/F005-erdos-1/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F005-erdos-1/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "ED1-002",
@@ -237,7 +838,28 @@
     "status": "REPORTED_UNVERIFIED",
     "title": "Negative result or standalone lemmas",
     "file": "families/F005-erdos-1/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F005-erdos-1/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F005-erdos-1/README.md",
+    "limitations_ref": "families/F005-erdos-1/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F005-erdos-1/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "EC-001",
@@ -245,7 +867,28 @@
     "status": "OPEN_GAP",
     "title": "Ordinary box Coppersmith",
     "file": "families/F006-elliptic-ecdlp/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F006-elliptic-ecdlp/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F006-elliptic-ecdlp/README.md",
+    "limitations_ref": "families/F006-elliptic-ecdlp/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F006-elliptic-ecdlp/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "EC-002",
@@ -253,7 +896,28 @@
     "status": "OPEN_GAP",
     "title": "Finite-cover Coppersmith",
     "file": "families/F006-elliptic-ecdlp/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F006-elliptic-ecdlp/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F006-elliptic-ecdlp/README.md",
+    "limitations_ref": "families/F006-elliptic-ecdlp/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F006-elliptic-ecdlp/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "EC-003",
@@ -261,7 +925,28 @@
     "status": "OPEN_GAP",
     "title": "FP-TC6 FP-TRI 1J-DEAMP",
     "file": "families/F006-elliptic-ecdlp/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F006-elliptic-ecdlp/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F006-elliptic-ecdlp/README.md",
+    "limitations_ref": "families/F006-elliptic-ecdlp/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F006-elliptic-ecdlp/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "EC-004",
@@ -269,7 +954,28 @@
     "status": "REPORTED_UNVERIFIED",
     "title": "Elliptic-energy identities and decomposition oracle",
     "file": "families/F006-elliptic-ecdlp/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F006-elliptic-ecdlp/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F006-elliptic-ecdlp/README.md",
+    "limitations_ref": "families/F006-elliptic-ecdlp/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F006-elliptic-ecdlp/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "FF-001",
@@ -277,7 +983,28 @@
     "status": "REPORTED_UNVERIFIED",
     "title": "General split-quadric reduction",
     "file": "families/F007-finite-field-phases/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F007-finite-field-phases/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F007-finite-field-phases/README.md",
+    "limitations_ref": "families/F007-finite-field-phases/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F007-finite-field-phases/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "FF-002",
@@ -285,7 +1012,28 @@
     "status": "CONJECTURE",
     "title": "Branch-contact classification",
     "file": "families/F007-finite-field-phases/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "CONJECTURE",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F007-finite-field-phases/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F007-finite-field-phases/README.md",
+    "limitations_ref": "families/F007-finite-field-phases/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F007-finite-field-phases/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "FF-003",
@@ -293,7 +1041,28 @@
     "status": "CONJECTURE",
     "title": "Mixed-Tate stratification",
     "file": "families/F007-finite-field-phases/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "CONJECTURE",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F007-finite-field-phases/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F007-finite-field-phases/README.md",
+    "limitations_ref": "families/F007-finite-field-phases/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F007-finite-field-phases/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "FF-004",
@@ -301,7 +1070,28 @@
     "status": "OPEN_GAP",
     "title": "Fixed-K R2 energy formulas",
     "file": "families/F007-finite-field-phases/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F007-finite-field-phases/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F007-finite-field-phases/README.md",
+    "limitations_ref": "families/F007-finite-field-phases/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F007-finite-field-phases/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "FF-005",
@@ -309,7 +1099,28 @@
     "status": "OPEN_GAP",
     "title": "U-Fourier reciprocal interval spectrum",
     "file": "families/F007-finite-field-phases/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F007-finite-field-phases/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F007-finite-field-phases/README.md",
+    "limitations_ref": "families/F007-finite-field-phases/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F007-finite-field-phases/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "FF-006",
@@ -317,7 +1128,28 @@
     "status": "REPORTED_UNVERIFIED",
     "title": "Mobius energy equivalence",
     "file": "families/F007-finite-field-phases/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F007-finite-field-phases/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F007-finite-field-phases/README.md",
+    "limitations_ref": "families/F007-finite-field-phases/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F007-finite-field-phases/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
   },
   {
     "id": "UL-001",
@@ -325,6 +1157,1946 @@
     "status": "OPEN_GAP",
     "title": "Infinite Ulam prime sequence",
     "file": "families/F008-ulam-primes/README.md",
-    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable."
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F008-ulam-primes/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F008-ulam-primes/README.md",
+    "limitations_ref": "families/F008-ulam-primes/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F008-ulam-primes/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "QE-001",
+    "family": "F009",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Unshared free-quandle equality in P",
+    "file": "families/F009-free-quandle-equality/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; free_quandle_equality_paper(1).zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F009-free-quandle-equality/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F009-free-quandle-equality/README.md",
+    "limitations_ref": "families/F009-free-quandle-equality/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/free_quandle_equality_paper(1).zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F009-free-quandle-equality/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QE-002",
+    "family": "F009",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Tree equality NC¹-hard at bounded right depth",
+    "file": "families/F009-free-quandle-equality/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; REPORT.md",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F009-free-quandle-equality/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F009-free-quandle-equality/README.md",
+    "limitations_ref": "families/F009-free-quandle-equality/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/REPORT.md",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F009-free-quandle-equality/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QE-003",
+    "family": "F009",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Logarithmic right nesting in L",
+    "file": "families/F009-free-quandle-equality/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; tree-qeq-parity-investigation.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F009-free-quandle-equality/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F009-free-quandle-equality/README.md",
+    "limitations_ref": "families/F009-free-quandle-equality/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/tree-qeq-parity-investigation.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F009-free-quandle-equality/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QE-004",
+    "family": "F009",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Shared exact equality P-complete",
+    "file": "families/F009-free-quandle-equality/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; qmin_complexity_research_2026-11-27.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F009-free-quandle-equality/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F009-free-quandle-equality/README.md",
+    "limitations_ref": "families/F009-free-quandle-equality/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/qmin_complexity_research_2026-11-27.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F009-free-quandle-equality/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QE-005",
+    "family": "F009",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Fixed finite-field DAG hardness",
+    "file": "families/F009-free-quandle-equality/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; fixed-prime-modular-DAG-QEQ.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F009-free-quandle-equality/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F009-free-quandle-equality/README.md",
+    "limitations_ref": "families/F009-free-quandle-equality/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/fixed-prime-modular-DAG-QEQ.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F009-free-quandle-equality/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QE-006",
+    "family": "F009",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Fixed finite-quandle classification",
+    "file": "families/F009-free-quandle-equality/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; finite-quandle-classification.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F009-free-quandle-equality/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F009-free-quandle-equality/README.md",
+    "limitations_ref": "families/F009-free-quandle-equality/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/finite-quandle-classification.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F009-free-quandle-equality/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QE-007",
+    "family": "F009",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Fixed finite-field tree equality",
+    "file": "families/F009-free-quandle-equality/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; free_quandle_equality_paper(1).zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F009-free-quandle-equality/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F009-free-quandle-equality/README.md",
+    "limitations_ref": "families/F009-free-quandle-equality/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/free_quandle_equality_paper(1).zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F009-free-quandle-equality/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QE-008",
+    "family": "F009",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Mixed right-comb equality",
+    "file": "families/F009-free-quandle-equality/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; ccc-spine-revision.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F009-free-quandle-equality/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F009-free-quandle-equality/README.md",
+    "limitations_ref": "families/F009-free-quandle-equality/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/ccc-spine-revision.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F009-free-quandle-equality/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QE-009",
+    "family": "F009",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Exponential comb representative gap",
+    "file": "families/F009-free-quandle-equality/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; quandle_representative_bounds.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F009-free-quandle-equality/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F009-free-quandle-equality/README.md",
+    "limitations_ref": "families/F009-free-quandle-equality/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/quandle_representative_bounds.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F009-free-quandle-equality/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QE-010",
+    "family": "F009",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Spine and offset subproblems",
+    "file": "families/F009-free-quandle-equality/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; ccc-spine-revision.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F009-free-quandle-equality/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F009-free-quandle-equality/README.md",
+    "limitations_ref": "families/F009-free-quandle-equality/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/ccc-spine-revision.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F009-free-quandle-equality/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QE-011",
+    "family": "F009",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "One-sided filter and exact fallback",
+    "file": "families/F009-free-quandle-equality/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; practical_benchmark.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F009-free-quandle-equality/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F009-free-quandle-equality/README.md",
+    "limitations_ref": "families/F009-free-quandle-equality/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/practical_benchmark.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F009-free-quandle-equality/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QE-012",
+    "family": "F009",
+    "status": "OPEN_GAP",
+    "title": "Unrestricted TREE-QEQ parallel bound",
+    "file": "families/F009-free-quandle-equality/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; CLAUDE_TREE_QEQ_RESOLUTION_PROMPT.md",
+    "proof": null,
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F009-free-quandle-equality/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F009-free-quandle-equality/README.md",
+    "limitations_ref": "families/F009-free-quandle-equality/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/CLAUDE_TREE_QEQ_RESOLUTION_PROMPT.md",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F009-free-quandle-equality/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QE-013",
+    "family": "F009",
+    "status": "OPEN_GAP",
+    "title": "PIT and Magnus reductions",
+    "file": "families/F009-free-quandle-equality/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; treeqeq_research.zip",
+    "proof": null,
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F009-free-quandle-equality/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F009-free-quandle-equality/README.md",
+    "limitations_ref": "families/F009-free-quandle-equality/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/treeqeq_research.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F009-free-quandle-equality/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QE-014",
+    "family": "F009",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Centralizer and parity obstructions",
+    "file": "families/F009-free-quandle-equality/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; centralizer-cancellation-study.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F009-free-quandle-equality/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F009-free-quandle-equality/README.md",
+    "limitations_ref": "families/F009-free-quandle-equality/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/centralizer-cancellation-study.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F009-free-quandle-equality/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QE-015",
+    "family": "F009",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Variable-prime problem",
+    "file": "families/F009-free-quandle-equality/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; variable-prime-qeq.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F009-free-quandle-equality/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F009-free-quandle-equality/README.md",
+    "limitations_ref": "families/F009-free-quandle-equality/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/variable-prime-qeq.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F009-free-quandle-equality/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QS-001",
+    "family": "F010",
+    "status": "CONJECTURE",
+    "title": "Original small-prime separation conjecture",
+    "file": "families/F010-quandle-small-prime-separation/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; CLAUDE_TREE_QEQ_RESOLUTION_PROMPT.md",
+    "proof": null,
+    "legacy_status": "CONJECTURE",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "limitations_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/CLAUDE_TREE_QEQ_RESOLUTION_PROMPT.md",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F010-quandle-small-prime-separation/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QS-002",
+    "family": "F010",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Bounded SEP decision upper bound",
+    "file": "families/F010-quandle-small-prime-separation/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; free_quandle_equality_paper(1).zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "limitations_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/free_quandle_equality_paper(1).zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F010-quandle-small-prime-separation/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QS-003",
+    "family": "F010",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Signed comb prime bounds",
+    "file": "families/F010-quandle-small-prime-separation/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; HANDOFF_SEP_4.md",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "limitations_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/HANDOFF_SEP_4.md",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F010-quandle-small-prime-separation/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QS-004",
+    "family": "F010",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "All mixed leaf-left signed combs triangular SL3",
+    "file": "families/F010-quandle-small-prime-separation/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; separation_checkpoint4.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "limitations_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/separation_checkpoint4.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F010-quandle-small-prime-separation/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QS-005",
+    "family": "F010",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "One-switch triangular bound",
+    "file": "families/F010-quandle-small-prime-separation/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; HANDOFF_SEP_4.md",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "limitations_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/HANDOFF_SEP_4.md",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F010-quandle-small-prime-separation/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QS-006",
+    "family": "F010",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Triangular visibility and obstruction",
+    "file": "families/F010-quandle-small-prime-separation/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; quandle-two-regressions.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "limitations_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/quandle-two-regressions.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F010-quandle-small-prime-separation/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QS-007",
+    "family": "F010",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Arithmetic restricted cases",
+    "file": "families/F010-quandle-small-prime-separation/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; separation_checkpoint4.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "limitations_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/separation_checkpoint4.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F010-quandle-small-prime-separation/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QS-008",
+    "family": "F010",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Balanced changes collision and census",
+    "file": "families/F010-quandle-small-prime-separation/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; CLAUDE_QUANDLE_MANUSCRIPT_HANDOFF.md",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "limitations_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/CLAUDE_QUANDLE_MANUSCRIPT_HANDOFF.md",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F010-quandle-small-prime-separation/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QS-009",
+    "family": "F010",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Corrected lacomp finite census",
+    "file": "families/F010-quandle-small-prime-separation/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; HANDOFF_SEP_4.md",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "limitations_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/HANDOFF_SEP_4.md",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F010-quandle-small-prime-separation/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QS-010",
+    "family": "F010",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Mixed-comb finite sweeps",
+    "file": "families/F010-quandle-small-prime-separation/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; separation_checkpoint4.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "limitations_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/separation_checkpoint4.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F010-quandle-small-prime-separation/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QS-011",
+    "family": "F010",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Primorial circuit lower-bound route obstruction",
+    "file": "families/F010-quandle-small-prime-separation/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; HANDOFF_SEP_4.md",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "limitations_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/HANDOFF_SEP_4.md",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F010-quandle-small-prime-separation/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QS-012",
+    "family": "F010",
+    "status": "OPEN_GAP",
+    "title": "Genuinely branching prime separation",
+    "file": "families/F010-quandle-small-prime-separation/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; CLAUDE_TREE_QEQ_RESOLUTION_PROMPT.md",
+    "proof": null,
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "limitations_ref": "families/F010-quandle-small-prime-separation/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/CLAUDE_TREE_QEQ_RESOLUTION_PROMPT.md",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F010-quandle-small-prime-separation/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QB-001",
+    "family": "F011",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Faithful Artin tuple criterion",
+    "file": "families/F011-quandle-braid-equality/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; braid-tree-qeq-research.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F011-quandle-braid-equality/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F011-quandle-braid-equality/README.md",
+    "limitations_ref": "families/F011-quandle-braid-equality/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/braid-tree-qeq-research.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F011-quandle-braid-equality/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QB-002",
+    "family": "F011",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Generator fold counterexample",
+    "file": "families/F011-quandle-braid-equality/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; quandle-two-regressions.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F011-quandle-braid-equality/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F011-quandle-braid-equality/README.md",
+    "limitations_ref": "families/F011-quandle-braid-equality/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/quandle-two-regressions.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F011-quandle-braid-equality/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QB-003",
+    "family": "F011",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Two folded tuples on B3",
+    "file": "families/F011-quandle-braid-equality/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; quandle-two-regressions.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F011-quandle-braid-equality/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F011-quandle-braid-equality/README.md",
+    "limitations_ref": "families/F011-quandle-braid-equality/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/quandle-two-regressions.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F011-quandle-braid-equality/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QB-004",
+    "family": "F011",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "B4 folding via reported faithfulness",
+    "file": "families/F011-quandle-braid-equality/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; quandle-folds-opus-prompt.md",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F011-quandle-braid-equality/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F011-quandle-braid-equality/README.md",
+    "limitations_ref": "families/F011-quandle-braid-equality/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/quandle-folds-opus-prompt.md",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F011-quandle-braid-equality/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QB-005",
+    "family": "F011",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "B5 negative control",
+    "file": "families/F011-quandle-braid-equality/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; quandle-two-regressions.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F011-quandle-braid-equality/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F011-quandle-braid-equality/README.md",
+    "limitations_ref": "families/F011-quandle-braid-equality/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/quandle-two-regressions.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F011-quandle-braid-equality/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QB-006",
+    "family": "F011",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Braid-to-comb reductions",
+    "file": "families/F011-quandle-braid-equality/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; braid-tree-qeq-research.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F011-quandle-braid-equality/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F011-quandle-braid-equality/README.md",
+    "limitations_ref": "families/F011-quandle-braid-equality/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/braid-tree-qeq-research.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F011-quandle-braid-equality/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QB-007",
+    "family": "F011",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Endpoint expansion barrier and restricted families",
+    "file": "families/F011-quandle-braid-equality/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; braid-tree-qeq-research.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F011-quandle-braid-equality/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F011-quandle-braid-equality/README.md",
+    "limitations_ref": "families/F011-quandle-braid-equality/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/braid-tree-qeq-research.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F011-quandle-braid-equality/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QB-008",
+    "family": "F011",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Garside and coordinate decision routes",
+    "file": "families/F011-quandle-braid-equality/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; braid_decision_audit.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F011-quandle-braid-equality/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F011-quandle-braid-equality/README.md",
+    "limitations_ref": "families/F011-quandle-braid-equality/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/braid_decision_audit.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F011-quandle-braid-equality/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QB-009",
+    "family": "F011",
+    "status": "OPEN_GAP",
+    "title": "General braid and knot equivalence bridge",
+    "file": "families/F011-quandle-braid-equality/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; Pasted text(4).txt",
+    "proof": null,
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F011-quandle-braid-equality/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F011-quandle-braid-equality/README.md",
+    "limitations_ref": "families/F011-quandle-braid-equality/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/Pasted text(4).txt",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F011-quandle-braid-equality/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QK-001",
+    "family": "F012",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Pair-link determinant formula",
+    "file": "families/F012-quandle-knot-link-invariants/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; free_quandle_equality_paper(1).zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "limitations_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/free_quandle_equality_paper(1).zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F012-quandle-knot-link-invariants/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QK-002",
+    "family": "F012",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Same-head Brunnian link and link homotopy",
+    "file": "families/F012-quandle-knot-link-invariants/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; CLAUDE_QUANDLE_MANUSCRIPT_HANDOFF.md",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "limitations_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/CLAUDE_QUANDLE_MANUSCRIPT_HANDOFF.md",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F012-quandle-knot-link-invariants/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QK-003",
+    "family": "F012",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Exact crossing number of comb-pair family",
+    "file": "families/F012-quandle-knot-link-invariants/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; CLAUDE_QUANDLE_MANUSCRIPT_HANDOFF.md",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "limitations_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/CLAUDE_QUANDLE_MANUSCRIPT_HANDOFF.md",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F012-quandle-knot-link-invariants/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QK-004",
+    "family": "F012",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Random pair statistics",
+    "file": "families/F012-quandle-knot-link-invariants/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; free_quandle_equality_paper(1).zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "limitations_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/free_quandle_equality_paper(1).zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F012-quandle-knot-link-invariants/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QK-005",
+    "family": "F012",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Torus knot longitude detection degree",
+    "file": "families/F012-quandle-knot-link-invariants/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; longitude_degree_followup.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "limitations_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/longitude_degree_followup.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F012-quandle-knot-link-invariants/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QK-006",
+    "family": "F012",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Unbounded longitude degree and odd-parameter families",
+    "file": "families/F012-quandle-knot-link-invariants/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; longitude_witness_study.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "limitations_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/longitude_witness_study.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F012-quandle-knot-link-invariants/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QK-007",
+    "family": "F012",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Other longitude upper bounds",
+    "file": "families/F012-quandle-knot-link-invariants/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; longitude_degree_followup.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "limitations_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/longitude_degree_followup.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F012-quandle-knot-link-invariants/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QK-008",
+    "family": "F012",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Finite-quandle distinction of torus families",
+    "file": "families/F012-quandle-knot-link-invariants/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; finite_quandle_separation.md",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "limitations_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/finite_quandle_separation.md",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F012-quandle-knot-link-invariants/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QK-009",
+    "family": "F012",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Finite-cover census and knot distinction",
+    "file": "families/F012-quandle-knot-link-invariants/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; finite_cover_paper_anonymous.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted. Historical originals withheld; consult the source inventory for provenance.",
+    "definitions_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "limitations_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F012-quandle-knot-link-invariants/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QK-010",
+    "family": "F012",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Knot-relative quandle and endpoint tests",
+    "file": "families/F012-quandle-knot-link-invariants/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; unknot_completeness_counterexample.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "limitations_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/unknot_completeness_counterexample.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F012-quandle-knot-link-invariants/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QK-011",
+    "family": "F012",
+    "status": "OPEN_GAP",
+    "title": "Knot recognition and SAT strategy",
+    "file": "families/F012-quandle-knot-link-invariants/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; Pasted text(2).txt",
+    "proof": null,
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "limitations_ref": "families/F012-quandle-knot-link-invariants/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/Pasted text(2).txt",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F012-quandle-knot-link-invariants/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QG-001",
+    "family": "F013",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Cayley-tree axes",
+    "file": "families/F013-free-quandle-geometry/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; geometric_free_quandles_displacement.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F013-free-quandle-geometry/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F013-free-quandle-geometry/README.md",
+    "limitations_ref": "families/F013-free-quandle-geometry/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/geometric_free_quandles_displacement.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F013-free-quandle-geometry/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QG-002",
+    "family": "F013",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Bass–Serre tree characterization",
+    "file": "families/F013-free-quandle-geometry/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; main.tex",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F013-free-quandle-geometry/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F013-free-quandle-geometry/README.md",
+    "limitations_ref": "families/F013-free-quandle-geometry/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/main.tex",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F013-free-quandle-geometry/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QG-003",
+    "family": "F013",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Basis-dependent metric and displacement",
+    "file": "families/F013-free-quandle-geometry/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; Displacement.lean",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F013-free-quandle-geometry/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F013-free-quandle-geometry/README.md",
+    "limitations_ref": "families/F013-free-quandle-geometry/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/Displacement.lean",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F013-free-quandle-geometry/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QG-004",
+    "family": "F013",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Orbit identities",
+    "file": "families/F013-free-quandle-geometry/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; Orbit.lean",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F013-free-quandle-geometry/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F013-free-quandle-geometry/README.md",
+    "limitations_ref": "families/F013-free-quandle-geometry/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/Orbit.lean",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F013-free-quandle-geometry/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QG-005",
+    "family": "F013",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Metric rigidity and reconstruction",
+    "file": "families/F013-free-quandle-geometry/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; geometric_free_quandles_displacement.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F013-free-quandle-geometry/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F013-free-quandle-geometry/README.md",
+    "limitations_ref": "families/F013-free-quandle-geometry/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/geometric_free_quandles_displacement.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F013-free-quandle-geometry/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QG-006",
+    "family": "F013",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Free products of cyclic groups and subquandles",
+    "file": "families/F013-free-quandle-geometry/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; main.tex",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F013-free-quandle-geometry/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F013-free-quandle-geometry/README.md",
+    "limitations_ref": "families/F013-free-quandle-geometry/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/main.tex",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F013-free-quandle-geometry/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QG-007",
+    "family": "F013",
+    "status": "OPEN_GAP",
+    "title": "Extensions beyond free quandles",
+    "file": "families/F013-free-quandle-geometry/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; Pasted text(5).txt",
+    "proof": null,
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F013-free-quandle-geometry/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F013-free-quandle-geometry/README.md",
+    "limitations_ref": "families/F013-free-quandle-geometry/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/Pasted text(5).txt",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F013-free-quandle-geometry/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QG-008",
+    "family": "F013",
+    "status": "OPEN_GAP",
+    "title": "Manuscript and formalization readiness",
+    "file": "families/F013-free-quandle-geometry/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; journal_build.md",
+    "proof": null,
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F013-free-quandle-geometry/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F013-free-quandle-geometry/README.md",
+    "limitations_ref": "families/F013-free-quandle-geometry/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/journal_build.md",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F013-free-quandle-geometry/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QM-001",
+    "family": "F014",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Tree and DAG QMIN upper bounds",
+    "file": "families/F014-quandle-minimization-calculus/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; qmin_complexity_research_2026-11-27.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F014-quandle-minimization-calculus/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F014-quandle-minimization-calculus/README.md",
+    "limitations_ref": "families/F014-quandle-minimization-calculus/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/qmin_complexity_research_2026-11-27.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F014-quandle-minimization-calculus/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QM-002",
+    "family": "F014",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "DAG threshold-one P-completeness",
+    "file": "families/F014-quandle-minimization-calculus/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; qmin_complexity_research_2026-11-27.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F014-quandle-minimization-calculus/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F014-quandle-minimization-calculus/README.md",
+    "limitations_ref": "families/F014-quandle-minimization-calculus/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/qmin_complexity_research_2026-11-27.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F014-quandle-minimization-calculus/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QM-003",
+    "family": "F014",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Alexander support lower bound",
+    "file": "families/F014-quandle-minimization-calculus/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; qmin_qeq_round2_report.md",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F014-quandle-minimization-calculus/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F014-quandle-minimization-calculus/README.md",
+    "limitations_ref": "families/F014-quandle-minimization-calculus/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/qmin_qeq_round2_report.md",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F014-quandle-minimization-calculus/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QM-004",
+    "family": "F014",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Quandle lambda calculus",
+    "file": "families/F014-quandle-minimization-calculus/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; quandle_lambda_research_2026-11-27.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F014-quandle-minimization-calculus/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted. Historical originals withheld; consult the source inventory for provenance.",
+    "definitions_ref": "families/F014-quandle-minimization-calculus/README.md",
+    "limitations_ref": "families/F014-quandle-minimization-calculus/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F014-quandle-minimization-calculus/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QM-005",
+    "family": "F014",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Higher-order rack action and evaluation obstruction",
+    "file": "families/F014-quandle-minimization-calculus/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; quandle_lambda_research_2026-11-27.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F014-quandle-minimization-calculus/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted. Historical originals withheld; consult the source inventory for provenance.",
+    "definitions_ref": "families/F014-quandle-minimization-calculus/README.md",
+    "limitations_ref": "families/F014-quandle-minimization-calculus/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F014-quandle-minimization-calculus/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QM-006",
+    "family": "F014",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Initialized Boolean braid circuits",
+    "file": "families/F014-quandle-minimization-calculus/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; quandle-braid-build-kit.zip",
+    "proof": null,
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F014-quandle-minimization-calculus/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F014-quandle-minimization-calculus/README.md",
+    "limitations_ref": "families/F014-quandle-minimization-calculus/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/quandle-braid-build-kit.zip",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F014-quandle-minimization-calculus/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
+  },
+  {
+    "id": "QM-007",
+    "family": "F014",
+    "status": "OPEN_GAP",
+    "title": "Monoids, groupoids and quantitative separation",
+    "file": "families/F014-quandle-minimization-calculus/README.md",
+    "source": "Historical research, Nov 27–Dec 4 2026; CLAUDE_QUANDLE_MANUSCRIPT_HANDOFF.md",
+    "proof": null,
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Historical proof dependencies not independently audited.",
+    "statement_ref": "families/F014-quandle-minimization-calculus/README.md",
+    "proof_location_note": "Reported proof or research target; original artifact in source_refs; no independently verified proof asserted.",
+    "definitions_ref": "families/F014-quandle-minimization-calculus/README.md",
+    "limitations_ref": "families/F014-quandle-minimization-calculus/README.md",
+    "references_ref": "reports/QUANDLE_PRIOR_ART_2026-12-04.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "No independent proof, formal replay or general benchmark certification performed in this import.",
+    "source_refs": [
+      "sources/quandle-2026-11-27--2026-12-04/originals/CLAUDE_QUANDLE_MANUSCRIPT_HANDOFF.md",
+      "sources/quandle-2026-11-27--2026-12-04/README.md",
+      "families/F014-quandle-minimization-calculus/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-04",
+        "note": "Source-limited historical import; no status promotion."
+      }
+    ]
   }
 ]

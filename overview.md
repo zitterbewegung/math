@@ -42,3 +42,7 @@ No original full chat export, independently reproducible notebooks from prior
 conversations, or Lean certificates were supplied for this pass. A family may
 therefore have many exact *topics* but fewer reconstructible theorems. The
 catalogue explicitly acknowledges that limitation; see source map and audits.
+
+## Quandle research
+
+F009–F014 cover equality, SEP, braid equality, knot/link invariants, geometry and minimization/calculus. See [weekly import report](reports/QUANDLE_WEEK_2026-12-04.md).

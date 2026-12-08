@@ -46,5 +46,41 @@
     "ledger": "families/F008-ulam-primes/README.md",
     "proof_manuscript": null,
     "claim_count": 1
+  },
+  {
+    "id": "F009",
+    "ledger": "families/F009-free-quandle-equality/README.md",
+    "proof_manuscript": null,
+    "claim_count": 15
+  },
+  {
+    "id": "F010",
+    "ledger": "families/F010-quandle-small-prime-separation/README.md",
+    "proof_manuscript": null,
+    "claim_count": 12
+  },
+  {
+    "id": "F011",
+    "ledger": "families/F011-quandle-braid-equality/README.md",
+    "proof_manuscript": null,
+    "claim_count": 9
+  },
+  {
+    "id": "F012",
+    "ledger": "families/F012-quandle-knot-link-invariants/README.md",
+    "proof_manuscript": null,
+    "claim_count": 11
+  },
+  {
+    "id": "F013",
+    "ledger": "families/F013-free-quandle-geometry/README.md",
+    "proof_manuscript": null,
+    "claim_count": 8
+  },
+  {
+    "id": "F014",
+    "ledger": "families/F014-quandle-minimization-calculus/README.md",
+    "proof_manuscript": null,
+    "claim_count": 7
   }
 ]

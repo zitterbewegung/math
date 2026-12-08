@@ -1,12 +1,28 @@
-# Status dashboard — 2026-11-26
+# Status dashboard — 2026-12-04
 
-**Definitions.** `PROVED` means a self-contained written proof appears in this
-edition and was checked algebraically and/or by small-field tests.
-`REPORTED_UNVERIFIED` means a prior project conversation calls it proved or
-constructive but the precise argument is missing. `EXTERNAL_RESULT` reports
-external literature or formalized claims with explicit independent-verification
-limits. `FAILED_DISPROVED` means an exact counterexample is provided.
-`OPEN_GAP` and `CONJECTURE` are not proved.
+`PROVED`: inspected complete written proof, subject to further review.
+`FORMALLY_VERIFIED`: checked formal proof (none in this release).
+`REPORTED_UNVERIFIED`: historical project or external report not independently checked.
+`CONDITIONAL`: proof depends on explicitly stated unestablished hypotheses.
+`COMPUTATIONAL_EVIDENCE`: numerical evidence, with reproduction limits recorded.
+`CONJECTURE`: proposed assertion. `DISPROVED`: counterexample to the indexed claim.
+`OPEN_GAP`: incomplete statement, argument or research target.
+
+| Status | Claims |
+|---|---:|
+| PROVED | 8 |
+| FORMALLY_VERIFIED | 0 |
+| REPORTED_UNVERIFIED | 67 |
+| CONDITIONAL | 0 |
+| COMPUTATIONAL_EVIDENCE | 1 |
+| CONJECTURE | 3 |
+| DISPROVED | 1 |
+| OPEN_GAP | 22 |
+
+Legacy labels remain in metadata and the immutable source snapshot. External
+attribution is separate from verification. DV-005 is reported evidence without
+recovered scripts or certificates; it has not been reproduced.
+See [release audit](reports/RELEASE_AUDIT.md) for PS-010's correction and coverage.
 
 | Research theme | Proved here | Failed/disproved here | Critical gaps |
 |---|---|---|---|
@@ -37,3 +53,7 @@ See `reports/PRIOR_ART.md` and F002.
 now preserved verbatim in `sources/`, with its final section visibly
 truncated. Its `PROVED` labels do not supersede this repository’s
 independent-proof requirements. See `sources/SOURCE_MAP.md`.
+
+## Quandle research import (December 4)
+
+Six additional families F009–F014 and 62 reported/open claims. 117 originals published; 16 withheld. No proof promotion. See [weekly import report](reports/QUANDLE_WEEK_2026-12-04.md).

@@ -1,0 +1,2 @@
+# Official JKTR build
+The July 7, 2026 sample is described at https://manulyx.com/templates/ws-jktr (third-party mirror of publisher kit). Official journal: https://www.worldscientific.com/worldscinet/jktr . Obtain ws-jktr.cls and ws-jktr.bst from the publisher and place both in manuscript/. Run `make pdf` from the repository root. No generic class was substituted. Local pdflatex and latexmk exist but the class is absent and network DNS fails. No PDF was produced. Publisher AI policy remains to be confirmed.

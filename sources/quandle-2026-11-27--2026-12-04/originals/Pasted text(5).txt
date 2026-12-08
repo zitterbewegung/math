@@ -1,0 +1,596 @@
+# Complete Lean 4 verification of Bass–Serre displacement and free-quandle geometry
+
+## 1. Primary objective
+
+Complete the machine verification of the mathematical foundations of our manuscript:
+
+**Geometric Characterizations and Metric Rigidity of Free Quandles**
+
+Target journal: Journal of Knot Theory and Its Ramifications, World Scientific.
+
+The immediate objective is to prove the Bass–Serre displacement theorem in Lean 4 directly from the definitions of a connected acyclic simple graph and a group action by graph automorphisms.
+
+Do not merely formalize the theorem assuming the geometric properties that are needed to prove it.
+
+Recover the latest research archive:
+
+`geometric_free_quandles_displacement.zip`
+
+Preserve all existing manuscript content, proofs, Python implementations, research audits, journal formatting, and AI disclosures.
+
+Extend the existing Lean modules:
+
+- `Displacement.lean`
+- `Orbit.lean`
+
+Do not delete previously established results.
+
+## 2. Environment setup
+
+Use ChatGPT Work's execution environment to install or locate:
+
+- Lean 4.
+- Elan.
+- Lake.
+- Mathlib.
+- Git.
+- Required build dependencies.
+
+Select a compatible stable Lean and Mathlib version.
+
+Pin the exact versions in `lean-toolchain`, the Lake configuration, and the dependency manifest.
+
+Use the Mathlib cache where available to avoid unnecessary recompilation.
+
+Inspect the installed Mathlib source before writing proofs. Do not invent theorem names or assume APIs exist.
+
+Record the actual environment configuration and dependency versions.
+
+## 3. Mathematical foundations
+
+Use Mathlib's simple graph infrastructure where practical.
+
+Let \(V\) be an arbitrary vertex type and let \(\mathcal T\) be a connected acyclic undirected simple graph on \(V\).
+
+Do not restrict the development to finite graphs. The Bass–Serre trees relevant to free quandles are generally infinite and may have infinite vertex degree.
+
+Let \(G\) be a group acting on \(V\) by graph automorphisms.
+
+Formalize:
+
+1. Preservation of adjacency under the group action.
+2. Injectivity and bijectivity of each group element's action.
+3. Preservation of walks.
+4. Preservation of simple paths.
+5. Preservation of path lengths.
+6. Preservation of graph distances.
+
+Use existing Mathlib theorems when available.
+
+Do not introduce additional axioms to compensate for missing library results.
+
+## 4. Formalize existence and uniqueness of simple paths
+
+Prove that connectedness and acyclicity imply that every pair of vertices is joined by a unique simple path.
+
+The proof must establish or reuse:
+
+- Existence of a walk from connectedness.
+- Conversion of walks to simple paths.
+- Preservation of endpoints.
+- Absence of cycles.
+- Uniqueness of simple paths.
+- Equality between graph distance and the length of the unique simple path.
+
+Use the actual graph-distance definition provided by Mathlib where appropriate.
+
+If Mathlib already contains the required unique-path characterization of trees, reuse it and document the exact theorem.
+
+Do not define a tree using the desired displacement identity.
+
+## 5. Formalize path equivariance
+
+For every group element \(h\), prove
+
+\[
+hP(x,y)=P(hx,hy),
+\]
+
+where \(P(x,y)\) denotes the unique simple path between \(x\) and \(y\).
+
+Derive this from preservation of simple paths and uniqueness.
+
+Prove
+
+\[
+d(hx,hy)=d(x,y).
+\]
+
+This result must follow from the graph action, not from an independently assumed isometry hypothesis in the final theorem.
+
+## 6. Formalize first-edge structure
+
+Fix a root vertex \(v\).
+
+For every \(x\neq v\), define \(b_v(x)\) as the first vertex after \(v\) on the unique simple path from \(v\) to \(x\).
+
+Prove:
+
+\[
+\operatorname{Adj}(v,b_v(x)).
+\]
+
+For every group element \(h\) fixing \(v\), establish
+
+\[
+b_v(hx)=h b_v(x).
+\]
+
+Handle dependent proof arguments associated with \(x\neq v\) correctly.
+
+Do not introduce first-edge equivariance as an axiom or as an unproved structure field.
+
+## 7. Formalize trivial edge stabilizers
+
+Express trivial edge stabilizers through the following pointwise condition:
+
+For every \(g\in G\) and adjacent vertices \(u,w\),
+
+\[
+gu=u\land gw=w\implies g=1.
+\]
+
+This condition is sufficient for the displacement theorem.
+
+If the project also formalizes setwise edge stabilizers, prove the relationship between the two definitions under the no-edge-inversions hypothesis.
+
+Fix \(g\neq1\) and \(v\) satisfying \(gv=v\).
+
+Prove that for every \(x\neq v\),
+
+\[
+b_v(gx)\neq b_v(x).
+\]
+
+The proof must derive a contradiction by showing that equality of first branches would force \(g\) to fix both endpoints of an edge.
+
+## 8. Formalize distinct-branch geodesic decomposition
+
+Prove that if \(x,y\neq v\) and
+
+\[
+b_v(x)\neq b_v(y),
+\]
+
+then the unique simple paths from \(v\) to \(x\) and from \(v\) to \(y\) share no vertex other than \(v\).
+
+Derive this from uniqueness of simple paths by considering initial path segments to a hypothetical common vertex.
+
+Prove that reversing the first path and concatenating it with the second produces a simple path.
+
+Establish:
+
+\[
+d(x,y)=d(x,v)+d(v,y).
+\]
+
+Do not assume this distance decomposition.
+
+If an alternative proof using Mathlib's existing tree-distance lemmas is shorter, use it, provided all hypotheses are derived from the original graph assumptions.
+
+## 9. Main displacement theorem
+
+Prove the following theorem in Lean:
+
+Let \(G\) act by graph automorphisms on a connected acyclic simple graph.
+
+Assume pointwise edge stabilizers are trivial.
+
+For \(g\neq1\) and \(gv=v\), prove that for every vertex \(x\),
+
+\[
+d(x,gx)=2d(x,v).
+\]
+
+Handle \(x=v\) separately.
+
+For \(x\neq v\), combine:
+
+- First-edge equivariance.
+- Trivial edge stabilizers.
+- Distinct-branch geodesic decomposition.
+- Distance invariance.
+- Distance symmetry.
+
+The final theorem must not assume:
+
+- The displacement identity.
+- Unique fixed points.
+- First-edge equivariance.
+- Distinct-branch decomposition.
+- Free branch actions.
+- Any quandle-specific geometric conclusion.
+
+All these intermediate results must be proved.
+
+## 10. Fixed-point consequences
+
+Derive:
+
+\[
+gx=x\iff x=v.
+\]
+
+Prove that the fixed-point set of \(g\) is exactly the singleton \(\{v\}\).
+
+Prove that every nonidentity element of a vertex stabilizer acts without fixed points on the other vertices.
+
+Investigate the resulting free action on the branches incident to the fixed vertex.
+
+Prove that two distinct elements of a vertex stabilizer send a given branch to distinct branches.
+
+## 11. Stronger stabilizer-orbit theorem
+
+Let \(H=\operatorname{Stab}_G(v)\).
+
+For \(h_1,h_2\in H\) with \(h_1\neq h_2\), prove
+
+\[
+d(h_1x,h_2x)=2d(x,v).
+\]
+
+Use the displacement theorem applied to \(h_1^{-1}h_2\).
+
+For \(x\neq v\), prove that the orbit map
+
+\[
+H\longrightarrow V,\qquad h\longmapsto hx
+\]
+
+is injective.
+
+Deduce that every nontrivial stabilizer orbit is an equidistant set.
+
+This result must hold for arbitrary vertex stabilizers, not merely cyclic ones.
+
+## 12. Construct the Bass–Serre incidence tree
+
+Formalize the relevant free-product construction.
+
+For a family of cyclic groups \(C_i\), let
+
+\[
+G=\underset{i}{\ast}C_i.
+\]
+
+Construct a bipartite graph whose vertices are:
+
+- Group elements.
+- Tagged left cosets of the cyclic factors.
+
+A group vertex \(g\) is adjacent to a coset vertex precisely when \(g\) belongs to that coset.
+
+Prove:
+
+1. The graph is simple.
+2. The graph is connected.
+3. The graph is acyclic.
+4. The left group action preserves adjacency.
+5. Group vertices have trivial stabilizers.
+6. Coset vertices have stabilizers equal to conjugates of their corresponding factors.
+7. Edge stabilizers are trivial.
+8. The action has no edge inversions.
+
+Use free-product normal forms or existing Mathlib constructions where possible.
+
+If the required general free-product infrastructure is unavailable, implement the missing definitions and lemmas or develop the free-group special case first.
+
+Do not replace the actual incidence tree with an abstract structure that assumes connectedness and acyclicity while claiming the construction has been verified.
+
+Clearly distinguish conditional theorems from verified concrete constructions.
+
+## 13. Formalize the free-quandle realization
+
+Let \(F(X)\) be the free group on \(X\).
+
+Define the free-quandle conjugation model as the subset
+
+\[
+Q(X)=\{gag^{-1}:g\in F(X),\,a\in X\}.
+\]
+
+Define the operations
+
+\[
+s\triangleright t=t^{-1}st,
+\]
+
+\[
+s\triangleleft t=tst^{-1}.
+\]
+
+Prove closure and the quandle axioms.
+
+Formalize the correspondence
+
+\[
+g\langle a\rangle\longmapsto gag^{-1}.
+\]
+
+Prove that it is well-defined and bijective.
+
+This requires establishing or reusing:
+
+- Centralizers of free generators.
+- Conjugacy distinctions between free generators.
+- Coset equality.
+- Relevant free-group normal-form properties.
+
+If claiming that this construction is the free quandle, prove or cite through a verified formal dependency its universal property.
+
+Do not conflate a verified conjugation subquandle with a verified universal-property characterization.
+
+Prove equivariance between conjugation and the left action on coset vertices.
+
+## 14. Formalize the Bass–Serre quandle metric
+
+Define
+
+\[
+d_Q(s,t)=\frac12d_{\mathcal T}(v_s,v_t).
+\]
+
+Prove that the graph distance between two coset vertices is even.
+
+Use natural-number division only after establishing the necessary parity results.
+
+Prove:
+
+- Nonnegativity.
+- Symmetry.
+- Identity of indiscernibles.
+- Triangle inequality.
+- Inner-automorphism invariance.
+
+Verify that the metric depends on the selected free basis.
+
+Do not assume invariance under arbitrary quandle automorphisms.
+
+## 15. Derive the free-quandle displacement identity
+
+For every \(s,t\in Q(X)\) and nonzero integer \(k\), prove
+
+\[
+R_t^k(s)=t^{-k}st^k.
+\]
+
+Prove that \(t\) has infinite order.
+
+Identify the action of \(R_t^k\) on the incidence tree with the action of \(t^{-k}\).
+
+Apply the fully proved general displacement theorem to obtain
+
+\[
+d_Q(s,R_t^k(s))=2d_Q(s,t).
+\]
+
+Derive:
+
+\[
+R_t^k(s)=s\iff s=t.
+\]
+
+For distinct integers \(i,j\), prove
+
+\[
+d_Q(R_t^i(s),R_t^j(s))=2d_Q(s,t).
+\]
+
+For \(s\neq t\), prove that the integer-indexed orbit is injective and infinite.
+
+## 16. Finite cyclic generalization
+
+For a cyclic factor of finite order \(m\), prove the corresponding displacement identity whenever \(m\) does not divide \(k\).
+
+Establish:
+
+\[
+d_Q(s,R_t^k(s))=
+\begin{cases}
+0,&m\mid k,\\
+2d_Q(s,t),&m\nmid k.
+\end{cases}
+\]
+
+For \(s\neq t\), prove that the right-translation orbit has exactly \(m\) elements.
+
+Handle infinite cyclic factors as a separate case.
+
+Do not use translation-axis arguments for finite-order elements acting elliptically on trees.
+
+## 17. Additional manuscript theorems
+
+After completing the displacement verification, attempt to formalize:
+
+- The tree-action characterization of free quandles.
+- Redundancy of the third stabilizer hypothesis.
+- Metric-preserving automorphism classification.
+- Maximal-clique reconstruction of the incidence tree.
+- Recovery of free rank.
+- Mixed cyclic-factor generalizations.
+
+Prioritize the displacement dependency chain before these additional results.
+
+Do not allow the larger manuscript formalization to prevent completion of the immediate objective.
+
+## 18. Lean repository structure
+
+Organize the verification project approximately as follows:
+
+```text
+verification/lean/
+    lean-toolchain
+    lakefile.toml
+    lake-manifest.json
+    GeometricFreeQuandles.lean
+    GeometricFreeQuandles/
+        TreePaths.lean
+        TreeActions.lean
+        FirstBranch.lean
+        Displacement.lean
+        StabilizerOrbits.lean
+        FreeProductTree.lean
+        FreeQuandle.lean
+        QuandleMetric.lean
+        Orbit.lean
+        FiniteCyclic.lean
+        Rigidity.lean
+        Reconstruction.lean
+    README.md
+    THEOREM_MAP.md
+    VERIFICATION_STATUS.md
+    logs/
+```
+
+Adapt the structure to actual dependencies.
+
+Preserve all existing source files and proofs that remain useful.
+
+## 19. Verification requirements
+
+Run the actual Lean compiler.
+
+Execute `lake build` and retain its complete output.
+
+Resolve all compilation errors in the modules claimed to be complete.
+
+For every principal theorem, run Lean's `#print axioms` command.
+
+Inspect the complete dependency chain.
+
+Reject any result relying on:
+
+- `sorry`.
+- `admit`.
+- `sorryAx`.
+- Unproved custom axioms.
+- Inconsistent assumptions.
+- Circular definitions.
+- Unchecked external proof certificates.
+
+Ordinary foundational axioms used by Lean and Mathlib may be accepted, but document them.
+
+Do not use finite enumeration as a substitute for a universal theorem.
+
+Do not weaken a theorem merely to make it compile without clearly documenting the difference.
+
+## 20. Independent verification audit
+
+Create a theorem-to-source mapping.
+
+For each manuscript theorem, report:
+
+- Exact Lean theorem name.
+- Source file.
+- Mathematical statement.
+- Formal statement.
+- Required hypotheses.
+- Dependency chain.
+- Compilation status.
+- Axiom dependencies.
+- Whether the result is unconditional or conditional.
+- Whether the formal statement matches the manuscript.
+
+Distinguish between:
+
+1. Fully machine-verified results.
+2. Machine-verified conditional results.
+3. Written but uncompiled proofs.
+4. Informal mathematical proofs.
+5. Unresolved formalization gaps.
+
+Do not describe a conditional theorem as a complete verification of the concrete free-quandle construction.
+
+## 21. Prior art and attribution
+
+Attribute the classical elliptic displacement theorem to Jean-Pierre Serre, *Trees*, Section 6.4, Proposition 23, after checking the relevant edition.
+
+The classical formula is
+
+\[
+d(x,gx)=2d(x,\operatorname{Fix}(g)).
+\]
+
+Our theorem is the singleton-fixed-subtree specialization under trivial edge stabilizers.
+
+Do not claim that the classical displacement theorem itself is an original mathematical discovery.
+
+Investigate whether an equivalent theorem is already formalized in Mathlib or another Lean library.
+
+Reuse existing formal results where appropriate and distinguish reused results from newly developed formalizations.
+
+## 22. Manuscript integration
+
+Update the existing JKTR LaTeX manuscript to include:
+
+- The complete displacement proof.
+- The stronger arbitrary-stabilizer orbit theorem.
+- The free-quandle specialization.
+- The finite cyclic specialization.
+- Accurate attribution to Serre.
+- A precise statement of the machine-verification status.
+
+Preserve the official journal formatting.
+
+Preserve the existing common Declaration of AI Use immediately before Acknowledgements.
+
+Retain the previously recorded AI model list for author confirmation.
+
+Update the disclosure to accurately reflect actual formal-verification work.
+
+Do not claim successful Lean verification before the compiler and axiom audit have completed.
+
+Remove author-identifying information.
+
+Do not add figures.
+
+Do not introduce computational-complexity discussions.
+
+## 23. Deliverables
+
+Produce:
+
+1. Complete updated LaTeX manuscript.
+2. Complete Lean 4 project.
+3. Pinned dependency configuration.
+4. Actual Lean compilation logs.
+5. Axiom audit logs.
+6. Theorem-to-source mapping.
+7. Formalization dependency documentation.
+8. Updated mathematical proof audit.
+9. Updated prior-art assessment.
+10. Updated journal submission checklist.
+11. Official journal-formatted PDF, if the publisher template is available.
+12. Complete ZIP archive preserving all existing research materials.
+
+Provide reproducible build instructions.
+
+## 24. Execution and stopping criteria
+
+Begin executing the work immediately.
+
+Do not return another research plan.
+
+The minimum successful outcome is a machine-verified displacement theorem derived directly from connectedness, acyclicity, graph automorphisms, and trivial pointwise edge stabilizers.
+
+The preferred outcome additionally verifies the concrete Bass–Serre incidence tree, the free-quandle metric, and all fixed-point and orbit identities.
+
+Continue through the dependency chain rather than stopping after a conditional metric lemma.
+
+If a dependency is unavailable, investigate alternative implementations.
+
+If a genuine blocker remains, document the exact missing theorem, attempted solutions, compiler errors, and remaining mathematical obligations.
+
+Do not manufacture successful verification logs.
+
+Do not submit the manuscript or pay publication fees.

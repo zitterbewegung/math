@@ -1,0 +1,617 @@
+# Research Project: Exact Arithmetic Classification of Torus-Knot Longitude Detection Degree
+
+## 1. Primary research objective
+
+Determine whether there exists an explicit arithmetic classification of the minimum permutation degree required to detect the preferred longitude of a torus knot.
+
+For a nontrivial knot \(K\), define
+
+\[
+d_\lambda(K)=
+\min\left\{
+m\geq 1:
+\exists \rho:G_K\rightarrow S_m,\quad
+\rho(\lambda_K)\neq 1
+\right\},
+\]
+
+where:
+
+- \(G_K=\pi_1(S^3\setminus K)\) is the knot group.
+- \(\lambda_K\) is the preferred longitude.
+- \(S_m\) is the symmetric group on \(m\) elements.
+- \(\rho\) is a group homomorphism, not necessarily surjective or transitive.
+
+For coprime integers \(a,b>1\), investigate
+
+\[
+d_\lambda(T(a,b)).
+\]
+
+The primary objective is to obtain an exact formula, arithmetic classification, or provably terminating arithmetic procedure that improves upon exhaustive permutation enumeration.
+
+Treat this as an open research question whose current status must first be established through prior-art investigation.
+
+## 2. Research integrity requirements
+
+Do not assume that the proposed invariant, previous results, or research direction is novel.
+
+Do not assume that an exact classification exists.
+
+Maintain separate assessments of:
+
+1. Mathematical correctness.
+2. Novelty relative to existing literature.
+3. Mathematical nontriviality.
+4. Computational usefulness.
+5. Publication significance.
+
+Do not revise an assessment merely because a subsequent instruction expresses skepticism or enthusiasm. Every revision must identify the new mathematical evidence or literature responsible.
+
+Distinguish clearly between:
+
+- Previously established results.
+- Independently verified new results.
+- Conditional theorems.
+- Computational observations.
+- Conjectures.
+- Counterexamples.
+- Failed approaches.
+
+Never fabricate references, theorem numbers, computational results, or proof verification.
+
+## 3. Comprehensive prior-art investigation
+
+Before attempting original proofs, search the mathematical literature for results concerning:
+
+- Quantitative residual finiteness of knot groups.
+- Peripheral subgroup separability.
+- Detection of preferred longitudes in finite quotients.
+- Knot coloring polynomials.
+- Finite permutation representations of knot groups.
+- Finite covers of torus-knot complements.
+- Minimal permutation degrees of finite groups.
+- Triangle groups and their finite quotients.
+- Subgroup growth of torus-knot groups.
+- Permutation representations of free products of cyclic groups.
+- Residual finiteness growth of Seifert-fibered 3-manifold groups.
+- Finite-quotient characterizations of knots.
+- Computational complexity of certifying knot nontriviality.
+
+Investigate in particular the relevant work of Michael Eisermann, Markus Lohrey where applicable, Bardakov, Singh, Baldwin, Sivek, and researchers studying finite covers and permutation representations of torus-knot groups.
+
+Search MathSciNet where accessible, zbMATH, arXiv, Google Scholar, journal publications, and references within the closest papers.
+
+For every relevant result, provide:
+
+- Full bibliographic information.
+- DOI or stable URL.
+- Exact theorem statement where accessible.
+- Assumptions and restrictions.
+- Whether it directly implies any proposed result.
+- What remains mathematically unresolved.
+
+Produce a prior-art comparison matrix.
+
+If the exact classification is already known, explain the existing solution and redirect the research toward a genuinely unresolved extension.
+
+## 4. Establish the mathematical foundations
+
+Use the standard torus-knot group presentation
+
+\[
+G_{a,b}=
+\langle x,y\mid x^a=y^b\rangle.
+\]
+
+Define the central element
+
+\[
+h=x^a=y^b.
+\]
+
+Choose integers \(u,v\) satisfying
+
+\[
+bu+av=1.
+\]
+
+Under compatible orientation and generator conventions, take
+
+\[
+\mu=x^u y^v
+\]
+
+and
+
+\[
+\lambda=h\mu^{-ab}.
+\]
+
+Independently verify these peripheral formulas against standard references, including the dependence on orientation, conjugation, and generator conventions.
+
+Translate longitude detection into the permutation problem
+
+\[
+X^a=Y^b=H,
+\]
+
+\[
+M=X^uY^v,
+\]
+
+\[
+HM^{-ab}\neq I,
+\]
+
+where \(X,Y\in S_m\).
+
+Establish rigorously that the resulting detection degree is independent of the valid Bézout coefficients and peripheral conventions.
+
+Investigate whether a minimal-degree detecting representation must be transitive.
+
+In particular, examine the orbit decomposition argument: if a longitude acts nontrivially on a finite permutation set, at least one orbit must witness its nontrivial action.
+
+Translate the invariant into an equivalent finite-index subgroup or covering-space formulation, distinguishing carefully between normal and nonnormal subgroups.
+
+## 5. Independently recover and audit previous results
+
+Previous exploratory research reported:
+
+1. A possible exact classification when both torus-knot parameters are odd.
+2. A linear upper bound for general torus knots.
+3. Families with unbounded longitude detection degree despite fixed smallest prime factors.
+4. Arithmetic obstructions derived from permutation cycle lengths.
+5. Connections with representations of free products of cyclic groups.
+
+These are unverified research leads, not assumptions.
+
+If supplied with the archives
+
+- `longitude_witness_study.zip`
+- `longitude_degree_followup.zip`
+
+inspect their complete proofs, source code, experimental data, and counterexamples.
+
+If the archives are unavailable, independently reconstruct the results rather than inventing their contents.
+
+For every previous claim, return one of:
+
+- VERIFIED
+- VERIFIED WITH ADDITIONAL ASSUMPTIONS
+- COUNTEREXAMPLE FOUND
+- PROOF GAP
+- INSUFFICIENT INFORMATION
+
+## 6. Develop arithmetic lower bounds
+
+Investigate necessary conditions for a representation to detect the longitude.
+
+Analyze:
+
+- Orders of \(X\), \(Y\), \(H\), and \(M\).
+- Cycle decompositions.
+- Prime-power divisibility.
+- Prime valuations of \(a\), \(b\), and \(ab\).
+- The exponent of \(S_m\).
+- Centralizers of permutations.
+- The structure of transitive permutation groups.
+- Constraints imposed by the central element \(H\).
+- Abelian versus nonabelian image groups.
+
+Use
+
+\[
+\operatorname{exp}(S_m)
+=
+\operatorname{lcm}(1,2,\ldots,m)
+\]
+
+where appropriate.
+
+Determine when the arithmetic constraints force
+
+\[
+HM^{-ab}=I.
+\]
+
+Investigate whether the lower bound can be expressed using:
+
+- Smallest prime divisors.
+- Prime-power factors.
+- Divisors of \(a\) and \(b\).
+- Minimal support sizes.
+- Minimal degrees of nonabelian permutation representations.
+- Arithmetic properties of \(ab\).
+
+Do not assume that detecting a nonabelian image is equivalent to detecting the longitude. Establish the precise relationship.
+
+## 7. Develop constructive upper bounds
+
+Construct explicit permutation representations detecting the longitude.
+
+Investigate:
+
+- Overlapping cycles.
+- Products of disjoint cycles.
+- Dihedral groups.
+- Alternating groups.
+- Symmetric groups.
+- Affine permutation groups.
+- Wreath products.
+- Triangle-group quotients.
+- Finite quotients of \(C_a*C_b\).
+- Imprimitive transitive actions.
+
+The central quotient
+
+\[
+G_{a,b}/\langle h\rangle
+\cong C_a*C_b
+\]
+
+is a natural starting point.
+
+For representations satisfying \(H=I\), longitude detection becomes
+
+\[
+M^{ab}\neq I.
+\]
+
+Determine whether restricting to representations that kill the central element changes the minimum detection degree.
+
+Define
+
+\[
+d_\lambda^{(0)}(T(a,b))
+=
+\min\left\{
+m:
+\exists\rho:G_{a,b}\to S_m,\ 
+\rho(h)=I,\ 
+\rho(\lambda)\neq I
+\right\}.
+\]
+
+Investigate whether
+
+\[
+d_\lambda^{(0)}(T(a,b))
+=
+d_\lambda(T(a,b))
+\]
+
+always holds.
+
+If it fails, classify counterexamples and explain the role of the central element.
+
+For every upper bound, provide an explicit representation or constructive proof.
+
+## 8. Investigate exact arithmetic classification
+
+Partition the problem into meaningful arithmetic cases:
+
+### Case A: Both parameters odd
+
+Investigate whether the detection degree admits a formula involving the smallest prime or prime-power divisors of \(a\) and \(b\).
+
+### Case B: One parameter even
+
+Analyze the additional possibilities introduced by involutions and powers of two.
+
+### Case C: Both parameters prime
+
+Seek an exact classification for
+
+\[
+T(p,q).
+\]
+
+### Case D: Prime-power parameters
+
+Investigate
+
+\[
+T(p^r,q^s).
+\]
+
+### Case E: Fixed smallest prime factors
+
+Determine whether the detection degree can grow without bound while the smallest prime divisors of both parameters remain fixed.
+
+### Case F: Fixed first parameter
+
+For fixed \(a\), investigate the function
+
+\[
+b\mapsto d_\lambda(T(a,b))
+\]
+
+over integers coprime to \(a\).
+
+Determine whether it is bounded, periodic, eventually periodic, or exhibits more complicated arithmetic behavior.
+
+### Case G: Highly composite parameters
+
+Investigate whether divisibility by many small integers suppresses longitude detection in low-degree permutation representations.
+
+Seek a unified theorem covering all cases.
+
+## 9. Computational discovery and verification
+
+Develop a complete Python research implementation using established libraries where appropriate:
+
+- SymPy for number theory and permutation groups.
+- GAP through a subprocess or supported Python interface.
+- SageMath where available.
+- Z3 or another SMT solver.
+- PySAT for Boolean encodings.
+- Regina for independent topological verification where supported.
+- NumPy and pandas for experimental analysis.
+
+Do not require proprietary software.
+
+Implement multiple independent methods.
+
+### Method 1: Exhaustive reference solver
+
+Enumerate permutation representations for small degrees.
+
+Use this as the correctness reference, not the primary scalable algorithm.
+
+### Method 2: Conjugacy-class reduction
+
+Exploit simultaneous conjugation to reduce the search space.
+
+Enumerate canonical cycle types and representatives.
+
+Prove that the reduction preserves completeness.
+
+### Method 3: Centralizer-based enumeration
+
+Enumerate compatible permutations satisfying
+
+\[
+X^a=Y^b.
+\]
+
+Use centralizer structure to eliminate impossible cases.
+
+### Method 4: SAT/SMT solver
+
+Encode permutations, group relations, and nontrivial longitude action as constraints.
+
+Provide independently checkable satisfying witnesses.
+
+For unsatisfiable instances, produce proof certificates where supported.
+
+### Method 5: Arithmetic solver
+
+Implement every proven arithmetic characterization.
+
+Compare its predictions against the independent reference solvers.
+
+### Method 6: Transitive-group enumeration
+
+Use available transitive-group databases to investigate minimal witnesses.
+
+Document database completeness limits.
+
+## 10. Computational experiments
+
+Initially investigate all coprime pairs satisfying
+
+\[
+2\leq a<b\leq 50.
+\]
+
+Extend to larger parameters using arithmetic methods and targeted searches rather than factorial enumeration.
+
+Include targeted families such as:
+
+- \(T(2,b)\).
+- \(T(3,b)\).
+- \(T(3,5)\).
+- \(T(5,7)\).
+- \(T(7,11)\).
+- Prime-power pairs.
+- Highly composite coprime pairs.
+- Pairs with fixed smallest prime divisors.
+
+For each instance record:
+
+- Knot parameters.
+- Crossing number.
+- Genus.
+- Prime factorizations.
+- Proven lower bound.
+- Proven upper bound.
+- Exact detection degree, if established.
+- Minimal detecting representation.
+- Whether the representation is transitive.
+- Whether the central element acts trivially.
+- Solver runtime.
+- Verification status.
+
+Never label a degree exact merely because a smaller witness was not found.
+
+Exactness requires both a detecting representation and a rigorous exclusion of all smaller degrees.
+
+If computational resources are insufficient, report intervals and unresolved cases.
+
+## 11. Connections to computational topology
+
+Investigate relationships between longitude detection degree and established topological quantities:
+
+- Crossing number.
+- Genus.
+- Bridge number.
+- Braid index.
+- Tunnel number.
+- Finite-cover homology.
+- Peripheral subgroup structure.
+
+For torus knots, use the known formulas
+
+\[
+g(T(a,b))=\frac{(a-1)(b-1)}{2}
+\]
+
+and
+
+\[
+c(T(a,b))=
+\min\{(a-1)b,(b-1)a\}.
+\]
+
+Determine whether longitude detection degree provides information not already determined by these quantities.
+
+Investigate whether it gives useful bounds on the size of certificates for knot nontriviality.
+
+Analyze the computational complexity of verifying a permutation witness, including the bit complexity of exponentiation and permutation representation.
+
+Do not infer a polynomial-time unknot-recognition algorithm merely from the existence of finite witnesses.
+
+## 12. Generalizations
+
+Only after obtaining meaningful results for torus knots, investigate:
+
+- Connected sums.
+- Satellite knots.
+- Cable knots.
+- Twist knots.
+- Two-bridge knots.
+- Hyperbolic knots.
+- Iterated torus knots.
+
+Investigate whether connected sums satisfy a formula or inequality involving
+
+\[
+d_\lambda(K_1\#K_2),
+\quad
+d_\lambda(K_1),
+\quad
+d_\lambda(K_2).
+\]
+
+Do not assume that a minimum or maximum formula holds.
+
+Also investigate a broader peripheral detection function
+
+\[
+d_g(K)=
+\min\{m:\exists\rho:G_K\to S_m,\ \rho(g)\neq I\}
+\]
+
+for nontrivial peripheral elements \(g\).
+
+Determine whether this provides a useful quantitative invariant of peripheral subgroup structure.
+
+## 13. Formal verification
+
+Where practical, formalize the central mathematical arguments in Lean 4 with Mathlib.
+
+Prioritize:
+
+- Permutation-order lemmas.
+- Orbit restriction.
+- Transitivity of minimal witnesses.
+- Central quotient reductions.
+- Arithmetic lower bounds.
+- Explicit upper-bound constructions.
+- Exact classification theorems.
+
+Do not claim formal verification for statements containing `sorry`, unproved axioms, or unverified external computations.
+
+## 14. Research execution strategy
+
+Proceed iteratively:
+
+1. Audit the mathematical definitions.
+2. Complete the initial prior-art investigation.
+3. Recover and verify previous claims.
+4. Establish rigorous baseline bounds.
+5. Generate computational data.
+6. Identify arithmetic patterns.
+7. Formulate precise conjectures.
+8. Search systematically for counterexamples.
+9. Attempt proofs.
+10. Strengthen or abandon conjectures based on evidence.
+11. Repeat until reaching a stopping condition.
+
+Do not stop after producing a research plan. Execute as much of the mathematical and computational investigation as the available environment permits.
+
+Maintain a research ledger recording every conjecture, proof attempt, counterexample, and assessment revision.
+
+## 15. Stopping conditions
+
+Terminate with one of the following outcomes:
+
+**COMPLETE_CLASSIFICATION**
+
+An independently verified exact arithmetic characterization for all coprime \(a,b>1\).
+
+**PARTIAL_CLASSIFICATION**
+
+Exact formulas for substantial infinite families, with rigorous bounds for remaining cases.
+
+**STRUCTURAL_ADVANCE**
+
+A new theorem about permutation representations, central quotients, peripheral detection, or covering spaces that substantially advances the classification.
+
+**PRIOR_ART_RESOLUTION**
+
+The proposed problem is already resolved by existing literature.
+
+**CLASSIFICATION_OBSTRUCTION**
+
+A rigorous obstruction to a precisely specified proposed formula or class of formulas.
+
+**NO_SUBSTANTIAL_ADVANCE**
+
+The investigation produces no verified contribution beyond existing literature.
+
+**RESOURCE_LIMITED**
+
+The remaining investigation exceeds available computational resources, with precise unresolved cases and reproducible evidence.
+
+## 16. Required deliverables
+
+Produce:
+
+1. Comprehensive prior-art report.
+2. Mathematical foundations and definitions.
+3. Audit of previous results.
+4. Complete theorem statements and proofs.
+5. Full Python source code.
+6. Independent verification scripts.
+7. Automated tests.
+8. Computational datasets.
+9. Explicit permutation witnesses.
+10. Counterexample registry.
+11. Complexity analysis.
+12. Lean formalizations where practical.
+13. Reproduction instructions.
+14. Research ledger.
+15. Final research assessment.
+
+Package all generated files into a single ZIP archive if the execution environment supports file creation.
+
+Do not provide incomplete code fragments in place of complete source files.
+
+## 17. Final research assessment
+
+Conclude with a theorem-by-theorem table containing:
+
+| Result | Correctness status | Closest prior art | Exact new contribution | Remaining limitations |
+|---|---|---|---|---|
+
+Separately evaluate publication suitability for computational topology, knot theory, computational group theory, and theoretical computer science venues.
+
+Do not restrict the investigation to a previously selected journal.
+
+Recommend publication only if the mathematical contribution and its distinction from prior art can be explicitly established.
+
+Do not assign unsupported numerical probabilities or subjective novelty scores.
+
+The final assessment must remain defensible under both skeptical and favorable questioning without changing unless new evidence is introduced.

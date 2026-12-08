@@ -1,0 +1,507 @@
+# Research directive: Resolve the parallel complexity of free-quandle equality
+
+## 1. Primary objective
+
+Determine the computational complexity of equality in free quandles represented by unshared expression trees.
+
+The syntax is
+
+\[
+t ::= a \mid b \mid t\triangleright t \mid t\triangleleft t.
+\]
+
+The operations satisfy the ordinary quandle axioms, with the faithful free-group interpretation
+
+\[
+G(s\triangleright t)=G(t)^{-1}G(s)G(t),
+\]
+
+\[
+G(s\triangleleft t)=G(t)G(s)G(t)^{-1}.
+\]
+
+Define
+
+\[
+\mathsf{TREE\text{-}QEQ}
+=
+\{(s,t):s=_Qt\}.
+\]
+
+The primary research objective is to establish one of the following:
+
+1. A deterministic uniform NC algorithm, preferably NC¹ or NC².
+2. P-completeness under deterministic logspace reductions.
+3. A tighter complexity classification that substantially narrows the existing gap.
+4. A rigorous obstruction showing why a proposed classification or algorithmic approach cannot hold, subject to explicitly stated complexity assumptions.
+
+Do not treat NC membership and P-completeness as an exhaustive or mutually exclusive dichotomy. A P-complete problem can belong to NC if P = NC. Do not claim unconditional separation unless it is actually proved.
+
+## 2. Existing research baseline
+
+The previous investigation reports:
+
+- TREE-QEQ is in P through compressed free-group equality.
+- TREE-QEQ is NC¹-hard through a reduction from explicit free-group word equality.
+- DAG-QEQ is P-complete, including over two generators.
+- Threshold-one QMIN is computationally equivalent to QEQ under logspace reductions.
+- Quandle trees with logarithmic right-depth admit logarithmic-space equality algorithms.
+- Arbitrary quandle trees cannot always be transformed into equivalent polynomial-size trees with logarithmic right-depth.
+- General compressed free-group equality is P-complete.
+- The power word problem for free groups is in L.
+
+Independently verify these statements and their exact hypotheses before relying on them. Recover previous research artifacts, Lean proofs, source code, and counterexamples when accessible.
+
+Do not assume that previous novelty claims, mathematical arguments, or formalizations are correct merely because they appeared in an earlier report.
+
+## 3. Research priority and execution policy
+
+Investigate one primary direction at a time.
+
+### Phase A: Prioritize NC membership
+
+First attempt to establish a deterministic uniform NC² algorithm for unrestricted TREE-QEQ.
+
+If successful, attempt to improve the classification to NC¹, L, or another tighter class.
+
+If a strategy fails, identify the precise mathematical obstruction, develop a counterexample where possible, and replace the failed strategy with a substantially different one.
+
+Do not abandon the NC direction merely because several obvious approaches fail.
+
+### Phase B: Investigate P-completeness
+
+If the NC direction encounters substantial unresolved barriers, switch the primary investigation to P-hardness.
+
+Attempt to reduce a known P-complete problem to TREE-QEQ while preserving unshared tree syntax and polynomial output size.
+
+If P-hardness is established, combine it with the known polynomial upper bound to obtain P-completeness.
+
+Then revisit the NC direction and identify the implications of any proposed NC algorithm.
+
+### Phase C: Tighten the classification
+
+If neither principal objective is resolved, investigate intermediate classes and restricted problems that could provide a path toward resolution.
+
+Prioritize results that genuinely narrow the complexity interval rather than merely restating known upper bounds.
+
+## 4. Comprehensive prior-art investigation
+
+Conduct an extensive literature search before and throughout the mathematical investigation.
+
+Search primary literature, citations, subsequent work, alternative terminology, and relevant recent preprints concerning:
+
+- Free quandles, racks, and their word problems.
+- Compressed free-group word problems.
+- Restricted straight-line programs.
+- Power words and iterated power words.
+- Compressed conjugation and group circuits.
+- Tree contraction and parallel algebraic evaluation.
+- Arithmetic formulas and circuits over integer matrices.
+- Barrington's theorem and branching programs.
+- Boolean formula and circuit value problems.
+- Tangle machines and colored braid computation.
+- Yang–Baxter computational models.
+- Quandle coloring and Alexander quandles.
+- Free-group automorphisms and compressed normal forms.
+- Parallel string algorithms and recompression.
+- Compressed Dyck languages and cancellation systems.
+- Context-free grammar compression.
+- Bounded-treewidth arithmetic circuits.
+- Parallel algorithms for noncommutative computation.
+
+Identify whether the exact problem has already been classified under another name.
+
+Distinguish direct prior art, immediate corollaries, related techniques, independently derived results, and potentially original theorems.
+
+If the problem is already solved in the literature, recover and verify that solution instead of attempting to manufacture novelty.
+
+## 5. Investigate the NC direction
+
+Use the canonical representation
+
+\[
+G(t)=W(t)^{-1}h(t)W(t),
+\]
+
+where \(h(t)\) is the leftmost generator.
+
+The conjugator satisfies
+
+\[
+W(s\triangleright t)
+=
+W(s)W(t)^{-1}h(t)W(t),
+\]
+
+\[
+W(s\triangleleft t)
+=
+W(s)W(t)^{-1}h(t)^{-1}W(t).
+\]
+
+For equal heads \(h\),
+
+\[
+s=_Qt
+\iff
+W(s)W(t)^{-1}\in\langle h\rangle.
+\]
+
+The fundamental restricted operation is therefore
+
+\[
+F_x(u,v)=uv^{-1}xv.
+\]
+
+Investigate whether this restricted form of semantic duplication permits parallel algorithms unavailable for arbitrary straight-line programs.
+
+### Strategy A1: Parallel cancellation
+
+Develop an algorithm that identifies free cancellations without expanding the represented group words.
+
+Investigate:
+
+- Parallel longest-common-prefix computation.
+- Cancellation dependency graphs.
+- Compressed prefix and suffix matching.
+- Recursive cancellation certificates.
+- Simultaneous cancellation across nested conjugations.
+- Parallel recompression specialized to quandle trees.
+
+Determine whether cancellation dependencies can be resolved in polylogarithmic depth with polynomially many processors.
+
+### Strategy A2: Alternative compressed representations
+
+Attempt polynomial-size transformations into representations with known parallel equality algorithms:
+
+- Power words.
+- Iterated power words.
+- Restricted grammars.
+- Balanced compressed words.
+- Compressed automata.
+- Algebraic branching programs.
+- Hierarchical conjugation normal forms.
+- Other restricted group-expression languages.
+
+Prove that the transformation itself has sufficiently low complexity.
+
+Do not use polynomial-time preprocessing to establish an NC upper bound.
+
+If a proposed representation is insufficient, attempt to prove a lower bound on the representation size required by a specific infinite family.
+
+### Strategy A3: Matrix and arithmetic evaluation
+
+Use faithful free-group embeddings into integer matrix groups, such as
+
+\[
+A=
+\begin{pmatrix}
+1&2\\
+0&1
+\end{pmatrix},
+\qquad
+B=
+\begin{pmatrix}
+1&0\\
+2&1
+\end{pmatrix}.
+\]
+
+Investigate whether the resulting arithmetic computations possess exploitable structural restrictions.
+
+Consider:
+
+- Bounded-width arithmetic branching programs.
+- Bounded-treewidth arithmetic circuits.
+- Low-degree or sparse representations.
+- Parallel modular evaluation.
+- Deterministic identity testing.
+- Noncommutative polynomial identity testing.
+- Chinese remainder reconstruction.
+- Finite quotient separation bounds.
+
+Account explicitly for exponentially large matrix entries.
+
+Do not infer NC membership from polynomial-size arithmetic circuits alone.
+
+If randomized algorithms are obtained, distinguish randomized parallel classes from deterministic NC.
+
+### Strategy A4: Structural decomposition
+
+Investigate decomposition parameters including:
+
+- Right-depth.
+- Alternation depth.
+- Strahler number.
+- Conjugation nesting.
+- Treewidth.
+- Pathwidth.
+- Cancellation width.
+- Essential generator support.
+- Compressed normal-form structure.
+
+Determine whether arbitrary quandle trees possess some structural property that permits efficient parallel evaluation despite exponential semantic expansion.
+
+The previous impossibility result for logarithmic right-depth balancing should be treated as a constraint, not as evidence against every possible decomposition.
+
+### Strategy A5: Finite quotients and invariants
+
+Investigate whether free equality can be determined through a sufficiently small, efficiently computable family of finite quotient tests.
+
+Consider:
+
+- Alexander quandles.
+- Nilpotent group quotients.
+- Magnus expansions.
+- Residually finite groups.
+- Finite permutation representations.
+- Finite conjugation quandles.
+- Residual finiteness growth.
+- Quandle coloring invariants.
+
+Prove completeness of the separating family, not merely soundness.
+
+Construct counterexamples to proposed invariant families that fail to distinguish unequal free-quandle elements.
+
+Account for the number and size of required quotients and the complexity of evaluating them.
+
+## 6. Investigate the P-completeness direction
+
+If NC membership remains unresolved, attempt to establish
+
+\[
+\mathsf{CVP}
+\leq_{\mathrm L}
+\mathsf{TREE\text{-}QEQ}.
+\]
+
+Alternatively, reduce another suitable P-complete problem.
+
+### Strategy B1: Exploit implicit duplication
+
+A quandle expression uses its right operand only once syntactically but twice semantically:
+
+\[
+uv^{-1}xv.
+\]
+
+Investigate whether this implicit duplication can simulate reusable circuit values without explicit DAG sharing.
+
+Develop gadgets for:
+
+- Boolean wire encoding.
+- Fan-out.
+- Copying.
+- AND and OR.
+- NOT.
+- Conditional selection.
+- Register storage.
+- Signal extraction.
+- Nested computation.
+- Composition of arbitrary circuit layers.
+
+The critical requirement is polynomial-size unshared tree output.
+
+A reduction that produces a DAG or expands exponentially does not solve TREE-QEQ.
+
+### Strategy B2: Reduce compressed free-group equality
+
+Attempt
+
+\[
+\mathsf{CompressedFreeGroupWP}
+\leq_{\mathrm L}
+\mathsf{TREE\text{-}QEQ}.
+\]
+
+Investigate whether arbitrary straight-line-program productions can be simulated by nested conjugations.
+
+Consider encodings of multiple intermediate values into a single quandle element, with algebraically defined extraction and update operations.
+
+Explore whether cancellation can function as a mechanism for retrieving or reusing previously encoded values.
+
+### Strategy B3: Braid and Yang–Baxter gadgets
+
+Investigate whether braid computation provides a more efficient representation of reusable Boolean signals.
+
+Use established Yang–Baxter constructions, reversible circuits, and tangle-machine models as starting points.
+
+Determine whether these constructions can be translated into polynomial-size quandle trees without shared references.
+
+Distinguish:
+
+- Finite-quandle evaluation.
+- Universal equality in a free quandle.
+- Designated-strand braid evaluation.
+- Ordinary braid equality.
+- Knot equivalence.
+
+Do not transfer hardness between these problems without a valid reduction.
+
+### Strategy B4: Alternative P-complete source problems
+
+If ordinary circuit value introduces difficult fan-out requirements, investigate other P-complete problems whose structure may better match nested conjugation.
+
+Consider:
+
+- Monotone circuit value.
+- Planar circuit value.
+- Alternating graph accessibility.
+- Horn satisfiability.
+- Context-free grammar productivity.
+- Deterministic computation simulation.
+- Cellular automaton prediction.
+- Compressed algebraic evaluation.
+
+Search for source problems whose computational dependencies naturally fit recursive conjugation and cancellation.
+
+## 7. Counterexample-driven research
+
+For every proposed algorithm, structural lemma, or gadget:
+
+1. State the precise conjecture.
+2. Identify all assumptions.
+3. Derive necessary consequences.
+4. Search for the smallest counterexample.
+5. Test adversarial and randomly generated instances.
+6. Attempt a general mathematical proof.
+7. If false, preserve the counterexample and revise the conjecture.
+8. Determine whether the failure suggests a stronger theorem or a different approach.
+
+Use exhaustive enumeration, SAT/SMT solving, symbolic group computation, and property-based testing where appropriate.
+
+Specifically investigate whether counterexamples can establish:
+
+- Impossibility of particular polynomial-size translations.
+- Failure of proposed parallel cancellation strategies.
+- Unbounded dependency depth.
+- Exponential representation-size separations.
+- Failure of finite invariant families.
+- Inability of particular gadgets to implement fan-out.
+- Conditional barriers to NC membership.
+- Conditional barriers to P-completeness.
+
+Do not confuse a lower bound on a representation or a particular algorithm with a lower bound on the decision problem itself.
+
+Do not claim that TREE-QEQ is outside NC or outside P without a rigorous proof. The established P upper bound must be respected unless independently refuted.
+
+## 8. Autonomous strategy generation
+
+After exhausting the initial strategies, continue generating additional mathematical approaches.
+
+Do not restrict the investigation to the techniques listed in this prompt.
+
+Maintain a research ledger containing:
+
+- Current conjectures.
+- Attempted strategies.
+- Relevant prior art.
+- Proven lemmas.
+- Failed lemmas.
+- Counterexamples.
+- Unresolved proof obligations.
+- Computational evidence.
+- Promising alternative approaches.
+- Reasons for changing research direction.
+
+Rank new strategies according to mathematical plausibility, potential impact, available evidence, and likelihood of resolving the principal classification.
+
+Use independent mathematical perspectives where available, including group theory, universal algebra, computational complexity, formal language theory, proof complexity, and computational topology.
+
+When an approach fails, do not simply repeat it with different terminology. Extract the obstruction and use it to design a genuinely different strategy.
+
+## 9. Formal verification
+
+Formalize all successful mathematical results in Lean 4 using Mathlib where appropriate.
+
+Prioritize:
+
+- Faithful free-quandle representations.
+- Restricted-word translation correctness.
+- Centralizer arguments.
+- Gadget correctness.
+- Composition invariants.
+- Counterexamples.
+- Output-size bounds.
+- Algorithm correctness.
+- Reduction correctness.
+
+Use no `sorry`, unreported axioms, or unjustified hypotheses in completed proofs.
+
+Distinguish fully mechanized theorems from written proofs and imported published results.
+
+If formalizing uniform circuit complexity or logspace machines is impractical, mechanize the mathematical reduction and separately provide a rigorous machine-level complexity argument.
+
+## 10. Computational implementation
+
+Develop reproducible implementations of the most promising algorithms and reductions.
+
+Include:
+
+- Exact free-quandle equality.
+- Compressed group-word evaluation.
+- Tree and DAG representations.
+- Exhaustive small-instance generators.
+- Counterexample search.
+- Boolean gadget synthesis.
+- Complexity instrumentation.
+- Independent verification backends.
+- Adversarial benchmark families.
+
+Measure input size, output size, expansion size, work, dependency depth, runtime, and memory.
+
+Finite experiments must not be presented as proofs of asymptotic complexity.
+
+## 11. Success criteria
+
+The preferred terminal outcomes, in order of research significance, are:
+
+**T1 — Complete parallel classification:** Prove TREE-QEQ is NC¹-complete, NC²-complete, L-complete, or complete for another meaningful parallel complexity class under appropriate weak reductions.
+
+**T2 — P-completeness:** Prove unrestricted TREE-QEQ is P-complete under logspace many-one reductions.
+
+**T3 — Improved upper bound:** Establish deterministic uniform NC membership without an exact completeness classification.
+
+**T4 — Substantial complexity refinement:** Establish a meaningful intermediate complexity bound or a new parameterized classification that materially narrows the unresolved problem.
+
+**T5 — Rigorous structural obstruction:** Prove a significant impossibility or representation lower-bound theorem that eliminates a broad class of proposed solutions.
+
+**T6 — Unresolved:** If the available resources are exhausted without resolving the problem, report the exact remaining mathematical obstacles, preserve all useful partial results, and identify the strongest next strategies.
+
+Do not declare success merely because the known P upper bound or NC¹ lower bound has been reproduced.
+
+## 12. Deliverables
+
+Produce a complete downloadable ZIP containing:
+
+- A mathematical research paper.
+- Full Lean source and build configuration.
+- Complete implementation source code.
+- All tests and raw experimental results.
+- Prior-art search records and bibliography.
+- A theorem and conjecture registry.
+- Counterexample database.
+- Research strategy ledger.
+- Independent mathematical audits.
+- Verification logs.
+- Reproduction instructions.
+- A standalone build script.
+- A concise statement of the strongest established result.
+
+The paper must distinguish established prior art, independently derived consequences, potentially novel results, failed approaches, and unresolved conjectures.
+
+Assess potential publication venues based on the actual contribution, rather than limiting the work to any previously selected venue.
+
+## 13. Final execution instruction
+
+Execute this research program rather than merely proposing it.
+
+Make resolving TREE-QEQ the central priority. Continue developing and testing mathematical strategies while computational resources remain available.
+
+Concentrate on one principal direction at a time. If it succeeds, verify the result independently, formalize it, and then investigate the other direction or tighten the classification.
+
+If an approach fails, preserve its mathematical obstruction and continue with a different approach.
+
+Do not manufacture a solution, novelty claim, complexity separation, or proof to satisfy the requested objective.
+
+The ultimate goal is a correct and independently verifiable resolution of the parallel complexity of free-quandle tree equality.

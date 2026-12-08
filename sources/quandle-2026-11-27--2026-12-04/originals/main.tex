@@ -1,0 +1,101 @@
+\documentclass{ws-jktr}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\markboth{}{Geometric characterizations of free quandles}
+\title{Geometric Characterizations and Metric Rigidity of Free Quandles}
+\maketitle
+\begin{abstract}
+We study free quandles through the Bass--Serre trees of free products of cyclic groups. A tree-action criterion characterizes freeness in terms of cyclic vertex stabilizers and trivial edge stabilizers. The coset vertices carry an inner-invariant integral metric with an exact displacement identity for powers of right translations. We identify the metric-preserving quandle automorphisms and recover the incidence tree and free rank from the metric. The construction extends to mixed finite and infinite cyclic factors, where the periods of right translations determine the factor orders. We also describe subquandles through their induced subgroup actions and distinguish metric reconstruction from reconstruction of the quandle operation.
+\end{abstract}
+\keywords{Free quandles; Bass--Serre trees; quandle metrics; automorphisms; cyclic free products.}
+\ccode{Mathematics Subject Classification 2020: 57K12, 20E06, 20E08, 20E36}
+\section{Introduction}
+Quandles originate in the study of knots and encode conjugation algebraically. The faithful realization of free quandles as conjugates of free generators is classical \cite{joyce,fenn}. We use the free-product tree of the ambient group to organize this realization. Unlike the componentwise Schreier metrics studied in \cite{metrics}, the metric here compares elements even in different inner orbits and is invariant under the entire inner group. It depends on a chosen basis. Our purpose is to derive exact geometric identities, a converse tree-action criterion, and a rigidity statement for this based geometry. The group-theoretic ingredients are standard Bass--Serre theory \cite{serre}; we do not claim a new decomposition theorem for groups.
+\section{Conventions and axes}
+A quandle has idempotent, bijective right translations satisfying right self-distributivity. We use $R_t(s)=s\triangleright t=t^{-1}st$ and $s\triangleleft t=tst^{-1}$. Write $F=F(X)$ and $Q=\{gag^{-1}:g\in F,a\in X\}$, the classical free quandle on $X$. Unless stated otherwise $|X|\ge2$. Conjugation $c_g(s)=gsg^{-1}$ identifies $F$ with $\operatorname{Inn}(Q)$: it is onto since $R_a=c_{a^{-1}}$, and its kernel centralizes every generator and hence is the trivial center of $F$.
+\begin{proposition}
+In the right-labelled Cayley tree of $F$, the map $gag^{-1}\mapsto g\langle a\rangle$ identifies $Q$ with the positively oriented monochromatic lines. Distinct lines intersect in at most one vertex. If $\tau$ is translation length and $D$ is the distance between the lines of $s,t$, then
+\[
+\tau(s^{-1}t)=\begin{cases}0&s=t,\\2+2D&s\ne t.\end{cases}
+\]
+\end{proposition}
+\begin{proof}
+The centralizer of $a$ is $\langle a\rangle$, and abelianization distinguishes the generators. Thus the coset map is bijective. Left multiplication by $gag^{-1}$ translates its line one positive step. Conjugation carries lines by left multiplication, so the operation on lines is $A_s\triangleright A_t=t^{-1}A_s$. Lines of the same label sharing a vertex coincide; different labels cannot share an edge. For intersecting distinct lines choose their common vertex as origin; the product becomes $a^{-1}b$ with $a\ne b$. For disjoint lines choose the endpoints of their shortest bridge as origins. In these coordinates the product is $a^{-1}w b w^{-1}$, where the bridge word $w$ has length $D$, begins with neither $a$ nor $a^{-1}$, and ends with neither $b$ nor $b^{-1}$. This word is cyclically reduced, giving the stated length. The identical case is immediate.
+\end{proof}
+\section{Tree-action criterion}
+\begin{theorem}
+A quandle $Q$ with at least two elements is free if and only if $G=\operatorname{Inn}(Q)$ acts without inversions on a tree admitting an equivariant injection $i:Q\to V(T)$ such that edge stabilizers are trivial and $G_{i(q)}=\langle R_q\rangle$ is infinite cyclic for every $q$. No assumption on the remaining vertex stabilizers is necessary.
+\end{theorem}
+\begin{proof}
+For a free quandle use the free-product tree of $F(X)=*_{a\in X}\langle a\rangle$. Its vertices are group elements and cyclic cosets, and its edges are incidences. The normal form theorem for free products shows that this is a tree: a nonbacktracking closed path would give a nonempty reduced syllable word equal to the identity. The action is by left multiplication and the stabilizer of $g\langle a\rangle$ is $g\langle a\rangle g^{-1}$. The coset map is equivariant under the identification above.
+
+Conversely the decomposition theorem for a tree action with trivial edge groups \cite{serre} expresses $G$ as the free product of representative vertex stabilizers and a free group. Choose the representatives of vertices in $i(Q)$ to be images of orbit representatives $q_j$. For any $h\in G$, $R_{h(q)}=hR_qh^{-1}$. Thus the normal closure of the factors $\langle R_{q_j}\rangle$ is all of $G$, because all right translations generate $G$. Killing these factors in the free product leaves the free product of the other vertex groups and the free group. This quotient is trivial, so all these remaining factors are trivial. Hence $G=*_{j}\langle R_{q_j}\rangle$.
+
+Put $a_j=R_{q_j}^{-1}$. The map $h(q_j)\mapsto ha_jh^{-1}$ is well-defined and bijective onto the union of the generator conjugacy classes: both the orbit stabilizer and the centralizer of $a_j$ equal $\langle a_j\rangle$. Different factors are distinguished in the abelianization. Since $R_t$ acts on $Q$ by evaluation and corresponds to the inverse of the image of $t$, the map preserves the stated quandle operation. This is the free quandle on the $a_j$. The argument permits infinite rank. A singleton is free on one generator but its inner group is trivial, so it is excluded from the criterion.
+\end{proof}
+\section{Metric and orbit geometry}
+Let $B_X$ denote the incidence tree used above, and identify $q$ with its coset vertex $v_q$. Define $d_X(s,t)=d_{B_X}(v_s,v_t)/2$. The bipartition ensures integral values; the metric axioms follow from tree distance. The action of $F$ is isometric, hence so is every inner automorphism. This metric is the graph distance in the graph joining coset vertices that share a group vertex: each length-two segment in the incidence tree gives one edge, and each graph edge lifts to a length-two path.
+\begin{proposition}[Tree displacement]
+Suppose a group acts on a simplicial tree without inversions and with trivial edge stabilizers. If a nonidentity element $g$ fixes a vertex $v$, then for every vertex $x$,
+\[
+ d(x,gx)=2d(x,v).
+\]
+In particular $v$ is its unique fixed vertex.
+\end{proposition}
+\begin{proof}
+For $x=v$ the assertion is immediate. Otherwise the first edge of the unique path from $v$ to $x$ cannot be fixed by $g$. The path from $v$ to $gx$ therefore has a different first edge. In a tree these paths intersect only at $v$, and their concatenation is the geodesic from $x$ to $gx$. Its length is $d(x,v)+d(v,gx)=2d(x,v)$ by invariance of distance. The fixed-vertex assertion follows.
+\end{proof}
+\begin{theorem}
+For every nonzero integer $k$,
+\[
+\operatorname{Fix}(R_t^k)=\{t\},\qquad d_X(s,R_t^k(s))=2d_X(s,t).
+\]
+\end{theorem}
+\begin{proof}
+The nonidentity element $t^{-k}$ fixes $v_t$ and no edge. If $s\ne t$, the first edge of the path from $v_t$ to $v_s$ is moved. Thus the path to $t^{-k}v_s$ leaves along a different edge, and the path between the two endpoints passes through $v_t$. Its length is twice the original distance. The case $s=t$ is immediate. Applying an isometry $R_t^{-i}$ gives the corresponding pairwise distance for distinct orbit indices $i,j$.
+\end{proof}
+In particular the metric is recoverable from the displacement of a right translation once the metric on its orbit is known, and every nonconstant right-translation orbit is infinite and equidistant. This does not imply that the metric is invariant under arbitrary automorphisms.
+\section{Rigidity and reconstruction}
+\begin{theorem}
+For any basis $X$ with at least two elements,
+\[
+\operatorname{Aut}_{\rm iso}(Q,d_X)=F(X)\rtimes\operatorname{Sym}(X).
+\]
+\end{theorem}
+\begin{proof}
+A clique of at least two coset vertices in the distance-one graph lies in the star of a unique group vertex. Indeed two vertices at distance two in the tree have a unique midpoint; a third at distance two from both must be adjacent to that midpoint, by uniqueness of paths. Every maximal clique is therefore a full star, since each coset vertex belongs to a star of size at least two. The basis is the star at the identity. An isometric quandle automorphism sends this maximal clique onto another maximal clique, so sends $a$ to $g\pi(a)g^{-1}$ for a permutation $\pi$ of $X$. This determines the automorphism by freeness. Conversely these maps preserve the incidence tree. The vertex $g$ and the permutation are unique by the star description and the distinct labels. Composition gives the stated semidirect product.
+\end{proof}
+For rank at least three, the partial conjugation $a\mapsto b^{-1}ab$, fixing the other generators, is invertible by the opposite partial conjugation. For a third generator $c$, the original distance is one, whereas the new distance is two, along the coset vertices $b^{-1}\langle a\rangle,\langle b\rangle,\langle c\rangle$. For rank two the classical identity $\ker(\operatorname{Aut}(F_2)\to GL_2(\mathbb Z))=\operatorname{Inn}(F_2)$ implies all quandle automorphisms are isometries: the enveloping group is free on the basis, and an induced automorphism permutes the generator classes in abelianization. This uses the standard rank-two Nielsen theorem; see \cite{mccool} for the basis-conjugating setting.
+\begin{theorem}
+The metric reconstructs the bipartite tree as the incidence graph of its points and maximal distance-one cliques. The common cardinality of maximal cliques is $|X|$.
+\end{theorem}
+\begin{proof}
+The star characterization in the preceding proof identifies each maximal clique with exactly one group vertex. Membership is precisely incidence. This works for infinite cliques as well as finite ones.
+\end{proof}
+The metric does not identify a preferred basis or its labels. Nor does it determine the operation on the underlying set: the group automorphism sending every generator to its inverse induces an isometry on cosets. Interpreted as a permutation of positive conjugates, it conjugates the operation to the inverse operation. These differ, since $R_t^2(s)\ne s$ for distinct $s,t$. Thus metric isometries need not be quandle automorphisms, although the rank determines the abstract free quandle up to isomorphism.
+\section{Mixed cyclic factors}
+Let $G=*_{j\in J}C_{m_j}$, with $|J|\ge2$, $2\le m_j\le\infty$, and distinguished generators $a_j$. Let $Q_G$ be their conjugates. The same coset realization holds: a nonidentity element of a factor fixes its coset vertex and no edge, so its centralizer lies in that factor; distinct factors are distinguished by abelianization. The center is trivial since it lies in two distinct factors. Thus the inner group is $G$. The incidence tree and metric are defined exactly as above. For finite factors the relevant geometry is a fixed vertex, not a hyperbolic axis.
+\begin{theorem}
+For $t$ conjugate to $a_j$, the order of $R_t$ is $m_j$, and every orbit other than $\{t\}$ has that period (infinite if $m_j=\infty$). For every integer $k$ with $t^k\ne1$,
+\[
+d(s,R_t^k(s))=2d(s,t).
+\]
+Moreover the metric-preserving quandle automorphism group is $G\rtimes P$, where $P$ is the group of permutations of $J$ preserving $m_j$.
+\end{theorem}
+\begin{proof}
+The edge-stabilizer argument applies to every nonidentity power, giving the distance and period assertions. The maximal clique argument again forces an isometry preserving the operation to map the distinguished generators to simultaneous conjugates of a permutation of them. Right-translation orders are preserved by quandle automorphisms, so the permutation preserves factor orders. Conversely such permutations extend to group automorphisms and preserve the incidence tree, as do global conjugations. The distinguished generators generate the quandle, so these exhaust the possibilities. Uniqueness follows from the star argument.
+\end{proof}
+The tree-action criterion also holds with cyclic stabilizers of arbitrary nontrivial orders in place of infinite cyclic stabilizers, with the same proof. In this setting the metric recovers the multiset of factor orders from the degrees of coset vertices adjacent to any group vertex. A single cyclic factor yields a singleton quandle and is excluded.
+
+There is also a presentation interpretation. The mixed cyclic quandle is the quotient of the free quandle on the $a_j$ by the identities $R_{a_j}^{m_j}(x)=x$ for every basis element $x$ and each finite $m_j$. Indeed, in any target quandle satisfying these relations on the images, the corresponding powers fix the generated subquandle pointwise. The right translations therefore define an action of the cyclic free product on that subquandle, sending $a_j$ to the inverse right translation. The coset formula $g\langle a_j\rangle\mapsto g(a_j)$ defines the unique homomorphism extending the chosen images. This proves the presentation by its universal property. When all orders equal $m$, this is the free $m$-quandle, namely the free object with $R_t^m=1$.
+\section{Subquandles}
+The freeness of subquandles of free quandles is established in \cite{sub}. The following description relates it to the ambient action. Let $S\subseteq Q$ be a nonempty subquandle, closed under both operations, and let $H=\langle S\rangle\le F$. Then $S$ is invariant under $H$. For each $s\in S$, its vertex stabilizer in $H$ is exactly $\langle s\rangle$, since $s\in H$. Applying the free-product decomposition to the action of $H$ on the ambient tree, and killing the factors corresponding to $H$-orbits in $S$, shows that all remaining vertex stabilizers and the free factor are trivial: $H$ is generated by $S$. Thus the orbit representatives form a free group basis of $H$ and a free quandle basis of $S$. In particular $S$ consists of exactly those positive generator conjugates of $F$ that lie in $H$. To see the last assertion, any such conjugate fixes a vertex with nontrivial $H$-stabilizer, which must be in $S$ by the preceding decomposition. This recovers the known freeness theorem and provides a stabilizer interpretation; we make no priority claim for this corollary.
+\section{Conclusion}
+The tree-action criterion, exact displacement formula and isometric automorphism classification describe a based geometric structure on free quandles and mixed cyclic analogues. The construction is distinct from a componentwise word metric. Further comparison with intrinsic quandle metrics and existing free-product geometry is needed to establish the precise novelty of these formulations.
+\section*{Declaration of AI Use}
+During the development of this research and preparation of the manuscript, AI-assisted tools were used for mathematical exploration, conjecture formulation, examination of proof strategies, literature discovery, computational checks, source-code development, manuscript organization and language refinement. OpenAI ChatGPT (GPT-6.2) was used in preparing this draft. The broader research-program disclosure lists GPT-6, GPT-6.1 and GPT-6.2 (including Pro and Ultra configurations), OpenAI Codex, and Anthropic Claude (Opus 5.5, Fable 5.2 and Sonnet 5.5); applicability of these additional tools to this manuscript requires author confirmation. The author is responsible for reviewing and verifying all contributions and for the accuracy, originality and integrity of the final manuscript. AI systems are not authors. Human review and publisher-format confirmation remain pending.
+\section*{Acknowledgements}
+Funding and acknowledgements are to be confirmed by the author.
+\bibliographystyle{ws-jktr}
+\bibliography{references}
+\end{document}

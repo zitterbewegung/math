@@ -14,7 +14,7 @@ Let `r_m(K)=#{(a,b) in A^2:(a-m)(b-m)=K}`.
 | PS-002 | PROVED | Every affine line has an explicit factor/fiber description |
 | PS-003 | PROVED | `sum r_m(K)^2=n^4-E_+(A)+p(2n^2-n)` |
 | PS-004 | PROVED | Correct exact formula for three-point lines, with diagonal and vertical correction |
-| PS-005 | FAILED_DISPROVED | Unqualified conjecture `sum r^3 << n^4+n^6/p` fails for singleton `A` |
+| PS-005 | DISPROVED | Unqualified conjecture `sum r^3 << n^4+n^6/p` fails for singleton `A` |
 | PS-006 | OPEN_GAP | Find a sharp, correctly normalized third-moment estimate |
 | PS-007 | REPORTED_UNVERIFIED | Conjugation formula for structured Möbius family; `T` and `lambda` not specified in source |
 | PS-008 | OPEN_GAP | Uniform sum of projective-linearized slices |

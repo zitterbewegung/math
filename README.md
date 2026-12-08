@@ -1,4 +1,4 @@
-# daBook — mathematical research archive
+# math — mathematical research archive
 
 A versioned catalogue of theorems, lemmas, conjectures, counterexamples, failed
 approaches, and proof gaps from the **daBook** mathematical research project.
@@ -34,27 +34,24 @@ from the inclusion of a research note here.
 With Python 3.10 or later, from the root:
 
 ```bash
-python -m unittest discover -s tests -v
-python scripts/check_catalog.py
+python3 -m unittest discover -s tests -v
+python3 scripts/check_catalog.py
 ```
 
 These tests check finite-field identities exhaustively over small prime fields
 and audit metadata links. They are **not** replacements for a proof.
 
-## Publishing to the existing GitHub repository
+## Release preparation and publication
 
-The archive is a **local Git repository** with commit history. Publication in
-this environment was blocked by a GitHub integration permission error (HTTP
-403), so no remote push is claimed. With an authenticated local Git CLI, use:
+The local branch `archive/dabook-initial-research-release` preserves both the
+existing repository history and all four supplied archive commits. The existing
+Apache-2.0 LICENSE is retained. Publication awaits separate authorization;
+GitHub CLI authentication/write access has not been established in this session.
+See [release audit](reports/RELEASE_AUDIT.md) and [PR draft](reports/PULL_REQUEST.md).
 
-```bash
-bash scripts/publish_to_github.sh
-```
-
-This clones `zitterbewegung/dabook`, overlays these files on a *new review
-branch*, retains unrelated files and the existing license, pushes that branch,
-and offers a draft pull request when `gh` is installed. It does not update
-`main` or force-push. The script requires `git`, `rsync`, and Python 3.
+`bash scripts/publish_to_github.sh` runs checks only. After separate approval,
+`push-approved` transmits the branch; `pr-approved` creates the draft PR and
+requires its own approval. Neither command merges or force-pushes.
 
 ## Scope and coverage limitation
 
@@ -79,3 +76,7 @@ README. Submit missing source transcripts, counterexamples, precise theorem
 statements, and formal proof files by pull request. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 This repository is not affiliated with or endorsed by OpenAI's math repository.
+
+## Quandle research archive — December 4, 2026
+
+See [weekly report](reports/QUANDLE_WEEK_2026-12-04.md) and [source inventory](sources/quandle-2026-11-27--2026-12-04/README.md). No new verified proofs are asserted.
