@@ -14,12 +14,6 @@ families chiefly preserve research questions and reported intermediate results.
 | [F006](families/F006-elliptic-ecdlp/README.md) | Elliptic curves / algorithms | Box Coppersmith, elliptic energy, ECDLP | No complete proof recovered | Open |
 | [F007](families/F007-finite-field-phases/README.md) | Finite fields / algebraic geometry | Rational phases, split quadrics, branch contact, mixed Tate | No complete proof recovered | Open/reported |
 | [F008](families/F008-ulam-primes/README.md) | Prime sequences | Ulam's recursively generated prime sequence | No complete proof recovered | Open |
-| [F009](families/F009-free-quandle-equality/README.md) | Algebra / topology / computation | Free-quandle expression equality and parallel complexity | Historical drafts; see inventory | Reported/open |
-| [F010](families/F010-quandle-small-prime-separation/README.md) | Algebra / topology / computation | Small-prime separation and number theory | Historical drafts; see inventory | Reported/open |
-| [F011](families/F011-quandle-braid-equality/README.md) | Algebra / topology / computation | Braid equality, folds and reductions | Historical drafts; see inventory | Reported/open |
-| [F012](families/F012-quandle-knot-link-invariants/README.md) | Algebra / topology / computation | Knot and link invariants, finite covers and algorithms | Historical drafts; see inventory | Reported/open |
-| [F013](families/F013-free-quandle-geometry/README.md) | Algebra / topology / computation | Geometric characterizations and metric rigidity of free quandles | Historical drafts; see inventory | Reported/open |
-| [F014](families/F014-quandle-minimization-calculus/README.md) | Algebra / topology / computation | Quandle minimization, lambda calculus and algebraic models | Historical drafts; see inventory | Reported/open |
 
 ## Verified-in-this-archive claim index
 

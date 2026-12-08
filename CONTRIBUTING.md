@@ -5,7 +5,7 @@
 2. Assign `PROVED` only after a full proof is placed in `preprints/` or the
    appropriate family ledger. Computational checks alone use
    `COMPUTATIONAL_EVIDENCE`. Never infer an independent proof from a chat label.
-3. Supply a counterexample and exact scope when marking `DISPROVED`.
+3. Supply a counterexample and exact scope when marking `FAILED_DISPROVED`.
 4. Record novelty and precedence separately from correctness. Cite the
    literature, including later concurrent results.
 5. Add Lean only after checking toolchain, dependencies, unsolved goals,

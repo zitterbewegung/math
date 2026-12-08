@@ -12,7 +12,6 @@
 - Keep failed approaches, original source material, and correction history.
 - When revising, maintain all unrelated code and artifacts; include complete
   replacements and tests.
-
 - Do not publish branches, PRs, issues, comments, or other outward-facing content
   without a separate explicit user go-ahead for each transmission. Prepare the
   complete reviewable draft first. The default publishing-script mode checks only.
