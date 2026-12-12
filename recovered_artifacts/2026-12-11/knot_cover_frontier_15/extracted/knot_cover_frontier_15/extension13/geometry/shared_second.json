@@ -1,0 +1,314 @@
+{
+  "setup_seconds": 1.4493656000013289,
+  "seconds_per_discovery_plus_replay": 1,
+  "rows": [
+    {
+      "id": "11a_311.direct",
+      "verdict": "equivalent",
+      "status": "verified",
+      "certificate": {
+        "algorithm": "snappy-verified-signed-canonical-v1",
+        "id": "dde64ccdb98edb5eadffdda8d77441a8e821d9699e848b0fac3adb43716779cd",
+        "input_sha256": "dde64ccdb98edb5eadffdda8d77441a8e821d9699e848b0fac3adb43716779cd",
+        "signatures": [
+          "qLPLwAPLwAPkbcdefghjilkmnopppxvvaaaaaaaaaaaagb_aBbc",
+          "qLPLwAPLwAPkbcdefghjilkmnopppxvvaaaaaaaaaaaagb_aBbc"
+        ],
+        "decision": "equivalent"
+      },
+      "cusp_matrices": [
+        [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "wall_seconds": 0.520402688998729
+    },
+    {
+      "id": "11a_311.sign_negated",
+      "verdict": "inequivalent",
+      "status": "verified",
+      "certificate": {
+        "algorithm": "snappy-verified-signed-canonical-v1",
+        "id": "a89d778db07cac9067750c75a77817d1840dec23d91d0713de3ecaea33bf7d89",
+        "input_sha256": "a89d778db07cac9067750c75a77817d1840dec23d91d0713de3ecaea33bf7d89",
+        "signatures": [
+          "qLLPwAPLwAPkccdefhgjilkmnpoppqffaaaaaaaaaaaagb_aBbC",
+          "qLPLwAPLwAPkbcdefghjilkmnopppxvvaaaaaaaaaaaagb_aBbc"
+        ],
+        "decision": "inequivalent"
+      },
+      "cusp_matrices": [
+        [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ]
+      ],
+      "wall_seconds": 0.34635060700020404
+    },
+    {
+      "id": "11a_230.direct",
+      "verdict": "equivalent",
+      "status": "verified",
+      "certificate": {
+        "algorithm": "snappy-verified-signed-canonical-v1",
+        "id": "e3cdf69fe68d3de2cf59603cb16617f088dfacfb700e7728ab9126bab36fb589",
+        "input_sha256": "e3cdf69fe68d3de2cf59603cb16617f088dfacfb700e7728ab9126bab36fb589",
+        "signatures": [
+          "qLPLwAPLwAPkbcdfehgjiklmnpoppxvvaaaaaaaaaaaagb_BbcD",
+          "qLPLwAPLwAPkbcdfehgjiklmnpoppxvvaaaaaaaaaaaagb_BbcD"
+        ],
+        "decision": "equivalent"
+      },
+      "cusp_matrices": [
+        [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "wall_seconds": 0.34305151799708256
+    },
+    {
+      "id": "11a_230.sign_negated",
+      "verdict": "inequivalent",
+      "status": "verified",
+      "certificate": {
+        "algorithm": "snappy-verified-signed-canonical-v1",
+        "id": "e140b457b869a0d825ece05f0a582a7fa1563792665ecd95972aa97c7fe416c5",
+        "input_sha256": "e140b457b869a0d825ece05f0a582a7fa1563792665ecd95972aa97c7fe416c5",
+        "signatures": [
+          "qLLPwAPLwAPkccdefghjilknmpopphggaaaaaaaaaaaacv_aBbF",
+          "qLPLwAPLwAPkbcdfehgjiklmnpoppxvvaaaaaaaaaaaagb_BbcD"
+        ],
+        "decision": "inequivalent"
+      },
+      "cusp_matrices": [
+        [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ]
+      ],
+      "wall_seconds": 0.35685497899976326
+    },
+    {
+      "id": "12a_279.direct",
+      "verdict": "equivalent",
+      "status": "verified",
+      "certificate": {
+        "algorithm": "snappy-verified-signed-canonical-v1",
+        "id": "482c3c48aea8c4544145eadd689323861de8fca76de54d208734a94d82aa7185",
+        "input_sha256": "482c3c48aea8c4544145eadd689323861de8fca76de54d208734a94d82aa7185",
+        "signatures": [
+          "wLLPwvzzAwQLQAPkccdefhjmllpnoqrstrruvvvqffaabgaagbgbaaaacvaacv_BacB",
+          "wLLPwvzzAwQLQAPkccdefhjmllpnoqrstrruvvvqffaabgaagbgbaaaacvaacv_BacB"
+        ],
+        "decision": "equivalent"
+      },
+      "cusp_matrices": [
+        [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "wall_seconds": 0.6477511970006162
+    },
+    {
+      "id": "12a_279.sign_negated",
+      "verdict": "inequivalent",
+      "status": "verified",
+      "certificate": {
+        "algorithm": "snappy-verified-signed-canonical-v1",
+        "id": "feb23639fce4ca35e6ec2857621981b70f54bc043d3cdc62590afdf5363aad4b",
+        "input_sha256": "feb23639fce4ca35e6ec2857621981b70f54bc043d3cdc62590afdf5363aad4b",
+        "signatures": [
+          "wLLPwvzPLALPQAPkccdfehkjnlonptsrqrruvvvhggaavacacvcvaaaagbaaof_BaCB",
+          "wLLPwvzzAwQLQAPkccdefhjmllpnoqrstrruvvvqffaabgaagbgbaaaacvaacv_BacB"
+        ],
+        "decision": "inequivalent"
+      },
+      "cusp_matrices": [
+        [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ]
+      ],
+      "wall_seconds": 0.5604901149999932
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+[
+  {
+    "case": "hidden20",
+    "method": "dd",
+    "batch": "baselines",
+    "checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "hidden20",
+    "method": "qsim",
+    "batch": "baselines",
+    "checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "hidden20",
+    "method": "ours",
+    "batch": "original",
+    "checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "hidden20",
+    "method": "dd",
+    "batch": "repeat20_a",
+    "checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "hidden20",
+    "method": "ours",
+    "batch": "repeat20_a",
+    "checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "hidden20",
+    "method": "qsim",
+    "batch": "repeat20_a",
+    "checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "hidden20",
+    "method": "tensor",
+    "batch": "repeat20_a",
+    "checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "hidden20",
+    "method": "walsh",
+    "batch": "repeat20_a",
+    "checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "hidden20",
+    "method": "dd",
+    "batch": "repeat20_b",
+    "checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "hidden20",
+    "method": "ours",
+    "batch": "repeat20_b",
+    "checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "hidden20",
+    "method": "qsim",
+    "batch": "repeat20_b",
+    "checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "hidden20",
+    "method": "tensor",
+    "batch": "repeat20_b",
+    "checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "hidden20",
+    "method": "walsh",
+    "batch": "repeat20_b",
+    "checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "hidden20",
+    "method": "tensor",
+    "batch": "tensor_retry",
+    "checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "hidden20",
+    "method": "walsh",
+    "batch": "walsh",
+    "checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "hidden30",
+    "method": "ours",
+    "batch": "original",
+    "checked": 128,
+    "off_support": 0
+  },
+  {
+    "case": "hidden40",
+    "method": "ours",
+    "batch": "original",
+    "checked": 128,
+    "off_support": 0
+  },
+  {
+    "case": "hidden50",
+    "method": "ours",
+    "batch": "original",
+    "checked": 128,
+    "off_support": 0
+  },
+  {
+    "case": "random20",
+    "method": "dd",
+    "batch": "baselines",
+    "checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "random20",
+    "method": "qsim",
+    "batch": "baselines",
+    "checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "random20",
+    "method": "tensor",
+    "batch": "baselines",
+    "checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "random20",
+    "method": "dd",
+    "batch": "repeat20_a",
+    "checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "random20",
+    "method": "qsim",
+    "batch": "repeat20_a",
+    "checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "random20",
+    "method": "tensor",
+    "batch": "repeat20_a",
+    "checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "random20",
+    "method": "walsh",
+    "batch": "repeat20_a",
+    "checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "random20",
+    "method": "dd",
+    "batch": "repeat20_b",
+    "checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "random20",
+    "method": "qsim",
+    "batch": "repeat20_b",
+    "checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "random20",
+    "method": "tensor",
+    "batch": "repeat20_b",
+    "checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "random20",
+    "method": "walsh",
+    "batch": "repeat20_b",
+    "checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "random20",
+    "method": "walsh",
+    "batch": "walsh",
+    "checked": 1000,
+    "off_support": 0
+  }
+]

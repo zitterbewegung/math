@@ -1,0 +1,11 @@
+{
+  "python": "3.12.16",
+  "pennylane": "0.45.1",
+  "numpy": "2.5.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+  "visible_cpus": 9,
+  "available_to_process": 9,
+  "wheel_sha256": "d3d488d470c21e9bd1db32ccf4bec4e236d9ddfba7973098c9f7e5e2016a32dd",
+  "installed_wheel_regression_tests": 100
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "pos-5_2",
+    "method": "closed-braid-word-paths",
+    "verdict": "equivalent",
+    "replay_seconds": [
+      9.629499982111156e-05,
+      5.4191998060559854e-05,
+      4.8432997573399916e-05,
+      4.378599987830967e-05,
+      4.314499892643653e-05
+    ],
+    "median_replay_seconds": 4.8432997573399916e-05
+  },
+  {
+    "id": "pos-6_1",
+    "method": "closed-braid-word-paths",
+    "verdict": "equivalent",
+    "replay_seconds": [
+      0.00010629000098560937,
+      9.618500189390033e-05,
+      9.121699986280873e-05,
+      9.065699850907549e-05,
+      9.090700041269884e-05
+    ],
+    "median_replay_seconds": 9.121699986280873e-05
+  },
+  {
+    "id": "pos-7_2",
+    "method": "reduced-stabilized-conjugacy",
+    "verdict": "equivalent",
+    "replay_seconds": [
+      0.0013193970007705502,
+      0.0013722369985771365,
+      0.0012877400004072115,
+      0.0012899440007458907,
+      0.001355442000203766
+    ],
+    "median_replay_seconds": 0.0013193970007705502
+  },
+  {
+    "id": "pos-7_3",
+    "method": "closed-braid-word-paths",
+    "verdict": "equivalent",
+    "replay_seconds": [
+      5.9419999161036685e-05,
+      4.96949978696648e-05,
+      4.784200064023025e-05,
+      4.6900997404009104e-05,
+      4.6749999455641955e-05
+    ],
+    "median_replay_seconds": 4.784200064023025e-05
+  },
+  {
+    "id": "pos-7_4",
+    "method": "closed-braid-word-paths",
+    "verdict": "equivalent",
+    "replay_seconds": [
+      0.00042580199806252494,
+      0.0004048099981446285,
+      0.00041269099892815575,
+      0.00041036900074686855,
+      0.0004037280014017597
+    ],
+    "median_replay_seconds": 0.00041036900074686855
+  },
+  {
+    "id": "pos-7_5",
+    "method": "closed-braid-word-paths",
+    "verdict": "equivalent",
+    "replay_seconds": [
+      6.624900197493844e-05,
+      6.395599848474376e-05,
+      7.643500066478737e-05,
+      6.262500028242357e-05,
+      6.26540022494737e-05
+    ],
+    "median_replay_seconds": 6.395599848474376e-05
+  }
+]

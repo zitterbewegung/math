@@ -1,0 +1,145 @@
+{
+  "unique_old_pairs": 85,
+  "unique_new_pairs": 55,
+  "old_new_pair_overlap": 0,
+  "old_new_literal_braid_overlap": 0,
+  "unique_equivalent_knot_labels": 17,
+  "families": {
+    "all": {
+      "n": 55,
+      "geometry_verified": 55,
+      "previous_results": {
+        "inconclusive": 28,
+        "timeout": 4,
+        "moves": 2,
+        "projective-class": 19,
+        "quandle": 2
+      },
+      "previous_verified": 23,
+      "previous_discovery_median_ms_on_successes": 21.295795500009262,
+      "previous_replay_median_ms_on_successes": 4.606852500728564,
+      "with_normal_form_results": {
+        "inconclusive": 27,
+        "timeout": 4,
+        "moves": 2,
+        "projective-class": 19,
+        "quandle": 2,
+        "garside-closure": 1
+      },
+      "with_normal_form_verified": 24,
+      "with_normal_form_discovery_median_ms_on_successes": 22.035675500319485,
+      "with_normal_form_replay_median_ms_on_successes": 4.593027249939041,
+      "geometry_discovery_median_ms": 178.486604,
+      "geometry_discovery_median_wall_ms": 189.55456900000001,
+      "geometry_replay_median_ms": 189.940959,
+      "geometry_replay_median_wall_ms": 204.62750499999999
+    },
+    "alexander_jones_tie": {
+      "n": 33,
+      "geometry_verified": 33,
+      "previous_results": {
+        "projective-class": 19,
+        "quandle": 2,
+        "timeout": 1,
+        "inconclusive": 11
+      },
+      "previous_verified": 21,
+      "previous_discovery_median_ms_on_successes": 23.75798550019681,
+      "previous_replay_median_ms_on_successes": 4.787609499544487,
+      "with_normal_form_results": {
+        "projective-class": 19,
+        "quandle": 2,
+        "timeout": 1,
+        "inconclusive": 11
+      },
+      "with_normal_form_verified": 21,
+      "with_normal_form_discovery_median_ms_on_successes": 23.864187999606656,
+      "with_normal_form_replay_median_ms_on_successes": 4.629689000466897,
+      "geometry_discovery_median_ms": 282.880061,
+      "geometry_discovery_median_wall_ms": 296.144233,
+      "geometry_replay_median_ms": 308.961447,
+      "geometry_replay_median_wall_ms": 324.63341299999996
+    },
+    "independent_positive": {
+      "n": 10,
+      "geometry_verified": 10,
+      "previous_results": {
+        "inconclusive": 5,
+        "timeout": 3,
+        "moves": 2
+      },
+      "previous_verified": 2,
+      "previous_discovery_median_ms_on_successes": 0.26095074963450315,
+      "previous_replay_median_ms_on_successes": 0.23673475016039447,
+      "with_normal_form_results": {
+        "inconclusive": 5,
+        "timeout": 3,
+        "moves": 2
+      },
+      "with_normal_form_verified": 2,
+      "with_normal_form_discovery_median_ms_on_successes": 0.1701065002635005,
+      "with_normal_form_replay_median_ms_on_successes": 0.20953850025762222,
+      "geometry_discovery_median_ms": 144.96678300000002,
+      "geometry_discovery_median_wall_ms": 158.67134349999998,
+      "geometry_replay_median_ms": 156.21812949999997,
+      "geometry_replay_median_wall_ms": 172.7436435
+    },
+    "published_exchange": {
+      "n": 12,
+      "geometry_verified": 12,
+      "previous_results": {
+        "inconclusive": 12
+      },
+      "previous_verified": 0,
+      "previous_discovery_median_ms_on_successes": null,
+      "previous_replay_median_ms_on_successes": null,
+      "with_normal_form_results": {
+        "inconclusive": 11,
+        "garside-closure": 1
+      },
+      "with_normal_form_verified": 1,
+      "with_normal_form_discovery_median_ms_on_successes": 0.5627239997920697,
+      "with_normal_form_replay_median_ms_on_successes": 0.3239484994992381,
+      "geometry_discovery_median_ms": 152.269186,
+      "geometry_discovery_median_wall_ms": 167.85827899999998,
+      "geometry_replay_median_ms": 155.78225350000002,
+      "geometry_replay_median_wall_ms": 169.2781005
+    }
+  },
+  "new_with_braid": [
+    "exchange-7_7"
+  ],
+  "new_with_geometry": [
+    "pos-5_2",
+    "pos-6_1",
+    "pos-7_2",
+    "pos-7_3",
+    "pos-7_4",
+    "pos-7_5",
+    "pos-7_6",
+    "pos-7_7",
+    "tie-11a_2-11a_116",
+    "tie-11a_19-11a_25",
+    "tie-11a_24-11a_26",
+    "tie-11a_44-11a_47",
+    "tie-11a_57-11a_231",
+    "tie-11a_252-11a_254",
+    "tie-11n_35-11n_43",
+    "tie-11n_39-11n_45",
+    "tie-11n_40-11n_46",
+    "tie-11n_41-11n_47",
+    "tie-11n_73-11n_74",
+    "tie-11n_151-11n_152",
+    "exchange-6_1",
+    "exchange-7_2",
+    "exchange-7_4",
+    "exchange-7_6",
+    "exchange-8_4",
+    "exchange-8_6",
+    "exchange-8_8",
+    "exchange-8_11",
+    "exchange-8_13",
+    "exchange-8_14",
+    "exchange-8_15"
+  ]
+}

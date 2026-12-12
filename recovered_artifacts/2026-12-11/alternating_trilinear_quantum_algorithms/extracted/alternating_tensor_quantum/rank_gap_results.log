@@ -1,0 +1,9 @@
+Rank-gap recovery validation
+All computation below is a classical state-vector simulation.
+PASS n=5, h=4, r=1: all 32 contractions independently checked; exact gap; 1 full state-vector identities; 12/12 recovery runs.
+PASS n=8, h=6, r=2: all 256 contractions independently checked; exact gap; 2 full state-vector identities; 12/12 recovery runs.
+PASS n=11, h=8, r=3: all 2048 contractions independently checked; exact gap; 3 full state-vector identities; 12/12 recovery runs.
+PASS promise necessity: n=4,r=1 has an isotropic 3-space but universal rank predicate; 32 zero Fourier samples exhaust the recovery budget.
+PASS maximal-versus-maximum counterexample: a nonextendible isotropic 3-space and an isotropic 4-space for the same nonzero alternating tensor on F_2^5.
+PASS codimension-zero boundary case: zero tensor, ambient isotropic space, no oracle calls.
+PASS all validations in 1.885 seconds.

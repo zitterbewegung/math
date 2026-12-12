@@ -1,0 +1,9 @@
+Exhaustive comparisons covered 12800 contractions on 20 scrambled tensors.
+All 63 malformed, rank-gap, and degeneracy checks rejected as required.
+Coincident-kernel six-dimensional blocks merged into dimensions 6 and 12.
+n,r,blocks,b,seed,anf_terms,verify_anf_seconds,verify_tensor_seconds,W_only_tensor_seconds
+19,3,2,8,77,570,0.001131,0.000585,0.000673
+37,5,4,8,77,4236,0.007291,0.003377,0.004071
+82,10,9,8,77,45044,0.078217,0.020960,0.039368
+118,14,13,8,77,134979,0.236458,0.053665,0.091291
+172,20,19,8,77,410449,0.886733,0.154798,0.271424

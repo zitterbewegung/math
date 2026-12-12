@@ -1,0 +1,63 @@
+{
+  "pair": [
+    [
+      1,
+      []
+    ],
+    [
+      2,
+      [
+        1,
+        1,
+        1
+      ]
+    ]
+  ],
+  "id": "unknot-trefoil",
+  "post_holdout": true,
+  "discovery_s": 0.47813373999815667,
+  "raw_regina_s": 0.6112132680027571,
+  "raw_regina_verified": true,
+  "certificate": {
+    "method": "cover-homology",
+    "version": 1,
+    "pair_sha256": "f4033376ca7cd6980a6caabdceaddd1b689c1697301ae5a23694788c7cf39d20",
+    "separating_degree": 7,
+    "spectra": [
+      {
+        "degree": 7,
+        "left": [
+          [
+            [
+              0
+            ],
+            1
+          ]
+        ],
+        "right": [
+          [
+            [
+              0
+            ],
+            1
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            4
+          ],
+          [
+            [
+              2,
+              2,
+              0
+            ],
+            2
+          ]
+        ]
+      }
+    ]
+  }
+}

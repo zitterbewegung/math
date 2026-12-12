@@ -1,0 +1,18 @@
+{
+  "certified_cubic_defects": 1,
+  "complex_unary_and_global_phases": true,
+  "detector_inputs": [
+    "n",
+    "public_phase"
+  ],
+  "exact_events_checked": 729,
+  "input_state": 37,
+  "irrational_reference_outcomes": 40,
+  "mode_pair_peak": 36,
+  "nonzero_fourier_characters": 6,
+  "qubits": 6,
+  "reference_normalization_exact": true,
+  "reference_outcomes": 64,
+  "seed": 311,
+  "success": true
+}

@@ -1,0 +1,7 @@
+10 64 independent local-Walsh/pair-gap comparisons passed
+37 64 independent local-Walsh/pair-gap comparisons passed
+82 64 independent local-Walsh/pair-gap comparisons passed
+118 64 independent local-Walsh/pair-gap comparisons passed
+172 64 independent local-Walsh/pair-gap comparisons passed
+Private discovery succeeds even with a cubic residual; simulator correctly rejects it.
+320 large-audit comparisons; ALL CHECKS PASSED

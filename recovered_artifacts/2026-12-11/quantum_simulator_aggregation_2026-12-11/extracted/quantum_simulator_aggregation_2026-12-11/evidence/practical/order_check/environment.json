@@ -1,0 +1,15 @@
+{
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.12.16 (main, Oct 25 2026, 18:24:37) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "repeats": 5,
+  "timeout_seconds_per_worker": 75,
+  "vector_budget_gib": 2,
+  "versions": {
+    "qsimcirq": "0.22.1",
+    "cirq-core": "1.7.0",
+    "qiskit": "2.6.3",
+    "qiskit-aer": "0.18.4",
+    "stim": "1.16.0",
+    "numpy": "2.5.5"
+  }
+}

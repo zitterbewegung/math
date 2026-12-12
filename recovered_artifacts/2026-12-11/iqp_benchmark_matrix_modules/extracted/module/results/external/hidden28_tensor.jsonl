@@ -1,0 +1,3 @@
+{"stage": "boot", "peak_mib": 29.47265625}
+{"stage": "prepared", "peak_mib": 29.59765625, "prep_s": 0.005672629999935452, "meta": {}}
+{"stage": "guard", "peak_mib": 35.55859375, "prep_s": 0.005672629999935452, "cold_s": 11.530417264999869, "reason": "largest tensor 268,435,456 elements"}

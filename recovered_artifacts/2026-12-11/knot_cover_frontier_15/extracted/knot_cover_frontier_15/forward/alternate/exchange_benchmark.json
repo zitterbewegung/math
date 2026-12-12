@@ -1,0 +1,428 @@
+[
+  {
+    "id": "exchange-6_1",
+    "family": "published_exchange",
+    "label": "6_1",
+    "expected": "equivalent",
+    "pair": [
+      [
+        4,
+        [
+          -1,
+          -1,
+          -2,
+          1,
+          3,
+          -2,
+          3
+        ]
+      ],
+      [
+        4,
+        [
+          -3,
+          -3,
+          -2,
+          1,
+          1,
+          2,
+          -1,
+          3,
+          -2
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "exchange-7_2",
+    "family": "published_exchange",
+    "label": "7_2",
+    "expected": "equivalent",
+    "pair": [
+      [
+        4,
+        [
+          -1,
+          -1,
+          -1,
+          -2,
+          1,
+          -2,
+          -3,
+          2,
+          -3
+        ]
+      ],
+      [
+        4,
+        [
+          -3,
+          -3,
+          -3,
+          -1,
+          -1,
+          -2,
+          1,
+          3,
+          -2
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "exchange-7_4",
+    "family": "published_exchange",
+    "label": "7_4",
+    "expected": "equivalent",
+    "pair": [
+      [
+        4,
+        [
+          1,
+          1,
+          2,
+          -1,
+          2,
+          2,
+          3,
+          -2,
+          3
+        ]
+      ],
+      [
+        4,
+        [
+          3,
+          3,
+          2,
+          1,
+          1,
+          2,
+          -1,
+          -3,
+          2
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "exchange-7_6",
+    "family": "published_exchange",
+    "label": "7_6",
+    "expected": "equivalent",
+    "pair": [
+      [
+        4,
+        [
+          -1,
+          -1,
+          2,
+          -1,
+          -3,
+          2,
+          -3
+        ]
+      ],
+      [
+        4,
+        [
+          -3,
+          -3,
+          -3,
+          -1,
+          2,
+          -1,
+          2,
+          3,
+          -2
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "exchange-7_7",
+    "family": "published_exchange",
+    "label": "7_7",
+    "expected": "equivalent",
+    "pair": [
+      [
+        4,
+        [
+          1,
+          -2,
+          1,
+          -2,
+          3,
+          -2,
+          3
+        ]
+      ],
+      [
+        4,
+        [
+          -3,
+          -3,
+          -2,
+          1,
+          -2,
+          1,
+          3,
+          2,
+          2
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "exchange-8_4",
+    "family": "published_exchange",
+    "label": "8_4",
+    "expected": "equivalent",
+    "pair": [
+      [
+        4,
+        [
+          -1,
+          -1,
+          -1,
+          2,
+          -1,
+          2,
+          3,
+          -2,
+          3
+        ]
+      ],
+      [
+        4,
+        [
+          -3,
+          -3,
+          -3,
+          -1,
+          2,
+          1,
+          1,
+          -3,
+          2
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "exchange-8_6",
+    "family": "published_exchange",
+    "label": "8_6",
+    "expected": "equivalent",
+    "pair": [
+      [
+        4,
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -2,
+          1,
+          3,
+          -2,
+          3
+        ]
+      ],
+      [
+        4,
+        [
+          -3,
+          -3,
+          -3,
+          -3,
+          1,
+          -2,
+          1,
+          3,
+          -2
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "exchange-8_8",
+    "family": "published_exchange",
+    "label": "8_8",
+    "expected": "equivalent",
+    "pair": [
+      [
+        4,
+        [
+          1,
+          1,
+          1,
+          2,
+          -1,
+          -3,
+          2,
+          -3,
+          -3
+        ]
+      ],
+      [
+        4,
+        [
+          3,
+          3,
+          3,
+          -1,
+          2,
+          -1,
+          -1,
+          -3,
+          2
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "exchange-8_11",
+    "family": "published_exchange",
+    "label": "8_11",
+    "expected": "equivalent",
+    "pair": [
+      [
+        4,
+        [
+          -1,
+          -1,
+          -2,
+          1,
+          -2,
+          -2,
+          3,
+          -2,
+          3
+        ]
+      ],
+      [
+        4,
+        [
+          -3,
+          -3,
+          -2,
+          -2,
+          1,
+          -2,
+          1,
+          3,
+          -2
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "exchange-8_13",
+    "family": "published_exchange",
+    "label": "8_13",
+    "expected": "equivalent",
+    "pair": [
+      [
+        4,
+        [
+          -1,
+          -1,
+          2,
+          -1,
+          2,
+          2,
+          3,
+          -2,
+          3
+        ]
+      ],
+      [
+        4,
+        [
+          3,
+          3,
+          2,
+          -1,
+          2,
+          -1,
+          -1,
+          -3,
+          2
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "exchange-8_14",
+    "family": "published_exchange",
+    "label": "8_14",
+    "expected": "equivalent",
+    "pair": [
+      [
+        4,
+        [
+          -1,
+          -1,
+          -1,
+          -2,
+          1,
+          -2,
+          3,
+          -2,
+          3
+        ]
+      ],
+      [
+        4,
+        [
+          -3,
+          -3,
+          -3,
+          -2,
+          1,
+          -2,
+          1,
+          3,
+          -2
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "exchange-8_15",
+    "family": "published_exchange",
+    "label": "8_15",
+    "expected": "equivalent",
+    "pair": [
+      [
+        4,
+        [
+          -1,
+          -1,
+          2,
+          -1,
+          -3,
+          -2,
+          -2,
+          -2,
+          -3
+        ]
+      ],
+      [
+        4,
+        [
+          -3,
+          -3,
+          -2,
+          -2,
+          -3,
+          -1,
+          -1,
+          2,
+          -1
+        ]
+      ]
+    ]
+  }
+]

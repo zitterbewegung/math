@@ -1,0 +1,60 @@
+{
+  "14": {
+    "mutant_groups": 1792,
+    "pairs": 2683,
+    "first_unequal_degree": {
+      "3": 6,
+      "4": 699,
+      "5": 1682,
+      "6": 294,
+      "7": 2
+    },
+    "deepest_pairs": [
+      {
+        "line": 4004,
+        "names": [
+          "K14a1198",
+          "K14a1380"
+        ],
+        "degree": 7
+      },
+      {
+        "line": 4119,
+        "names": [
+          "K14a3482",
+          "K14a3494"
+        ],
+        "degree": 7
+      }
+    ]
+  },
+  "15": {
+    "mutant_groups": 1792,
+    "pairs": 2835,
+    "first_unequal_degree": {
+      "3": 1,
+      "4": 689,
+      "5": 1895,
+      "6": 248,
+      "7": 2
+    },
+    "deepest_pairs": [
+      {
+        "line": 21434,
+        "names": [
+          "K15a18705",
+          "K15a18731"
+        ],
+        "degree": 7
+      },
+      {
+        "line": 25392,
+        "names": [
+          "K15a1956",
+          "K15a2488"
+        ],
+        "degree": 7
+      }
+    ]
+  }
+}

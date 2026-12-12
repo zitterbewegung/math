@@ -1,0 +1,10 @@
+{
+  "frozen_utc": "2026-11-28T02:31:31Z",
+  "database_knotinfo": "2026.11.2",
+  "negative_universe": "All 12-crossing prime knots in the pinned KnotInfo table, with their tabulated handedness",
+  "negative_key": "Full tabulated Alexander vector shifted to lowest exponent zero and normalized to value +1 at t=1, and the full Jones vector in the tabulated handedness with all integer exponents and coefficients retained",
+  "negative_selection": "Enumerate every unordered pair of distinct names tied on both vectors. Order knots by alternating first, then nonalternating, then integer census suffix within each series. Order pairs lexicographically in that order and take the first 20. No mirror matching, algorithmic result, certificate, time or braid-length filter.",
+  "positive_universe": "Nine-crossing hyperbolic prime knots of KnotInfo symmetry type reversible or fully amphicheiral, with no name appearing in the 55-pair development or previous nine-crossing holdout sets",
+  "positive_selection": "Ascending numeric Rolfsen suffix, first 10. Compare KnotInfo's first published braid to the Vogel braid derived from Spherogram's named DT diagram. Pin full Jones alignment between as-printed and mirrored diagrams. Retain ambiguous controls as ambiguous, without substitution.",
+  "input_boundary": "Names and expected labels are for selection and scoring. A solver receives only the ordered literal [strand_count, signed_word] pair."
+}

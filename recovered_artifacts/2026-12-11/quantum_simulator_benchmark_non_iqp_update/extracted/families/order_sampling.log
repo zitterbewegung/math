@@ -1,0 +1,52 @@
+{
+  "order_tests": 3043,
+  "probability_factorization_eigenphase_bin_checks": 672,
+  "max_conventional_float_check_error": 3.0531133177191805e-14,
+  "mixture_vs_dense_bins": 96,
+  "modulus": 21,
+  "base": 2,
+  "discovered_order": 6,
+  "counting_qubits": 10,
+  "seed": 73321,
+  "cold_order_plus_first_sample_s": 7.399600008284324e-05,
+  "first_sample": 512,
+  "warm_1000_exact_draws_s": 0.08651988199994776,
+  "distinct_observed": 44,
+  "total_draws": 1000,
+  "most_common": [
+    [
+      0,
+      164
+    ],
+    [
+      512,
+      151
+    ],
+    [
+      853,
+      137
+    ],
+    [
+      341,
+      124
+    ],
+    [
+      171,
+      112
+    ],
+    [
+      683,
+      109
+    ],
+    [
+      342,
+      36
+    ],
+    [
+      854,
+      32
+    ]
+  ],
+  "uniform_bits": "seeded getrandbits; mathematical sampler assumes fair bits",
+  "times": "one run with conditional-bound cache; excludes imports"
+}

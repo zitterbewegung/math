@@ -1,0 +1,5 @@
+Exact output parity comparisons: 640
+Exact three-linear-readout event comparisons: 80
+Counting reductions checked: 26
+Distinct counts recovered: [0, 2, 4, 8]
+All comparisons passed exactly.

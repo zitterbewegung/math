@@ -1,0 +1,7 @@
+{"id":"chiral-5_2-mirror","discovery_seconds":0.0791448189993389,"verified":false,"replay_seconds":null,"certificate":null}
+{"id":"noninvertible-8_17-reverse","discovery_seconds":0.16255346500111045,"verified":false,"replay_seconds":null,"certificate":null}
+{"id":"invertible-5_2-reverse","discovery_seconds":0.0014026870012457948,"verified":true,"replay_seconds":6.76119998388458e-05,"certificate":{"intermediate":[[1,7,9,3,13,19,5,11,17,15]],"cuts":[[[0,5],[0,1],false],[[3,1],[9,5],true]]}}
+{"id":"amphichiral-4_1-mirror","discovery_seconds":0.0006072270007280167,"verified":true,"replay_seconds":4.240399721311405e-05,"certificate":{"intermediate":[[0,5,11,2,12,18,7,9,16,14]],"cuts":[[[5,1],[5,2],true],[[0,2],[2,1],false]]}}
+{"id":"outside-domain-empty-unknot","discovery_seconds":0.017496538999694167,"verified":false,"replay_seconds":null,"certificate":null}
+{"id":"outside-domain-two-components","verified":false,"certificate":null,"reason":"checker requires a single knot component","discovery_seconds":null,"replay_seconds":null}
+{"id":"outside-domain-trefoil","discovery_seconds":0.009695914999610977,"verified":false,"replay_seconds":null,"certificate":null}

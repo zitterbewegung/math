@@ -1,0 +1,3 @@
+32 random circuits; 816 exact marginal comparisons; 185 direct nullity comparisons; 32 sample support checks.
+128-qubit cancellation case: peak nullity 3, peak work register 3, final nullity 0.
+Shared-control states on 3, 5, 7 qubits all have full nullity; 128-qubit changing-basis circuit had peak nullity 3.

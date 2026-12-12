@@ -1,0 +1,54 @@
+{
+  "panel": "remaining",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "cover_available": true,
+  "prep_s": 0.6689096000009158,
+  "seconds": 1,
+  "workers": 2,
+  "extended": true,
+  "summary": {
+    "all": {
+      "after": {
+        "cases": 162,
+        "certified": 161,
+        "verdicts": {
+          "inequivalent": 161
+        },
+        "methods": {
+          "finite-group-longitude": 147,
+          "cover-homology": 13,
+          "catalog-quandle": 1
+        },
+        "seconds": 4.594451397006196,
+        "median_s": 0.009712405500977184,
+        "median_verified_replay_s": 0.006225919001735747,
+        "unknown": [
+          "fresh-tie-12a_606-12a_715"
+        ],
+        "errors": []
+      }
+    },
+    "remaining_twelve_crossing_tie": {
+      "after": {
+        "cases": 162,
+        "certified": 161,
+        "verdicts": {
+          "inequivalent": 161
+        },
+        "methods": {
+          "finite-group-longitude": 147,
+          "cover-homology": 13,
+          "catalog-quandle": 1
+        },
+        "seconds": 4.594451397006196,
+        "median_s": 0.009712405500977184,
+        "median_verified_replay_s": 0.006225919001735747,
+        "unknown": [
+          "fresh-tie-12a_606-12a_715"
+        ],
+        "errors": []
+      }
+    }
+  }
+}

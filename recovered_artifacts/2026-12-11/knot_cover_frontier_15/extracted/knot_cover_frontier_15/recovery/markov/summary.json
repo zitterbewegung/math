@@ -1,0 +1,225 @@
+{
+  "scope": "Six differing-width pairs in the independent_positive stratum; supervised exploratory development, pair-only discovery. No held-out inference.",
+  "hybrid_bounds": {
+    "seconds": 1,
+    "expansions": 20000,
+    "candidates": 64
+  },
+  "timing": "Same initialized Sage process. Explicit per-pair canonical-word and relator caches cleared before each trial. Sage internal caches may stay warm. Excludes process startup and Sage import. Timed discovery includes internal independent replay of a successful proof.",
+  "trials": 18,
+  "successes": 18,
+  "rows": [
+    {
+      "id": "pos-5_2",
+      "widths": [
+        3,
+        4
+      ],
+      "hybrid_solved_trials": 3,
+      "hybrid_seconds": [
+        0.2618508790001215,
+        0.0037364380004873965,
+        0.003794676002144115
+      ],
+      "hybrid_median_seconds": 0.003794676002144115,
+      "hybrid_expansions": 15,
+      "hybrid_candidates": 1,
+      "hybrid_conjugacy_calls": 2,
+      "hybrid_reduction_records": {
+        "start": 1,
+        "exchange": 2,
+        "rewrite": 5,
+        "destabilize": 1
+      },
+      "hybrid_conjugator_length": 0,
+      "word_search_success": {
+        "seconds": 0.0026283160004823003,
+        "expanded": [
+          3,
+          54
+        ],
+        "seen": [
+          3,
+          92
+        ],
+        "limit_per_side": 3500
+      },
+      "bundle_median_replay_seconds": 4.8432997573399916e-05
+    },
+    {
+      "id": "pos-6_1",
+      "widths": [
+        4,
+        5
+      ],
+      "hybrid_solved_trials": 3,
+      "hybrid_seconds": [
+        0.009571703001711285,
+        0.005987213997286744,
+        0.006015826998918783
+      ],
+      "hybrid_median_seconds": 0.006015826998918783,
+      "hybrid_expansions": 31,
+      "hybrid_candidates": 1,
+      "hybrid_conjugacy_calls": 2,
+      "hybrid_reduction_records": {
+        "start": 1,
+        "exchange": 2,
+        "rewrite": 11,
+        "destabilize": 1
+      },
+      "hybrid_conjugator_length": 1,
+      "word_search_success": {
+        "seconds": 0.01857048699821462,
+        "expanded": [
+          10,
+          284
+        ],
+        "seen": [
+          10,
+          510
+        ],
+        "limit_per_side": 3500
+      },
+      "bundle_median_replay_seconds": 9.121699986280873e-05
+    },
+    {
+      "id": "pos-7_2",
+      "widths": [
+        4,
+        6
+      ],
+      "hybrid_solved_trials": 3,
+      "hybrid_seconds": [
+        0.3329223120017559,
+        0.2768383439979516,
+        0.291353018998052
+      ],
+      "hybrid_median_seconds": 0.291353018998052,
+      "hybrid_expansions": 2511,
+      "hybrid_candidates": 1,
+      "hybrid_conjugacy_calls": 3,
+      "hybrid_reduction_records": {
+        "start": 1,
+        "exchange": 5,
+        "rewrite": 77,
+        "destabilize": 2
+      },
+      "hybrid_conjugator_length": 38,
+      "word_search_success": null,
+      "bundle_median_replay_seconds": 0.0013193970007705502
+    },
+    {
+      "id": "pos-7_3",
+      "widths": [
+        3,
+        4
+      ],
+      "hybrid_solved_trials": 3,
+      "hybrid_seconds": [
+        0.004422822999913478,
+        0.00442635899889865,
+        0.004290873999707401
+      ],
+      "hybrid_median_seconds": 0.004422822999913478,
+      "hybrid_expansions": 13,
+      "hybrid_candidates": 1,
+      "hybrid_conjugacy_calls": 2,
+      "hybrid_reduction_records": {
+        "start": 1,
+        "rewrite": 5,
+        "exchange": 1,
+        "destabilize": 1
+      },
+      "hybrid_conjugator_length": 0,
+      "word_search_success": {
+        "seconds": 0.003825412997684907,
+        "expanded": [
+          3,
+          45
+        ],
+        "seen": [
+          3,
+          81
+        ],
+        "limit_per_side": 3500
+      },
+      "bundle_median_replay_seconds": 4.784200064023025e-05
+    },
+    {
+      "id": "pos-7_4",
+      "widths": [
+        4,
+        6
+      ],
+      "hybrid_solved_trials": 3,
+      "hybrid_seconds": [
+        0.039045727000484476,
+        0.038060238999605644,
+        0.03675653200116358
+      ],
+      "hybrid_median_seconds": 0.038060238999605644,
+      "hybrid_expansions": 408,
+      "hybrid_candidates": 1,
+      "hybrid_conjugacy_calls": 1,
+      "hybrid_reduction_records": {
+        "start": 1,
+        "exchange": 6,
+        "rewrite": 60,
+        "destabilize": 2
+      },
+      "hybrid_conjugator_length": 39,
+      "word_search_success": {
+        "seconds": 4.754586760998791,
+        "expanded": [
+          14,
+          42402
+        ],
+        "seen": [
+          14,
+          52068
+        ],
+        "limit_per_side": 140000
+      },
+      "bundle_median_replay_seconds": 0.00041036900074686855
+    },
+    {
+      "id": "pos-7_5",
+      "widths": [
+        3,
+        4
+      ],
+      "hybrid_solved_trials": 3,
+      "hybrid_seconds": [
+        0.003924801996618044,
+        0.0032087620020320173,
+        0.0032726989993534517
+      ],
+      "hybrid_median_seconds": 0.0032726989993534517,
+      "hybrid_expansions": 13,
+      "hybrid_candidates": 1,
+      "hybrid_conjugacy_calls": 1,
+      "hybrid_reduction_records": {
+        "start": 1,
+        "rewrite": 5,
+        "exchange": 1,
+        "destabilize": 1
+      },
+      "hybrid_conjugator_length": 0,
+      "word_search_success": {
+        "seconds": 0.00219697599823121,
+        "expanded": [
+          2,
+          52
+        ],
+        "seen": [
+          2,
+          90
+        ],
+        "limit_per_side": 3500
+      },
+      "bundle_median_replay_seconds": 6.395599848474376e-05
+    }
+  ],
+  "sage_version": "10.10"
+}

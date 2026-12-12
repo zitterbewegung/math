@@ -1,0 +1,35 @@
+Verifying GF(2) algebra against exhaustive vector enumeration.
+Verifying tensor evaluation and actual Walsh BV contractions.
+Checking zero_n0: n=0, active dimension=0.
+  Passed full coefficient, radical, and isotropic checks; logical queries={'exact_k_correct_or_fail': 0, 'unknown_k_cumulative': 0}.
+Checking zero_n1: n=1, active dimension=0.
+  Passed full coefficient, radical, and isotropic checks; logical queries={'exact_k_correct_or_fail': 0, 'unknown_k_cumulative': 128}.
+Checking zero_n4: n=4, active dimension=0.
+  Passed full coefficient, radical, and isotropic checks; logical queries={'exact_k_correct_or_fail': 0, 'unknown_k_cumulative': 128}.
+Checking zero_n7: n=7, active dimension=0.
+  Passed full coefficient, radical, and isotropic checks; logical queries={'exact_k_correct_or_fail': 0, 'unknown_k_cumulative': 128}.
+Checking nondegenerate_core_k3: n=3, active dimension=3.
+  Passed full coefficient, radical, and isotropic checks; logical queries={'exact_k_correct_or_fail': 6, 'unknown_k_cumulative': 8}.
+Checking nondegenerate_core_k5: n=5, active dimension=5.
+  Passed full coefficient, radical, and isotropic checks; logical queries={'exact_k_correct_or_fail': 16, 'unknown_k_cumulative': 18}.
+Checking nondegenerate_core_k6: n=6, active dimension=6.
+  Passed full coefficient, radical, and isotropic checks; logical queries={'exact_k_correct_or_fail': 21, 'unknown_k_cumulative': 23}.
+Checking hidden_gl_n8_k3: n=8, active dimension=3.
+  Passed full coefficient, radical, and isotropic checks; logical queries={'exact_k_correct_or_fail': 7, 'unknown_k_cumulative': 155}.
+Checking hidden_gl_n8_k5: n=8, active dimension=5.
+  Passed full coefficient, radical, and isotropic checks; logical queries={'exact_k_correct_or_fail': 18, 'unknown_k_cumulative': 178}.
+Checking hidden_gl_n9_k6: n=9, active dimension=6.
+  Passed full coefficient, radical, and isotropic checks; logical queries={'exact_k_correct_or_fail': 21, 'unknown_k_cumulative': 191}.
+Checking hidden_gl_n9_k7: n=9, active dimension=7.
+  Passed full coefficient, radical, and isotropic checks; logical queries={'exact_k_correct_or_fail': 28, 'unknown_k_cumulative': 205}.
+Checking hidden_gl_n10_k8: n=10, active dimension=8.
+  Passed full coefficient, radical, and isotropic checks; logical queries={'exact_k_correct_or_fail': 39, 'unknown_k_cumulative': 220}.
+Checking unrestricted_random_n5: n=5, active dimension=5.
+  Passed full coefficient, radical, and isotropic checks; logical queries={'exact_k_correct_or_fail': 17, 'unknown_k_cumulative': 15}.
+Checking unrestricted_random_n6: n=6, active dimension=6.
+  Passed full coefficient, radical, and isotropic checks; logical queries={'exact_k_correct_or_fail': 22, 'unknown_k_cumulative': 21}.
+Checking unrestricted_random_n7: n=7, active dimension=7.
+  Passed full coefficient, radical, and isotropic checks; logical queries={'exact_k_correct_or_fail': 32, 'unknown_k_cumulative': 30}.
+Checking unrestricted_random_n8: n=8, active dimension=8.
+  Passed full coefficient, radical, and isotropic checks; logical queries={'exact_k_correct_or_fail': 39, 'unknown_k_cumulative': 36}.
+All checks passed. Logical queries describe ideal coherent access; simulator work is counted separately.

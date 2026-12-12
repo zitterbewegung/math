@@ -1,0 +1,67 @@
+{
+  "cases_sha256": "a733289252286ddad1aee098da20e716cd53f285c4d4552ee41666d0493bc8c6",
+  "python": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "packages": {
+    "numpy": "2.5.5",
+    "sympy": "1.14.0",
+    "sage": "10.10"
+  },
+  "sage_enabled": true,
+  "preparation_seconds": 1.3931848959982744,
+  "seconds": 1.0,
+  "legacy_iterations": 1000,
+  "case_order_seed": 61583,
+  "aggregate": {
+    "portfolio": {
+      "n": 85,
+      "verified": 85,
+      "unknown": 0,
+      "verdicts": {
+        "inequivalent": 49,
+        "equivalent": 36
+      },
+      "methods": {
+        "quandle": 38,
+        "moves": 26,
+        "clifford-torus-swap": 10,
+        "skein": 3,
+        "alexander": 7,
+        "projective-class": 1
+      },
+      "discovery_total_s": 0.7104252530298254,
+      "discovery_median_all_s": 0.0056845230028557125,
+      "discovery_median_verified_s": 0.0056845230028557125,
+      "replay_total_s": 0.5382123449962819,
+      "replay_median_verified_s": 0.0051860259991372
+    }
+  },
+  "families": {
+    "portfolio": {
+      "original": {
+        "n": 85,
+        "verified": 85,
+        "unknown": 0,
+        "verdicts": {
+          "inequivalent": 49,
+          "equivalent": 36
+        },
+        "methods": {
+          "quandle": 38,
+          "moves": 26,
+          "clifford-torus-swap": 10,
+          "skein": 3,
+          "alexander": 7,
+          "projective-class": 1
+        },
+        "discovery_total_s": 0.7104252530298254,
+        "discovery_median_all_s": 0.0056845230028557125,
+        "discovery_median_verified_s": 0.0056845230028557125,
+        "replay_total_s": 0.5382123449962819,
+        "replay_median_verified_s": 0.0051860259991372
+      }
+    }
+  },
+  "unknown": [],
+  "stage_errors": []
+}

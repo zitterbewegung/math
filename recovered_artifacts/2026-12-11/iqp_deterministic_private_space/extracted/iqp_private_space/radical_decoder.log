@@ -1,0 +1,8 @@
+determinant coefficients checked by principal minor permutations 420
+upper triangular algebra, multiplicities 1,2,4,8 passed
+six-dimensional irreducible cubic: n=8 hidden=True private=6 rounds=[{'n': 8, 'derivations': 16, 'algebra': 19, 'radical': 6, 'image': 6}] seconds=0.006
+separable quartic: n=10 hidden=True private=8 rounds=[{'n': 10, 'derivations': 21, 'algebra': 25, 'radical': 8, 'image': 8}] seconds=0.016
+repeated irreducible: n=19 hidden=False private=16 rounds=[{'n': 19, 'derivations': 44, 'algebra': 101, 'radical': 34, 'image': 18}, {'n': 18, 'derivations': 90, 'algebra': 146, 'radical': 16, 'image': 16}] seconds=0.383
+scrambled repeated irreducible: n=19 hidden=True private=16 rounds=[{'n': 19, 'derivations': 44, 'algebra': 101, 'radical': 34, 'image': 18}, {'n': 18, 'derivations': 90, 'algebra': 146, 'radical': 16, 'image': 16}] seconds=1.261
+mixed active and inactive modules: n=29 hidden=True private=24 rounds=[{'n': 29, 'derivations': 68, 'algebra': 153, 'radical': 50, 'image': 26}, {'n': 18, 'derivations': 90, 'algebra': 146, 'radical': 16, 'image': 16}] seconds=3.040
+off-promise zero tensor gives empty candidate; its low-rank span is the whole space

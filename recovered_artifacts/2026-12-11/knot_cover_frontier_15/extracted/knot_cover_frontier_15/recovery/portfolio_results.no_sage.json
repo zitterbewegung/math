@@ -1,0 +1,130 @@
+{
+  "cases_sha256": "d5a14aaab388ed1d816c8808d320818ab25d3612ab8175657f278f8268b446a1",
+  "python": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "packages": {
+    "numpy": "2.5.5",
+    "sympy": "1.14.0"
+  },
+  "sage_enabled": false,
+  "preparation_seconds": 0.325542120001046,
+  "seconds": 1.0,
+  "legacy_iterations": 1000,
+  "case_order_seed": 61583,
+  "aggregate": {
+    "portfolio": {
+      "n": 55,
+      "verified": 43,
+      "unknown": 12,
+      "verdicts": {
+        "equivalent": 22,
+        "inequivalent": 21
+      },
+      "methods": {
+        "diagram-bridge": 19,
+        "projective-class": 19,
+        "garside-closure": 1,
+        "moves": 2,
+        "quandle": 2
+      },
+      "discovery_total_s": 11.360257713997271,
+      "discovery_median_all_s": 0.03536737900139997,
+      "discovery_median_verified_s": 0.033273608998570126,
+      "replay_total_s": 0.398160053002357,
+      "replay_median_verified_s": 0.004818781999347266
+    }
+  },
+  "families": {
+    "portfolio": {
+      "alexander_jones_tie": {
+        "n": 33,
+        "verified": 21,
+        "unknown": 12,
+        "verdicts": {
+          "inequivalent": 21
+        },
+        "methods": {
+          "projective-class": 19,
+          "quandle": 2
+        },
+        "discovery_total_s": 10.454243069998483,
+        "discovery_median_all_s": 0.04399769000156084,
+        "discovery_median_verified_s": 0.03360772100131726,
+        "replay_total_s": 0.31392903099913383,
+        "replay_median_verified_s": 0.008468203999655088
+      },
+      "independent_positive": {
+        "n": 10,
+        "verified": 10,
+        "unknown": 0,
+        "verdicts": {
+          "equivalent": 10
+        },
+        "methods": {
+          "diagram-bridge": 8,
+          "moves": 2
+        },
+        "discovery_total_s": 0.36564640600045095,
+        "discovery_median_all_s": 0.028824494000218692,
+        "discovery_median_verified_s": 0.028824494000218692,
+        "replay_total_s": 0.0353844060045958,
+        "replay_median_verified_s": 0.00379877200066403
+      },
+      "published_exchange": {
+        "n": 12,
+        "verified": 12,
+        "unknown": 0,
+        "verdicts": {
+          "equivalent": 12
+        },
+        "methods": {
+          "diagram-bridge": 11,
+          "garside-closure": 1
+        },
+        "discovery_total_s": 0.5403682379983366,
+        "discovery_median_all_s": 0.0380977625009109,
+        "discovery_median_verified_s": 0.0380977625009109,
+        "replay_total_s": 0.048846615998627385,
+        "replay_median_verified_s": 0.0037545205013884697
+      }
+    }
+  },
+  "frozen_local_verified": 24,
+  "new_vs_frozen_local": [
+    "exchange-6_1",
+    "exchange-7_2",
+    "exchange-7_4",
+    "exchange-7_6",
+    "exchange-8_11",
+    "exchange-8_13",
+    "exchange-8_14",
+    "exchange-8_15",
+    "exchange-8_4",
+    "exchange-8_6",
+    "exchange-8_8",
+    "pos-5_2",
+    "pos-6_1",
+    "pos-7_2",
+    "pos-7_3",
+    "pos-7_4",
+    "pos-7_5",
+    "pos-7_6",
+    "pos-7_7"
+  ],
+  "lost_vs_frozen_local": [],
+  "unknown": [
+    "tie-11a_19-11a_25",
+    "tie-11a_2-11a_116",
+    "tie-11a_24-11a_26",
+    "tie-11a_252-11a_254",
+    "tie-11a_44-11a_47",
+    "tie-11a_57-11a_231",
+    "tie-11n_151-11n_152",
+    "tie-11n_35-11n_43",
+    "tie-11n_39-11n_45",
+    "tie-11n_40-11n_46",
+    "tie-11n_41-11n_47",
+    "tie-11n_73-11n_74"
+  ],
+  "stage_errors": []
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "case": "hidden19",
+    "method": "walsh",
+    "draws_checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "random19",
+    "method": "walsh",
+    "draws_checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "hidden19",
+    "method": "dd",
+    "draws_checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "hidden19",
+    "method": "qsim",
+    "draws_checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "hidden19",
+    "method": "tensor",
+    "draws_checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "random19",
+    "method": "dd",
+    "draws_checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "random19",
+    "method": "qsim",
+    "draws_checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "random19",
+    "method": "tensor",
+    "draws_checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "hidden10",
+    "method": "module",
+    "draws_checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "hidden118",
+    "method": "module",
+    "draws_checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "hidden172",
+    "method": "module",
+    "draws_checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "hidden19",
+    "method": "module",
+    "draws_checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "hidden28",
+    "method": "module",
+    "draws_checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "hidden37",
+    "method": "module",
+    "draws_checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "hidden55",
+    "method": "module",
+    "draws_checked": 1000,
+    "off_support": 0
+  },
+  {
+    "case": "hidden82",
+    "method": "module",
+    "draws_checked": 1000,
+    "off_support": 0
+  }
+]

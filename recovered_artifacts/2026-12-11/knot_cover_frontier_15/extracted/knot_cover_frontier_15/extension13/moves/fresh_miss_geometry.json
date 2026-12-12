@@ -1,0 +1,560 @@
+{
+  "protocol": "Existing marked peripheral canonical-geometry fallback on the two earlier misses, both signs, single six-second shared discovery/replay budget per pair. Frozen candidates used exactly as returned.",
+  "setup_seconds": 2.853097177998279,
+  "rows": [
+    {
+      "id": "11a_84-direct",
+      "name": "11a_84",
+      "handedness": "direct",
+      "pair": [
+        [
+          6,
+          [
+            -1,
+            2,
+            -3,
+            4,
+            4,
+            -3,
+            4,
+            -3,
+            -5,
+            2,
+            1,
+            -2,
+            -3,
+            -4,
+            -3,
+            2,
+            -3,
+            4,
+            5
+          ]
+        ],
+        [
+          5,
+          [
+            1,
+            1,
+            -2,
+            1,
+            -2,
+            -2,
+            -2,
+            -3,
+            2,
+            4,
+            -3,
+            4
+          ]
+        ]
+      ],
+      "geometry": {
+        "verdict": "equivalent",
+        "status": "verified",
+        "certificate": {
+          "algorithm": "snappy-verified-signed-canonical-v1",
+          "id": "cb2981073a12cfd4448aa092c26966f3863793a20cf2580c9b0f1b6e541f4f9b",
+          "input_sha256": "cb2981073a12cfd4448aa092c26966f3863793a20cf2580c9b0f1b6e541f4f9b",
+          "signatures": [
+            "qLLPwAPLwAPkccdfehgijklnmoppphggaaaaaaaaaaaaof_aBbB",
+            "qLLPwAPLwAPkccdfehgijklnmoppphggaaaaaaaaaaaaof_aBbB"
+          ],
+          "decision": "equivalent"
+        },
+        "cusp_matrices": [
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ],
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "wall_seconds": 1.2404704979999224
+      },
+      "additional_replay": {
+        "verdict": "equivalent",
+        "status": "verified",
+        "certificate": {
+          "algorithm": "snappy-verified-signed-canonical-v1",
+          "id": "cb2981073a12cfd4448aa092c26966f3863793a20cf2580c9b0f1b6e541f4f9b",
+          "input_sha256": "cb2981073a12cfd4448aa092c26966f3863793a20cf2580c9b0f1b6e541f4f9b",
+          "signatures": [
+            "qLLPwAPLwAPkccdfehgijklnmoppphggaaaaaaaaaaaaof_aBbB",
+            "qLLPwAPLwAPkccdfehgijklnmoppphggaaaaaaaaaaaaof_aBbB"
+          ],
+          "decision": "equivalent"
+        },
+        "cusp_matrices": [
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ],
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "wall_seconds": 0.5844759739993606
+      }
+    },
+    {
+      "id": "11a_84-sign_negated",
+      "name": "11a_84",
+      "handedness": "sign_negated",
+      "pair": [
+        [
+          6,
+          [
+            1,
+            -2,
+            3,
+            -4,
+            -4,
+            3,
+            -4,
+            3,
+            5,
+            -2,
+            -1,
+            2,
+            3,
+            4,
+            3,
+            -2,
+            3,
+            -4,
+            -5
+          ]
+        ],
+        [
+          5,
+          [
+            1,
+            1,
+            -2,
+            1,
+            -2,
+            -2,
+            -2,
+            -3,
+            2,
+            4,
+            -3,
+            4
+          ]
+        ]
+      ],
+      "geometry": {
+        "verdict": "inequivalent",
+        "status": "verified",
+        "certificate": {
+          "algorithm": "snappy-verified-signed-canonical-v1",
+          "id": "5a356609020b436aa15affc516140603f2673b0dff537b14c95e64f2aa4684e3",
+          "input_sha256": "5a356609020b436aa15affc516140603f2673b0dff537b14c95e64f2aa4684e3",
+          "signatures": [
+            "qLLPwAPLwAPkccdefhgijklmnoppphggaaaaaaaaaaaacv_aBbB",
+            "qLLPwAPLwAPkccdfehgijklnmoppphggaaaaaaaaaaaaof_aBbB"
+          ],
+          "decision": "inequivalent"
+        },
+        "cusp_matrices": [
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ]
+        ],
+        "wall_seconds": 1.1150284930008638
+      },
+      "additional_replay": {
+        "verdict": "inequivalent",
+        "status": "verified",
+        "certificate": {
+          "algorithm": "snappy-verified-signed-canonical-v1",
+          "id": "5a356609020b436aa15affc516140603f2673b0dff537b14c95e64f2aa4684e3",
+          "input_sha256": "5a356609020b436aa15affc516140603f2673b0dff537b14c95e64f2aa4684e3",
+          "signatures": [
+            "qLLPwAPLwAPkccdefhgijklmnoppphggaaaaaaaaaaaacv_aBbB",
+            "qLLPwAPLwAPkccdfehgijklnmoppphggaaaaaaaaaaaaof_aBbB"
+          ],
+          "decision": "inequivalent"
+        },
+        "cusp_matrices": [
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ]
+        ],
+        "wall_seconds": 0.8239430549983808
+      }
+    },
+    {
+      "id": "11n_61-direct",
+      "name": "11n_61",
+      "handedness": "direct",
+      "pair": [
+        [
+          4,
+          [
+            -1,
+            2,
+            2,
+            3,
+            3,
+            2,
+            1,
+            3,
+            -2,
+            -2,
+            3,
+            -2,
+            3
+          ]
+        ],
+        [
+          4,
+          [
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            -3,
+            2,
+            -3,
+            -3
+          ]
+        ]
+      ],
+      "geometry": {
+        "verdict": "equivalent",
+        "status": "verified",
+        "certificate": {
+          "algorithm": "snappy-verified-signed-canonical-v1",
+          "id": "bdffe29f0481adf497f1c111bf150e8c6a3974d03855202d93c7359602c25e84",
+          "input_sha256": "bdffe29f0481adf497f1c111bf150e8c6a3974d03855202d93c7359602c25e84",
+          "signatures": [
+            "jLLLLQQcefgggihiiuhtdjovvcv_aBbg",
+            "jLLLLQQcefgggihiiuhtdjovvcv_aBbg"
+          ],
+          "decision": "equivalent"
+        },
+        "cusp_matrices": [
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "wall_seconds": 0.9883009580007638
+      },
+      "additional_replay": {
+        "verdict": "equivalent",
+        "status": "verified",
+        "certificate": {
+          "algorithm": "snappy-verified-signed-canonical-v1",
+          "id": "bdffe29f0481adf497f1c111bf150e8c6a3974d03855202d93c7359602c25e84",
+          "input_sha256": "bdffe29f0481adf497f1c111bf150e8c6a3974d03855202d93c7359602c25e84",
+          "signatures": [
+            "jLLLLQQcefgggihiiuhtdjovvcv_aBbg",
+            "jLLLLQQcefgggihiiuhtdjovvcv_aBbg"
+          ],
+          "decision": "equivalent"
+        },
+        "cusp_matrices": [
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "wall_seconds": 0.5706672449996404
+      }
+    },
+    {
+      "id": "11n_61-sign_negated",
+      "name": "11n_61",
+      "handedness": "sign_negated",
+      "pair": [
+        [
+          4,
+          [
+            1,
+            -2,
+            -2,
+            -3,
+            -3,
+            -2,
+            -1,
+            -3,
+            2,
+            2,
+            -3,
+            2,
+            -3
+          ]
+        ],
+        [
+          4,
+          [
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            -3,
+            2,
+            -3,
+            -3
+          ]
+        ]
+      ],
+      "geometry": {
+        "verdict": "inequivalent",
+        "status": "verified",
+        "certificate": {
+          "algorithm": "snappy-verified-signed-canonical-v1",
+          "id": "d95011f673858b15bc7accda37e5aad7cd350d89c5680b491503e67e59e93907",
+          "input_sha256": "d95011f673858b15bc7accda37e5aad7cd350d89c5680b491503e67e59e93907",
+          "signatures": [
+            "jLLLzQQcegegihgiihuhlsvvvcv_BbIh",
+            "jLLLLQQcefgggihiiuhtdjovvcv_aBbg"
+          ],
+          "decision": "inequivalent"
+        },
+        "cusp_matrices": [
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ]
+        ],
+        "wall_seconds": 1.1401752050005598
+      },
+      "additional_replay": {
+        "verdict": "inequivalent",
+        "status": "verified",
+        "certificate": {
+          "algorithm": "snappy-verified-signed-canonical-v1",
+          "id": "d95011f673858b15bc7accda37e5aad7cd350d89c5680b491503e67e59e93907",
+          "input_sha256": "d95011f673858b15bc7accda37e5aad7cd350d89c5680b491503e67e59e93907",
+          "signatures": [
+            "jLLLzQQcegegihgiihuhlsvvvcv_BbIh",
+            "jLLLLQQcefgggihiiuhtdjovvcv_aBbg"
+          ],
+          "decision": "inequivalent"
+        },
+        "cusp_matrices": [
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ]
+        ],
+        "wall_seconds": 0.5080163290003838
+      }
+    }
+  ]
+}

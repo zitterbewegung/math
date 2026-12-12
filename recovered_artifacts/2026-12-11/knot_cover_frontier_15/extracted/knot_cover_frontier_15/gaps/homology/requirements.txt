@@ -1,0 +1,2 @@
+knot-floer-homology==1.2.2
+spherogram==2.4.1

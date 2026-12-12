@@ -1,0 +1,50 @@
+{
+  "method": "cover-homology",
+  "verdict": "inequivalent",
+  "pair": [
+    [
+      1,
+      []
+    ],
+    [
+      2,
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ]
+  ],
+  "witness": {
+    "method": "cover-homology",
+    "version": 1,
+    "pair_sha256": "67033ca356d9e731e82c9aad0006cf626851e780a1ec630bd7e4dcb379631652",
+    "separating_degree": 2,
+    "spectra": [
+      {
+        "degree": 2,
+        "left": [
+          [
+            [
+              0
+            ],
+            1
+          ]
+        ],
+        "right": [
+          [
+            [
+              7,
+              0
+            ],
+            1
+          ]
+        ]
+      }
+    ]
+  }
+}

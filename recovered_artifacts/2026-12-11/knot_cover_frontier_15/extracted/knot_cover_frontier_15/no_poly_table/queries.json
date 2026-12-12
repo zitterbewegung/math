@@ -1,0 +1,2639 @@
+[
+  {
+    "id": "fresh-01",
+    "group": "fresh_markov",
+    "query": [
+      4,
+      [
+        -3,
+        -3,
+        -3,
+        -3,
+        2,
+        -3,
+        2,
+        2,
+        3,
+        2,
+        -2,
+        1,
+        2,
+        -2,
+        -3,
+        -3,
+        -3
+      ]
+    ],
+    "expected_name": "10_5",
+    "crossing_number": 10,
+    "alternating": true,
+    "source_braid": [
+      3,
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        2,
+        -1,
+        2,
+        2
+      ]
+    ],
+    "evidence": {
+      "conjugator": [
+        1,
+        2,
+        -2
+      ],
+      "intermediate": [
+        2,
+        -2,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        2,
+        -1,
+        2,
+        2,
+        1,
+        2,
+        -2
+      ],
+      "stabilization_sign": 1,
+      "rotate_prefix": [
+        2,
+        -2,
+        -3,
+        -3,
+        -3
+      ],
+      "reindex": "positive_half_twist_on_enlarged_braid"
+    },
+    "historical_polynomial_alignment": false
+  },
+  {
+    "id": "fresh-02",
+    "group": "fresh_markov",
+    "query": [
+      5,
+      [
+        -3,
+        4,
+        -4,
+        -4,
+        2,
+        -3,
+        2,
+        3,
+        -4,
+        3,
+        -4,
+        -4,
+        3,
+        -4,
+        3,
+        2,
+        -1,
+        -2
+      ]
+    ],
+    "expected_name": "10_93",
+    "crossing_number": 10,
+    "alternating": true,
+    "source_braid": [
+      4,
+      [
+        -1,
+        -1,
+        3,
+        -2,
+        3,
+        2,
+        -1,
+        2,
+        -1,
+        -1,
+        2
+      ]
+    ],
+    "evidence": {
+      "conjugator": [
+        -1,
+        2,
+        3
+      ],
+      "intermediate": [
+        -3,
+        -2,
+        1,
+        -1,
+        -1,
+        3,
+        -2,
+        3,
+        2,
+        -1,
+        2,
+        -1,
+        -1,
+        2,
+        -1,
+        2,
+        3
+      ],
+      "stabilization_sign": -1,
+      "rotate_prefix": [
+        -2
+      ],
+      "reindex": "positive_half_twist_on_enlarged_braid"
+    },
+    "historical_polynomial_alignment": false
+  },
+  {
+    "id": "fresh-03",
+    "group": "fresh_markov",
+    "query": [
+      5,
+      [
+        -2,
+        -2,
+        3,
+        -3,
+        -3,
+        1,
+        3,
+        3,
+        -3,
+        4,
+        4,
+        -3,
+        4,
+        4,
+        2,
+        -3,
+        4,
+        -3
+      ]
+    ],
+    "expected_name": "10_108",
+    "crossing_number": 10,
+    "alternating": true,
+    "source_braid": [
+      4,
+      [
+        1,
+        1,
+        -2,
+        1,
+        1,
+        3,
+        -2,
+        1,
+        -2,
+        -3,
+        -3
+      ]
+    ],
+    "evidence": {
+      "conjugator": [
+        2,
+        -2,
+        -2
+      ],
+      "intermediate": [
+        2,
+        2,
+        -2,
+        1,
+        1,
+        -2,
+        1,
+        1,
+        3,
+        -2,
+        1,
+        -2,
+        -3,
+        -3,
+        2,
+        -2,
+        -2
+      ],
+      "stabilization_sign": 1,
+      "rotate_prefix": [
+        3,
+        3,
+        -3,
+        4,
+        4,
+        -3,
+        4,
+        4,
+        2,
+        -3,
+        4,
+        -3
+      ],
+      "reindex": "positive_half_twist_on_enlarged_braid"
+    },
+    "historical_polynomial_alignment": false
+  },
+  {
+    "id": "fresh-04",
+    "group": "fresh_markov",
+    "query": [
+      6,
+      [
+        -5,
+        2,
+        5,
+        5,
+        -4,
+        5,
+        -4,
+        3,
+        -4,
+        -2,
+        3,
+        -2,
+        -2,
+        5,
+        2,
+        -1,
+        -2
+      ]
+    ],
+    "expected_name": "10_42",
+    "crossing_number": 10,
+    "alternating": true,
+    "source_braid": [
+      5,
+      [
+        1,
+        1,
+        -2,
+        1,
+        -2,
+        3,
+        -2,
+        -4,
+        3,
+        -4
+      ]
+    ],
+    "evidence": {
+      "conjugator": [
+        -4,
+        1,
+        4
+      ],
+      "intermediate": [
+        -4,
+        -1,
+        4,
+        1,
+        1,
+        -2,
+        1,
+        -2,
+        3,
+        -2,
+        -4,
+        3,
+        -4,
+        -4,
+        1,
+        4
+      ],
+      "stabilization_sign": -1,
+      "rotate_prefix": [
+        -2
+      ],
+      "reindex": "positive_half_twist_on_enlarged_braid"
+    },
+    "historical_polynomial_alignment": false
+  },
+  {
+    "id": "fresh-05",
+    "group": "fresh_markov",
+    "query": [
+      4,
+      [
+        3,
+        3,
+        1,
+        -3,
+        -3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        -3,
+        -3,
+        2,
+        2,
+        -2
+      ]
+    ],
+    "expected_name": "10_127",
+    "crossing_number": 10,
+    "alternating": false,
+    "source_braid": [
+      3,
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        -1,
+        -1,
+        2,
+        2
+      ]
+    ],
+    "evidence": {
+      "conjugator": [
+        -2,
+        1,
+        1
+      ],
+      "intermediate": [
+        -1,
+        -1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        -1,
+        -1,
+        2,
+        2,
+        -2,
+        1,
+        1
+      ],
+      "stabilization_sign": 1,
+      "rotate_prefix": [
+        -3,
+        -3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        -3,
+        -3,
+        2,
+        2,
+        -2
+      ],
+      "reindex": "positive_half_twist_on_enlarged_braid"
+    },
+    "historical_polynomial_alignment": false
+  },
+  {
+    "id": "fresh-06",
+    "group": "fresh_markov",
+    "query": [
+      5,
+      [
+        2,
+        3,
+        -4,
+        3,
+        3,
+        2,
+        4,
+        4,
+        -3,
+        -1,
+        3,
+        -4,
+        -4,
+        4,
+        4,
+        -3,
+        -4,
+        -4
+      ]
+    ],
+    "expected_name": "10_163",
+    "crossing_number": 10,
+    "alternating": false,
+    "source_braid": [
+      4,
+      [
+        1,
+        1,
+        -2,
+        -1,
+        -1,
+        3,
+        2,
+        -1,
+        2,
+        2,
+        3
+      ]
+    ],
+    "evidence": {
+      "conjugator": [
+        1,
+        1,
+        -2
+      ],
+      "intermediate": [
+        2,
+        -1,
+        -1,
+        1,
+        1,
+        -2,
+        -1,
+        -1,
+        3,
+        2,
+        -1,
+        2,
+        2,
+        3,
+        1,
+        1,
+        -2
+      ],
+      "stabilization_sign": -1,
+      "rotate_prefix": [
+        3,
+        -4,
+        -4,
+        4,
+        4,
+        -3,
+        -4,
+        -4
+      ],
+      "reindex": "positive_half_twist_on_enlarged_braid"
+    },
+    "historical_polynomial_alignment": false
+  },
+  {
+    "id": "fresh-07",
+    "group": "fresh_markov",
+    "query": [
+      5,
+      [
+        3,
+        -2,
+        3,
+        -3,
+        -3,
+        1,
+        3,
+        3,
+        -3,
+        4,
+        4,
+        -3,
+        4,
+        -3,
+        -3,
+        -2,
+        3,
+        -4
+      ]
+    ],
+    "expected_name": "10_164",
+    "crossing_number": 10,
+    "alternating": false,
+    "source_braid": [
+      4,
+      [
+        1,
+        1,
+        -2,
+        1,
+        -2,
+        -2,
+        -3,
+        2,
+        -1,
+        2,
+        -3
+      ]
+    ],
+    "evidence": {
+      "conjugator": [
+        2,
+        -2,
+        -2
+      ],
+      "intermediate": [
+        2,
+        2,
+        -2,
+        1,
+        1,
+        -2,
+        1,
+        -2,
+        -2,
+        -3,
+        2,
+        -1,
+        2,
+        -3,
+        2,
+        -2,
+        -2
+      ],
+      "stabilization_sign": 1,
+      "rotate_prefix": [
+        3,
+        3,
+        -3,
+        4,
+        4,
+        -3,
+        4,
+        -3,
+        -3,
+        -2,
+        3,
+        -4
+      ],
+      "reindex": "positive_half_twist_on_enlarged_braid"
+    },
+    "historical_polynomial_alignment": false
+  },
+  {
+    "id": "fresh-08",
+    "group": "fresh_markov",
+    "query": [
+      5,
+      [
+        4,
+        4,
+        3,
+        -4,
+        -4,
+        3,
+        3,
+        2,
+        -3,
+        2,
+        -4,
+        -2,
+        3,
+        -1,
+        -3,
+        2,
+        4,
+        4
+      ]
+    ],
+    "expected_name": "10_131",
+    "crossing_number": 10,
+    "alternating": false,
+    "source_braid": [
+      4,
+      [
+        1,
+        1,
+        1,
+        2,
+        -1,
+        -1,
+        2,
+        2,
+        3,
+        -2,
+        3
+      ]
+    ],
+    "evidence": {
+      "conjugator": [
+        -1,
+        -3,
+        2
+      ],
+      "intermediate": [
+        -2,
+        3,
+        1,
+        1,
+        1,
+        1,
+        2,
+        -1,
+        -1,
+        2,
+        2,
+        3,
+        -2,
+        3,
+        -1,
+        -3,
+        2
+      ],
+      "stabilization_sign": -1,
+      "rotate_prefix": [
+        -3,
+        2,
+        4,
+        4
+      ],
+      "reindex": "positive_half_twist_on_enlarged_braid"
+    },
+    "historical_polynomial_alignment": false
+  },
+  {
+    "id": "fresh-09",
+    "group": "fresh_markov",
+    "query": [
+      6,
+      [
+        5,
+        -4,
+        -5,
+        -5,
+        -2,
+        3,
+        -2,
+        -4,
+        -4,
+        -3,
+        5,
+        4,
+        -3,
+        4,
+        -5,
+        4,
+        4,
+        -5,
+        2,
+        1,
+        -2
+      ]
+    ],
+    "expected_name": "11a_273",
+    "crossing_number": 11,
+    "alternating": true,
+    "source_braid": [
+      5,
+      [
+        -1,
+        -1,
+        -4,
+        3,
+        -4,
+        -2,
+        -2,
+        -3,
+        1,
+        2,
+        -3,
+        2,
+        -1,
+        2
+      ]
+    ],
+    "evidence": {
+      "conjugator": [
+        2,
+        -1,
+        4
+      ],
+      "intermediate": [
+        -4,
+        1,
+        -2,
+        -1,
+        -1,
+        -4,
+        3,
+        -4,
+        -2,
+        -2,
+        -3,
+        1,
+        2,
+        -3,
+        2,
+        -1,
+        2,
+        2,
+        -1,
+        4
+      ],
+      "stabilization_sign": 1,
+      "rotate_prefix": [
+        -2
+      ],
+      "reindex": "positive_half_twist_on_enlarged_braid"
+    },
+    "historical_polynomial_alignment": false
+  },
+  {
+    "id": "fresh-10",
+    "group": "fresh_markov",
+    "query": [
+      5,
+      [
+        2,
+        -3,
+        3,
+        -1,
+        -3,
+        3,
+        -2,
+        4,
+        4,
+        -3,
+        4,
+        2,
+        -3,
+        -3,
+        -3,
+        -3,
+        2,
+        2
+      ]
+    ],
+    "expected_name": "11a_106",
+    "crossing_number": 11,
+    "alternating": true,
+    "source_braid": [
+      4,
+      [
+        1,
+        1,
+        -2,
+        1,
+        3,
+        -2,
+        -2,
+        -2,
+        -2,
+        3,
+        3
+      ]
+    ],
+    "evidence": {
+      "conjugator": [
+        3,
+        -2,
+        2
+      ],
+      "intermediate": [
+        -2,
+        2,
+        -3,
+        1,
+        1,
+        -2,
+        1,
+        3,
+        -2,
+        -2,
+        -2,
+        -2,
+        3,
+        3,
+        3,
+        -2,
+        2
+      ],
+      "stabilization_sign": -1,
+      "rotate_prefix": [
+        -3,
+        3,
+        -2,
+        4,
+        4,
+        -3,
+        4,
+        2,
+        -3,
+        -3,
+        -3,
+        -3,
+        2,
+        2
+      ],
+      "reindex": "positive_half_twist_on_enlarged_braid"
+    },
+    "historical_polynomial_alignment": false
+  },
+  {
+    "id": "fresh-11",
+    "group": "fresh_markov",
+    "query": [
+      5,
+      [
+        -3,
+        -3,
+        4,
+        -3,
+        -3,
+        2,
+        -3,
+        2,
+        3,
+        -3,
+        -2,
+        1,
+        2,
+        3,
+        -3,
+        4,
+        4,
+        -3
+      ]
+    ],
+    "expected_name": "11a_108",
+    "crossing_number": 11,
+    "alternating": true,
+    "source_braid": [
+      4,
+      [
+        1,
+        1,
+        -2,
+        -2,
+        -2,
+        1,
+        -2,
+        -2,
+        3,
+        -2,
+        3
+      ]
+    ],
+    "evidence": {
+      "conjugator": [
+        2,
+        -2,
+        -3
+      ],
+      "intermediate": [
+        3,
+        2,
+        -2,
+        1,
+        1,
+        -2,
+        -2,
+        -2,
+        1,
+        -2,
+        -2,
+        3,
+        -2,
+        3,
+        2,
+        -2,
+        -3
+      ],
+      "stabilization_sign": 1,
+      "rotate_prefix": [
+        2,
+        3,
+        -3,
+        4,
+        4,
+        -3
+      ],
+      "reindex": "positive_half_twist_on_enlarged_braid"
+    },
+    "historical_polynomial_alignment": false
+  },
+  {
+    "id": "fresh-12",
+    "group": "fresh_markov",
+    "query": [
+      5,
+      [
+        -2,
+        3,
+        -4,
+        -2,
+        -2,
+        3,
+        -2,
+        2,
+        3,
+        4,
+        -1,
+        -4,
+        -3,
+        -2,
+        -4,
+        -4,
+        3,
+        -4
+      ]
+    ],
+    "expected_name": "11a_302",
+    "crossing_number": 11,
+    "alternating": true,
+    "source_braid": [
+      4,
+      [
+        -1,
+        -1,
+        2,
+        -1,
+        -3,
+        2,
+        -1,
+        -3,
+        -3,
+        2,
+        -3
+      ]
+    ],
+    "evidence": {
+      "conjugator": [
+        3,
+        2,
+        1
+      ],
+      "intermediate": [
+        -1,
+        -2,
+        -3,
+        -1,
+        -1,
+        2,
+        -1,
+        -3,
+        2,
+        -1,
+        -3,
+        -3,
+        2,
+        -3,
+        3,
+        2,
+        1
+      ],
+      "stabilization_sign": -1,
+      "rotate_prefix": [
+        -4,
+        -3,
+        -2,
+        -4,
+        -4,
+        3,
+        -4
+      ],
+      "reindex": "positive_half_twist_on_enlarged_braid"
+    },
+    "historical_polynomial_alignment": false
+  },
+  {
+    "id": "fresh-13",
+    "group": "fresh_markov",
+    "query": [
+      6,
+      [
+        3,
+        -4,
+        -4,
+        -2,
+        3,
+        -2,
+        -2,
+        -4,
+        4,
+        1,
+        -4,
+        4,
+        2,
+        -5,
+        -5,
+        -4,
+        5,
+        -4,
+        -5
+      ]
+    ],
+    "expected_name": "11n_8",
+    "crossing_number": 11,
+    "alternating": false,
+    "source_braid": [
+      5,
+      [
+        -1,
+        -1,
+        -2,
+        1,
+        -2,
+        -1,
+        3,
+        -2,
+        -2,
+        -4,
+        3,
+        -4
+      ]
+    ],
+    "evidence": {
+      "conjugator": [
+        -4,
+        -2,
+        2
+      ],
+      "intermediate": [
+        -2,
+        2,
+        4,
+        -1,
+        -1,
+        -2,
+        1,
+        -2,
+        -1,
+        3,
+        -2,
+        -2,
+        -4,
+        3,
+        -4,
+        -4,
+        -2,
+        2
+      ],
+      "stabilization_sign": 1,
+      "rotate_prefix": [
+        -4,
+        4,
+        2,
+        -5,
+        -5,
+        -4,
+        5,
+        -4,
+        -5
+      ],
+      "reindex": "positive_half_twist_on_enlarged_braid"
+    },
+    "historical_polynomial_alignment": false
+  },
+  {
+    "id": "fresh-14",
+    "group": "fresh_markov",
+    "query": [
+      5,
+      [
+        -2,
+        -3,
+        -3,
+        -2,
+        -1,
+        2,
+        3,
+        3,
+        4,
+        4,
+        4,
+        3,
+        -4,
+        -4,
+        3,
+        3,
+        -2,
+        3
+      ]
+    ],
+    "expected_name": "11n_52",
+    "crossing_number": 11,
+    "alternating": false,
+    "source_braid": [
+      4,
+      [
+        1,
+        1,
+        1,
+        2,
+        -1,
+        -1,
+        2,
+        2,
+        -3,
+        2,
+        -3
+      ]
+    ],
+    "evidence": {
+      "conjugator": [
+        -2,
+        -2,
+        -3
+      ],
+      "intermediate": [
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        2,
+        -1,
+        -1,
+        2,
+        2,
+        -3,
+        2,
+        -3,
+        -2,
+        -2,
+        -3
+      ],
+      "stabilization_sign": -1,
+      "rotate_prefix": [
+        2,
+        3,
+        3,
+        4,
+        4,
+        4,
+        3,
+        -4,
+        -4,
+        3,
+        3,
+        -2,
+        3
+      ],
+      "reindex": "positive_half_twist_on_enlarged_braid"
+    },
+    "historical_polynomial_alignment": false
+  },
+  {
+    "id": "fresh-15",
+    "group": "fresh_markov",
+    "query": [
+      6,
+      [
+        -3,
+        4,
+        -3,
+        -4,
+        2,
+        -3,
+        4,
+        -3,
+        2,
+        2,
+        -4,
+        -4,
+        1,
+        4,
+        4,
+        -2,
+        -5,
+        -5,
+        -4,
+        5,
+        -4
+      ]
+    ],
+    "expected_name": "11n_140",
+    "crossing_number": 11,
+    "alternating": false,
+    "source_braid": [
+      5,
+      [
+        -1,
+        -1,
+        -2,
+        1,
+        -2,
+        -3,
+        2,
+        -3,
+        -2,
+        4,
+        -3,
+        2,
+        -3,
+        4
+      ]
+    ],
+    "evidence": {
+      "conjugator": [
+        4,
+        -2,
+        -2
+      ],
+      "intermediate": [
+        2,
+        2,
+        -4,
+        -1,
+        -1,
+        -2,
+        1,
+        -2,
+        -3,
+        2,
+        -3,
+        -2,
+        4,
+        -3,
+        2,
+        -3,
+        4,
+        4,
+        -2,
+        -2
+      ],
+      "stabilization_sign": 1,
+      "rotate_prefix": [
+        4,
+        4,
+        -2,
+        -5,
+        -5,
+        -4,
+        5,
+        -4
+      ],
+      "reindex": "positive_half_twist_on_enlarged_braid"
+    },
+    "historical_polynomial_alignment": false
+  },
+  {
+    "id": "fresh-16",
+    "group": "fresh_markov",
+    "query": [
+      5,
+      [
+        -1,
+        -3,
+        2,
+        -4,
+        4,
+        4,
+        3,
+        4,
+        -2,
+        3,
+        4,
+        -2,
+        3,
+        -2,
+        3,
+        4,
+        -2,
+        3
+      ]
+    ],
+    "expected_name": "11n_133",
+    "crossing_number": 11,
+    "alternating": false,
+    "source_braid": [
+      4,
+      [
+        1,
+        1,
+        2,
+        1,
+        -3,
+        2,
+        1,
+        -3,
+        2,
+        -3,
+        2
+      ]
+    ],
+    "evidence": {
+      "conjugator": [
+        1,
+        -3,
+        2
+      ],
+      "intermediate": [
+        -2,
+        3,
+        -1,
+        1,
+        1,
+        2,
+        1,
+        -3,
+        2,
+        1,
+        -3,
+        2,
+        -3,
+        2,
+        1,
+        -3,
+        2
+      ],
+      "stabilization_sign": -1,
+      "rotate_prefix": [
+        -3,
+        2,
+        -4,
+        4,
+        4,
+        3,
+        4,
+        -2,
+        3,
+        4,
+        -2,
+        3,
+        -2,
+        3,
+        4,
+        -2,
+        3
+      ],
+      "reindex": "positive_half_twist_on_enlarged_braid"
+    },
+    "historical_polynomial_alignment": false
+  },
+  {
+    "id": "fresh-17",
+    "group": "fresh_markov",
+    "query": [
+      6,
+      [
+        4,
+        -3,
+        2,
+        4,
+        5,
+        5,
+        -4,
+        -3,
+        -3,
+        -3,
+        4,
+        -3,
+        2,
+        3,
+        5,
+        -2,
+        1,
+        2,
+        -5,
+        -3,
+        5
+      ]
+    ],
+    "expected_name": "12a_396",
+    "crossing_number": 12,
+    "alternating": true,
+    "source_braid": [
+      5,
+      [
+        1,
+        2,
+        -3,
+        4,
+        2,
+        1,
+        1,
+        -2,
+        -3,
+        -3,
+        -3,
+        2,
+        -3,
+        4
+      ]
+    ],
+    "evidence": {
+      "conjugator": [
+        3,
+        1,
+        -4
+      ],
+      "intermediate": [
+        4,
+        -1,
+        -3,
+        1,
+        2,
+        -3,
+        4,
+        2,
+        1,
+        1,
+        -2,
+        -3,
+        -3,
+        -3,
+        2,
+        -3,
+        4,
+        3,
+        1,
+        -4
+      ],
+      "stabilization_sign": 1,
+      "rotate_prefix": [
+        2,
+        -5,
+        -3,
+        5
+      ],
+      "reindex": "positive_half_twist_on_enlarged_braid"
+    },
+    "historical_polynomial_alignment": false
+  },
+  {
+    "id": "fresh-18",
+    "group": "fresh_markov",
+    "query": [
+      6,
+      [
+        -2,
+        -5,
+        3,
+        4,
+        -1,
+        -4,
+        -3,
+        5,
+        -5,
+        4,
+        3,
+        -2,
+        -5,
+        -4,
+        3,
+        -2,
+        3,
+        4,
+        4,
+        4,
+        3
+      ]
+    ],
+    "expected_name": "12a_1070",
+    "crossing_number": 12,
+    "alternating": true,
+    "source_braid": [
+      5,
+      [
+        -1,
+        2,
+        3,
+        -4,
+        -1,
+        -2,
+        3,
+        -4,
+        3,
+        2,
+        2,
+        2,
+        3,
+        -4
+      ]
+    ],
+    "evidence": {
+      "conjugator": [
+        -1,
+        3,
+        2
+      ],
+      "intermediate": [
+        -2,
+        -3,
+        1,
+        -1,
+        2,
+        3,
+        -4,
+        -1,
+        -2,
+        3,
+        -4,
+        3,
+        2,
+        2,
+        2,
+        3,
+        -4,
+        -1,
+        3,
+        2
+      ],
+      "stabilization_sign": -1,
+      "rotate_prefix": [
+        -4,
+        -3,
+        5,
+        -5,
+        4,
+        3,
+        -2,
+        -5,
+        -4,
+        3,
+        -2,
+        3,
+        4,
+        4,
+        4,
+        3
+      ],
+      "reindex": "positive_half_twist_on_enlarged_braid"
+    },
+    "historical_polynomial_alignment": false
+  },
+  {
+    "id": "fresh-19",
+    "group": "fresh_markov",
+    "query": [
+      6,
+      [
+        2,
+        -4,
+        -4,
+        -4,
+        -4,
+        -3,
+        2,
+        -5,
+        -3,
+        4,
+        1,
+        -4,
+        3,
+        5,
+        -5,
+        4,
+        3,
+        -5,
+        3,
+        -4,
+        3
+      ]
+    ],
+    "expected_name": "12a_1049",
+    "crossing_number": 12,
+    "alternating": true,
+    "source_braid": [
+      5,
+      [
+        -1,
+        2,
+        3,
+        -1,
+        3,
+        -2,
+        3,
+        4,
+        -2,
+        -2,
+        -2,
+        -2,
+        -3,
+        4
+      ]
+    ],
+    "evidence": {
+      "conjugator": [
+        -1,
+        -3,
+        2
+      ],
+      "intermediate": [
+        -2,
+        3,
+        1,
+        -1,
+        2,
+        3,
+        -1,
+        3,
+        -2,
+        3,
+        4,
+        -2,
+        -2,
+        -2,
+        -2,
+        -3,
+        4,
+        -1,
+        -3,
+        2
+      ],
+      "stabilization_sign": 1,
+      "rotate_prefix": [
+        -4,
+        3,
+        5,
+        -5,
+        4,
+        3,
+        -5,
+        3,
+        -4,
+        3
+      ],
+      "reindex": "positive_half_twist_on_enlarged_braid"
+    },
+    "historical_polynomial_alignment": false
+  },
+  {
+    "id": "fresh-20",
+    "group": "fresh_markov",
+    "query": [
+      5,
+      [
+        3,
+        -4,
+        3,
+        2,
+        2,
+        3,
+        3,
+        -4,
+        -4,
+        3,
+        3,
+        3,
+        4,
+        2,
+        -1,
+        -2,
+        -4,
+        -3,
+        -4,
+        -2
+      ]
+    ],
+    "expected_name": "12a_895",
+    "crossing_number": 12,
+    "alternating": true,
+    "source_braid": [
+      4,
+      [
+        -1,
+        -3,
+        2,
+        -1,
+        2,
+        3,
+        3,
+        2,
+        2,
+        -1,
+        -1,
+        2,
+        2
+      ]
+    ],
+    "evidence": {
+      "conjugator": [
+        2,
+        1,
+        3
+      ],
+      "intermediate": [
+        -3,
+        -1,
+        -2,
+        -1,
+        -3,
+        2,
+        -1,
+        2,
+        3,
+        3,
+        2,
+        2,
+        -1,
+        -1,
+        2,
+        2,
+        2,
+        1,
+        3
+      ],
+      "stabilization_sign": -1,
+      "rotate_prefix": [
+        -2,
+        -4,
+        -3,
+        -4,
+        -2
+      ],
+      "reindex": "positive_half_twist_on_enlarged_braid"
+    },
+    "historical_polynomial_alignment": false
+  },
+  {
+    "id": "fresh-21",
+    "group": "fresh_markov",
+    "query": [
+      6,
+      [
+        3,
+        -2,
+        -4,
+        3,
+        -2,
+        -3,
+        5,
+        -4,
+        -5,
+        1,
+        5,
+        4,
+        -5,
+        5,
+        -4,
+        -4,
+        -3,
+        5,
+        -3,
+        5,
+        -4
+      ]
+    ],
+    "expected_name": "12n_202",
+    "crossing_number": 12,
+    "alternating": false,
+    "source_braid": [
+      5,
+      [
+        1,
+        -2,
+        -2,
+        -3,
+        1,
+        -3,
+        1,
+        -2,
+        3,
+        -4,
+        -2,
+        3,
+        -4,
+        -3
+      ]
+    ],
+    "evidence": {
+      "conjugator": [
+        1,
+        -2,
+        -1
+      ],
+      "intermediate": [
+        1,
+        2,
+        -1,
+        1,
+        -2,
+        -2,
+        -3,
+        1,
+        -3,
+        1,
+        -2,
+        3,
+        -4,
+        -2,
+        3,
+        -4,
+        -3,
+        1,
+        -2,
+        -1
+      ],
+      "stabilization_sign": 1,
+      "rotate_prefix": [
+        5,
+        4,
+        -5,
+        5,
+        -4,
+        -4,
+        -3,
+        5,
+        -3,
+        5,
+        -4
+      ],
+      "reindex": "positive_half_twist_on_enlarged_braid"
+    },
+    "historical_polynomial_alignment": false
+  },
+  {
+    "id": "fresh-22",
+    "group": "fresh_markov",
+    "query": [
+      5,
+      [
+        -3,
+        4,
+        3,
+        -2,
+        3,
+        -1,
+        -3,
+        2,
+        -3,
+        4,
+        -3,
+        2,
+        2,
+        3,
+        3,
+        3,
+        -4,
+        3,
+        -2,
+        -4
+      ]
+    ],
+    "expected_name": "12n_438",
+    "crossing_number": 12,
+    "alternating": false,
+    "source_braid": [
+      4,
+      [
+        1,
+        -2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        -1,
+        2,
+        -3,
+        -1,
+        -2,
+        1
+      ]
+    ],
+    "evidence": {
+      "conjugator": [
+        2,
+        -3,
+        2
+      ],
+      "intermediate": [
+        -2,
+        3,
+        -2,
+        1,
+        -2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        -1,
+        2,
+        -3,
+        -1,
+        -2,
+        1,
+        2,
+        -3,
+        2
+      ],
+      "stabilization_sign": -1,
+      "rotate_prefix": [
+        -3,
+        2,
+        -3,
+        4,
+        -3,
+        2,
+        2,
+        3,
+        3,
+        3,
+        -4,
+        3,
+        -2,
+        -4
+      ],
+      "reindex": "positive_half_twist_on_enlarged_braid"
+    },
+    "historical_polynomial_alignment": false
+  },
+  {
+    "id": "fresh-23",
+    "group": "fresh_markov",
+    "query": [
+      5,
+      [
+        4,
+        2,
+        2,
+        2,
+        3,
+        -2,
+        1,
+        2,
+        -3,
+        -2,
+        4,
+        3,
+        3,
+        3,
+        3,
+        -4,
+        3,
+        2,
+        -3,
+        -3
+      ]
+    ],
+    "expected_name": "12n_168",
+    "crossing_number": 12,
+    "alternating": false,
+    "source_braid": [
+      4,
+      [
+        1,
+        2,
+        2,
+        2,
+        2,
+        -1,
+        2,
+        3,
+        -2,
+        -2,
+        1,
+        3,
+        3
+      ]
+    ],
+    "evidence": {
+      "conjugator": [
+        3,
+        2,
+        -3
+      ],
+      "intermediate": [
+        3,
+        -2,
+        -3,
+        1,
+        2,
+        2,
+        2,
+        2,
+        -1,
+        2,
+        3,
+        -2,
+        -2,
+        1,
+        3,
+        3,
+        3,
+        2,
+        -3
+      ],
+      "stabilization_sign": 1,
+      "rotate_prefix": [
+        2,
+        -3,
+        -2,
+        4,
+        3,
+        3,
+        3,
+        3,
+        -4,
+        3,
+        2,
+        -3,
+        -3
+      ],
+      "reindex": "positive_half_twist_on_enlarged_braid"
+    },
+    "historical_polynomial_alignment": false
+  },
+  {
+    "id": "fresh-24",
+    "group": "fresh_markov",
+    "query": [
+      6,
+      [
+        -5,
+        -2,
+        3,
+        4,
+        -5,
+        5,
+        4,
+        -1,
+        -4,
+        -5,
+        5,
+        -5,
+        -2,
+        -3,
+        -3,
+        -4,
+        3,
+        -2,
+        -4
+      ]
+    ],
+    "expected_name": "12n_398",
+    "crossing_number": 12,
+    "alternating": false,
+    "source_braid": [
+      5,
+      [
+        -1,
+        -4,
+        -3,
+        -3,
+        -2,
+        3,
+        -4,
+        -2,
+        -1,
+        -4,
+        3,
+        2
+      ]
+    ],
+    "evidence": {
+      "conjugator": [
+        -1,
+        1,
+        2
+      ],
+      "intermediate": [
+        -2,
+        -1,
+        1,
+        -1,
+        -4,
+        -3,
+        -3,
+        -2,
+        3,
+        -4,
+        -2,
+        -1,
+        -4,
+        3,
+        2,
+        -1,
+        1,
+        2
+      ],
+      "stabilization_sign": -1,
+      "rotate_prefix": [
+        -4,
+        -5,
+        5,
+        -5,
+        -2,
+        -3,
+        -3,
+        -4,
+        3,
+        -2,
+        -4
+      ],
+      "reindex": "positive_half_twist_on_enlarged_braid"
+    },
+    "historical_polynomial_alignment": false
+  },
+  {
+    "id": "previous-01",
+    "group": "previous_vogel",
+    "query": [
+      8,
+      [
+        1,
+        -2,
+        3,
+        4,
+        5,
+        4,
+        -6,
+        -3,
+        -7,
+        2,
+        -1,
+        3,
+        4,
+        5,
+        4,
+        -6,
+        -3,
+        2,
+        3,
+        4,
+        5,
+        4,
+        -3,
+        -2,
+        4,
+        4,
+        -5,
+        6,
+        -5,
+        7,
+        6,
+        -5,
+        4
+      ]
+    ],
+    "expected_name": "9_2",
+    "crossing_number": 9,
+    "source_braid": [
+      5,
+      [
+        1,
+        1,
+        1,
+        2,
+        -1,
+        2,
+        3,
+        -2,
+        3,
+        4,
+        -3,
+        4
+      ]
+    ],
+    "original_case_id": "hold-positive-9_2",
+    "historical_polynomial_alignment": true,
+    "mirror_alignment": "reflected",
+    "dt_source": "iaiHGFEICBAD.000001111"
+  },
+  {
+    "id": "previous-02",
+    "group": "previous_vogel",
+    "query": [
+      4,
+      [
+        -1,
+        2,
+        -3,
+        2,
+        1,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "expected_name": "9_3",
+    "crossing_number": 9,
+    "source_braid": [
+      3,
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        -1,
+        2
+      ]
+    ],
+    "original_case_id": "hold-positive-9_3",
+    "historical_polynomial_alignment": true,
+    "mirror_alignment": "as_printed",
+    "dt_source": "iaiEFGIHABCD.111110000"
+  },
+  {
+    "id": "previous-03",
+    "group": "previous_vogel",
+    "query": [
+      6,
+      [
+        -1,
+        -2,
+        3,
+        -4,
+        3,
+        5,
+        2,
+        1,
+        3,
+        -4,
+        3,
+        3,
+        3,
+        3,
+        -2,
+        3,
+        4,
+        -5,
+        4,
+        3,
+        2
+      ]
+    ],
+    "expected_name": "9_4",
+    "crossing_number": 9,
+    "source_braid": [
+      4,
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        -1,
+        2,
+        3,
+        -2,
+        3
+      ]
+    ],
+    "original_case_id": "hold-positive-9_4",
+    "historical_polynomial_alignment": true,
+    "mirror_alignment": "as_printed",
+    "dt_source": "iaiGFEHIBACD.111110000"
+  },
+  {
+    "id": "previous-04",
+    "group": "previous_vogel",
+    "query": [
+      8,
+      [
+        -1,
+        2,
+        -3,
+        4,
+        5,
+        -6,
+        5,
+        -7,
+        -6,
+        5,
+        4,
+        3,
+        -2,
+        1,
+        -3,
+        4,
+        -5,
+        4,
+        6,
+        3,
+        7,
+        -2,
+        4,
+        -5,
+        4,
+        6,
+        -3,
+        4,
+        -5,
+        4,
+        3,
+        2,
+        4
+      ]
+    ],
+    "expected_name": "9_5",
+    "crossing_number": 9,
+    "source_braid": [
+      5,
+      [
+        1,
+        1,
+        2,
+        -1,
+        2,
+        2,
+        3,
+        -2,
+        3,
+        4,
+        -3,
+        4
+      ]
+    ],
+    "original_case_id": "hold-positive-9_5",
+    "historical_polynomial_alignment": true,
+    "mirror_alignment": "as_printed",
+    "dt_source": "iaiGFEHIBADC.111110000"
+  },
+  {
+    "id": "previous-05",
+    "group": "previous_vogel",
+    "query": [
+      4,
+      [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        -1,
+        2,
+        -3,
+        2
+      ]
+    ],
+    "expected_name": "9_6",
+    "crossing_number": 9,
+    "source_braid": [
+      3,
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        -1,
+        2,
+        2
+      ]
+    ],
+    "original_case_id": "hold-positive-9_6",
+    "historical_polynomial_alignment": true,
+    "mirror_alignment": "reflected",
+    "dt_source": "iaidefhabicg.111100100"
+  },
+  {
+    "id": "previous-06",
+    "group": "previous_vogel",
+    "query": [
+      6,
+      [
+        1,
+        2,
+        3,
+        4,
+        3,
+        -2,
+        -1,
+        3,
+        3,
+        -4,
+        5,
+        -4,
+        3,
+        3,
+        3,
+        2,
+        3,
+        4,
+        3,
+        -5,
+        -2
+      ]
+    ],
+    "expected_name": "9_7",
+    "crossing_number": 9,
+    "source_braid": [
+      4,
+      [
+        1,
+        1,
+        1,
+        1,
+        2,
+        -1,
+        2,
+        3,
+        -2,
+        3,
+        3
+      ]
+    ],
+    "original_case_id": "hold-positive-9_7",
+    "historical_polynomial_alignment": true,
+    "mirror_alignment": "reflected",
+    "dt_source": "iaiGHFEICBAD.000001111"
+  },
+  {
+    "id": "previous-07",
+    "group": "previous_vogel",
+    "query": [
+      6,
+      [
+        1,
+        2,
+        3,
+        -4,
+        3,
+        5,
+        -2,
+        -1,
+        3,
+        3,
+        -2,
+        -4,
+        3,
+        -4,
+        -5,
+        -4,
+        -3,
+        2,
+        3
+      ]
+    ],
+    "expected_name": "9_8",
+    "crossing_number": 9,
+    "source_braid": [
+      5,
+      [
+        1,
+        1,
+        -2,
+        1,
+        -2,
+        -3,
+        2,
+        4,
+        -3,
+        4
+      ]
+    ],
+    "original_case_id": "hold-positive-9_8",
+    "historical_polynomial_alignment": true,
+    "mirror_alignment": "reflected",
+    "dt_source": "iaiHGEIFCBAD.110001001"
+  },
+  {
+    "id": "previous-08",
+    "group": "previous_vogel",
+    "query": [
+      4,
+      [
+        1,
+        2,
+        3,
+        2,
+        2,
+        2,
+        -1,
+        2,
+        2,
+        2,
+        2,
+        -3,
+        2
+      ]
+    ],
+    "expected_name": "9_9",
+    "crossing_number": 9,
+    "source_braid": [
+      3,
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        -1,
+        2,
+        2,
+        2
+      ]
+    ],
+    "original_case_id": "hold-positive-9_9",
+    "historical_polynomial_alignment": true,
+    "mirror_alignment": "reflected",
+    "dt_source": "iaiGEFHIBACD.000001111"
+  },
+  {
+    "id": "previous-09",
+    "group": "previous_vogel",
+    "query": [
+      6,
+      [
+        -1,
+        -2,
+        3,
+        -4,
+        3,
+        2,
+        1,
+        3,
+        4,
+        3,
+        -5,
+        3,
+        3,
+        4,
+        3,
+        -2,
+        3,
+        -4,
+        3,
+        5,
+        2
+      ]
+    ],
+    "expected_name": "9_10",
+    "crossing_number": 9,
+    "source_braid": [
+      4,
+      [
+        1,
+        1,
+        2,
+        -1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        -2,
+        3
+      ]
+    ],
+    "original_case_id": "hold-positive-9_10",
+    "historical_polynomial_alignment": true,
+    "mirror_alignment": "as_printed",
+    "dt_source": "iaiEFGIHACBD.111110000"
+  },
+  {
+    "id": "previous-10",
+    "group": "previous_vogel",
+    "query": [
+      4,
+      [
+        1,
+        -2,
+        3,
+        -2,
+        -1,
+        -2,
+        -2,
+        -2,
+        -2,
+        3,
+        -2
+      ]
+    ],
+    "expected_name": "9_11",
+    "crossing_number": 9,
+    "source_braid": [
+      4,
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        2,
+        -1,
+        -3,
+        2,
+        -3
+      ]
+    ],
+    "original_case_id": "hold-positive-9_11",
+    "historical_polynomial_alignment": true,
+    "mirror_alignment": "reflected",
+    "dt_source": "iaidehfabicg.000011110"
+  }
+]

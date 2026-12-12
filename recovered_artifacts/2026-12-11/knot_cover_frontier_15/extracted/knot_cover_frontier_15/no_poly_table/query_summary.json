@@ -1,0 +1,43 @@
+{
+  "setup_seconds": 0.04075191500305664,
+  "summary": {
+    "fresh_markov": {
+      "n": 24,
+      "verified": 24,
+      "unique_candidates": 24,
+      "median_quandles": 5.0,
+      "median_filter_ms": 3.943108999010292,
+      "median_total_ms": 11.777939998864895,
+      "unknown": [],
+      "stages": {
+        "words": 24
+      }
+    },
+    "outside": {
+      "n": 2,
+      "verified": 0,
+      "unique_candidates": 1,
+      "median_quandles": 6.0,
+      "median_filter_ms": 0.689195499944617,
+      "median_total_ms": 167.49396299928776,
+      "unknown": [
+        "unknot",
+        "positive-two-braid-13"
+      ],
+      "stages": {}
+    },
+    "previous_vogel": {
+      "n": 10,
+      "verified": 10,
+      "unique_candidates": 10,
+      "median_quandles": 6.0,
+      "median_filter_ms": 3.640568500486552,
+      "median_total_ms": 56.21443400013959,
+      "unknown": [],
+      "stages": {
+        "narrow": 7,
+        "broad": 3
+      }
+    }
+  }
+}

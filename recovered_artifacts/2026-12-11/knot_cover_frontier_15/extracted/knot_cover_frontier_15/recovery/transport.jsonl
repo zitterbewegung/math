@@ -1,0 +1,55 @@
+{"id": "pos-5_2", "cert": {"method": "transport-stabilization", "verdict": "equivalent", "pair": [[3, [1, 1, 1, 2, -1, 2]], [4, [-1, 2, -3, 2, 2, 1, 2, 3, 2]]], "lifts": [[[0, [1, 2], 1]], []], "conjugator": [1, 2, 3, 2, 1, 3, 3, 2, 2, 1, 3, 1, 2, 3, 2, 1, 1, 1, 2]}, "search_s": 0.27209487299842294, "replay_s": 7.450200064340606e-05}
+{"id": "pos-6_1", "cert": null, "search_s": 0.043125270000018645, "replay_s": null}
+{"id": "pos-6_2", "cert": {"method": "transport-stabilization", "verdict": "equivalent", "pair": [[3, [1, 1, 1, -2, 1, -2]], [3, [1, -2, 1, 1, 1, -2]]], "lifts": [[], []], "conjugator": [1, 2, 1, 2, 2, 2, 2, 1]}, "search_s": 0.0041969699996116105, "replay_s": 2.9789000109303743e-05}
+{"id": "pos-6_3", "cert": {"method": "transport-stabilization", "verdict": "equivalent", "pair": [[3, [1, 1, -2, 1, -2, -2]], [3, [1, -2, 1, -2, -2, 1]]], "lifts": [[], []], "conjugator": [1]}, "search_s": 0.0013239899999462068, "replay_s": 1.6907997633097693e-05}
+{"id": "pos-7_2", "cert": null, "search_s": 0.051869132003048435, "replay_s": null}
+{"id": "pos-7_3", "cert": {"method": "transport-stabilization", "verdict": "equivalent", "pair": [[3, [1, 1, 1, 1, 1, 2, -1, 2]], [4, [1, 2, 3, 2, -1, 2, 2, 2, 2, -3, 2]]], "lifts": [[[0, [], 1]], []], "conjugator": [1, 2, 1, 3, 3, 2]}, "search_s": 0.0022096020002209116, "replay_s": 4.774800254381262e-05}
+{"id": "pos-7_4", "cert": null, "search_s": 0.03850652899927809, "replay_s": null}
+{"id": "pos-7_5", "cert": {"method": "transport-stabilization", "verdict": "equivalent", "pair": [[3, [1, 1, 1, 1, 2, -1, 2, 2]], [4, [1, 2, 3, 2, 2, -1, 2, 2, 2, -3, 2]]], "lifts": [[[0, [], 1]], []], "conjugator": [1, 3, 2, 1, 2, 2, 2, 3, 3, 2, 2, 2, 1, 3, 3, 3, 3, 2, 2]}, "search_s": 0.00454909600011888, "replay_s": 6.135000148788095e-05}
+{"id": "pos-7_6", "cert": {"method": "transport-stabilization", "verdict": "equivalent", "pair": [[4, [1, 1, -2, 1, 3, -2, 3]], [4, [-1, 2, 2, -3, 2, -1, 2, 3, 2]]], "lifts": [[[0, [2, 3], -1]], [[3, [2, -3], -1]]], "conjugator": [1, 2, 3, 4, 1, 2, 3, 1, 2, 1, 1, 2, 1, 4, 3, 2, 1, 1, 2, 1, 3, 2, 1, 4, 3, 2, 2, 1, 3, 2, 1, 4, 1, 2, 1, 3, 4, 3, 2, 1, 1, 2, 1, 3, 2, 4, 2, 1, 3, 2]}, "search_s": 0.0061983300001884345, "replay_s": 0.00015691700173192658}
+{"id": "pos-7_7", "cert": {"method": "transport-stabilization", "verdict": "equivalent", "pair": [[4, [-1, 2, -1, 2, -3, 2, -3]], [4, [1, -2, 3, -2, 1, -2, 1, -3, -2]]], "lifts": [[], []], "conjugator": [2, 1]}, "search_s": 0.0017612269984965678, "replay_s": 3.59090008714702e-05}
+{"id": "tie-8_16-10_156", "cert": null, "search_s": 0.057490047001920175, "replay_s": null}
+{"id": "tie-10_25-10_56", "cert": null, "search_s": 0.029966381000122055, "replay_s": null}
+{"id": "tie-10_40-10_103", "cert": null, "search_s": 0.14880673000152456, "replay_s": null}
+{"id": "tie-10_155-11n_37", "cert": null, "search_s": 0.11956277499848511, "replay_s": null}
+{"id": "tie-11a_1-11a_149", "cert": null, "search_s": 0.033513533999212086, "replay_s": null}
+{"id": "tie-11a_2-11a_116", "cert": null, "search_s": 0.008508687002176885, "replay_s": null}
+{"id": "tie-11a_11-11a_167", "cert": null, "search_s": 0.0076209520011616405, "replay_s": null}
+{"id": "tie-11a_19-11a_25", "cert": null, "search_s": 0.006278862001636298, "replay_s": null}
+{"id": "tie-11a_24-11a_26", "cert": null, "search_s": 0.006333903002087027, "replay_s": null}
+{"id": "tie-11a_24-11a_315", "cert": null, "search_s": 0.005926484998781234, "replay_s": null}
+{"id": "tie-11a_26-11a_315", "cert": null, "search_s": 0.005134827002621023, "replay_s": null}
+{"id": "tie-11a_30-11a_272", "cert": null, "search_s": 0.009828599999309517, "replay_s": null}
+{"id": "tie-11a_33-11a_82", "cert": null, "search_s": 0.14004362599735032, "replay_s": null}
+{"id": "tie-11a_35-11a_316", "cert": null, "search_s": 0.005361538998840842, "replay_s": null}
+{"id": "tie-11a_44-11a_47", "cert": null, "search_s": 0.006306156999926316, "replay_s": null}
+{"id": "tie-11a_57-11a_231", "cert": null, "search_s": 0.005919703999097692, "replay_s": null}
+{"id": "tie-11a_79-11a_255", "cert": null, "search_s": 0.026380742998298956, "replay_s": null}
+{"id": "tie-11a_104-11a_168", "cert": null, "search_s": 0.009209855998051353, "replay_s": null}
+{"id": "tie-11a_160-11a_289", "cert": null, "search_s": 0.005064572000264889, "replay_s": null}
+{"id": "tie-11a_186-11a_241", "cert": null, "search_s": 0.008239695998781826, "replay_s": null}
+{"id": "tie-11a_192-11a_299", "cert": null, "search_s": 0.00889603300311137, "replay_s": null}
+{"id": "tie-11a_251-11a_253", "cert": null, "search_s": 0.006161569999676431, "replay_s": null}
+{"id": "tie-11a_252-11a_254", "cert": null, "search_s": 0.009128443998633884, "replay_s": null}
+{"id": "tie-11n_4-11n_21", "cert": null, "search_s": 0.006158093998237746, "replay_s": null}
+{"id": "tie-11n_11-11n_112", "cert": null, "search_s": 0.03131457999916165, "replay_s": null}
+{"id": "tie-11n_35-11n_43", "cert": null, "search_s": 0.017912982002599165, "replay_s": null}
+{"id": "tie-11n_36-11n_44", "cert": null, "search_s": 0.004971299000317231, "replay_s": null}
+{"id": "tie-11n_39-11n_45", "cert": null, "search_s": 0.005521380000573117, "replay_s": null}
+{"id": "tie-11n_40-11n_46", "cert": null, "search_s": 0.006377894002071116, "replay_s": null}
+{"id": "tie-11n_41-11n_47", "cert": null, "search_s": 0.0141182920015126, "replay_s": null}
+{"id": "tie-11n_50-11n_132", "cert": null, "search_s": 0.06897136599945952, "replay_s": null}
+{"id": "tie-11n_73-11n_74", "cert": null, "search_s": 0.006110276000981685, "replay_s": null}
+{"id": "tie-11n_151-11n_152", "cert": null, "search_s": 0.006413102000806248, "replay_s": null}
+{"id": "exchange-6_1", "cert": {"method": "transport-stabilization", "verdict": "equivalent", "pair": [[4, [-1, -1, -2, 1, 3, -2, 3]], [4, [-3, -3, -2, 1, 1, 2, -1, 3, -2]]], "lifts": [[], []], "conjugator": [2, 1, 3, 2, 1, 1, 2, 1, 3, 1, 3, 1, 3, 2, 1, 1, 2, 3]}, "search_s": 0.00199696400159155, "replay_s": 5.736400271416642e-05}
+{"id": "exchange-7_2", "cert": {"method": "transport-stabilization", "verdict": "equivalent", "pair": [[4, [-1, -1, -1, -2, 1, -2, -3, 2, -3]], [4, [-3, -3, -3, -1, -1, -2, 1, 3, -2]]], "lifts": [[], []], "conjugator": [1, 2, 3, 1, 2, 1, 1, 2, 1, 3, 2, 2, 1, 3, 2, 1, 1, 2, 1, 3, 1, 3, 1, 2, 3, 2, 1]}, "search_s": 0.001554208000015933, "replay_s": 0.00012692800009972416}
+{"id": "exchange-7_4", "cert": {"method": "transport-stabilization", "verdict": "equivalent", "pair": [[4, [1, 1, 2, -1, 2, 2, 3, -2, 3]], [4, [3, 3, 2, 1, 1, 2, -1, -3, 2]]], "lifts": [[[0, [3], -1]], [[7, [2, -3], -1]]], "conjugator": [1, 2, 3, 4, 1, 2, 3, 1, 2, 1, 1, 3, 2, 1, 4, 3, 2, 1, 1, 2, 1, 3, 2, 1, 4, 3, 2, 2, 1, 3, 4, 3, 2, 1, 1, 2, 1, 3, 4, 3, 2, 1, 1, 2, 1, 3, 2, 4, 3, 2, 1, 3, 2]}, "search_s": 0.005031266999139916, "replay_s": 0.00017218199718627147}
+{"id": "exchange-7_6", "cert": {"method": "transport-stabilization", "verdict": "equivalent", "pair": [[4, [-1, -1, 2, -1, -3, 2, -3]], [4, [-3, -3, -3, -1, 2, -1, 2, 3, -2]]], "lifts": [[], []], "conjugator": [1, 2, 3, 1, 2, 1, 1, 2, 1, 3, 2, 2, 1, 3, 2, 1, 1, 2, 1, 3, 1, 2, 2, 1, 3, 3, 2, 2, 1, 3, 2, 2, 2, 1, 3, 2, 2, 3]}, "search_s": 0.0019661430014821235, "replay_s": 9.462500020163134e-05}
+{"id": "exchange-7_7", "cert": {"method": "transport-stabilization", "verdict": "equivalent", "pair": [[4, [1, -2, 1, -2, 3, -2, 3]], [4, [-3, -3, -2, 1, -2, 1, 3, 2, 2]]], "lifts": [[], []], "conjugator": [1, 3, 2, 1, 1, 2, 1, 3, 2, 2, 2, 1, 3, 1, 2, 3, 2, 1, 1, 3, 1, 2, 3, 2, 1, 1, 3, 2, 2]}, "search_s": 0.0026247220012010075, "replay_s": 6.471699816756882e-05}
+{"id": "exchange-8_4", "cert": {"method": "transport-stabilization", "verdict": "equivalent", "pair": [[4, [-1, -1, -1, 2, -1, 2, 3, -2, 3]], [4, [-3, -3, -3, -1, 2, 1, 1, -3, 2]]], "lifts": [[[0, [3], -1]], [[5, [2, 3], -1]]], "conjugator": [2, 1, 3, 2, 1, 4, 3, 2, 1, 1, 3, 2, 1, 4, 3, 2, 2, 1, 3, 2, 1, 4, 3, 2, 3, 3, 2, 4, 3]}, "search_s": 0.0059919720006291755, "replay_s": 0.0001131450007960666}
+{"id": "exchange-8_6", "cert": {"method": "transport-stabilization", "verdict": "equivalent", "pair": [[4, [-1, -1, -1, -1, -2, 1, 3, -2, 3]], [4, [-3, -3, -3, -3, 1, -2, 1, 3, -2]]], "lifts": [[], []], "conjugator": [2, 1, 3, 2, 1, 1, 2, 1, 3, 2, 2, 1, 3, 2, 1, 1, 2, 1, 3, 1, 3, 1, 2, 3, 2, 1]}, "search_s": 0.0016956299987214152, "replay_s": 6.751099863322452e-05}
+{"id": "exchange-8_8", "cert": {"method": "transport-stabilization", "verdict": "equivalent", "pair": [[4, [1, 1, 1, 2, -1, -3, 2, -3, -3]], [4, [3, 3, 3, -1, 2, -1, -1, -3, 2]]], "lifts": [[[0, [3], -1]], [[5, [2, 3], -1]]], "conjugator": [1, 2, 1, 3, 2, 4, 3, 2, 1, 1, 4, 1, 4, 4, 3, 3, 2, 4, 3]}, "search_s": 0.0068687290004163515, "replay_s": 0.0001026780009851791}
+{"id": "exchange-8_11", "cert": {"method": "transport-stabilization", "verdict": "equivalent", "pair": [[4, [-1, -1, -2, 1, -2, -2, 3, -2, 3]], [4, [-3, -3, -2, -2, 1, -2, 1, 3, -2]]], "lifts": [[[0, [-2, -3], 1]], [[2, [-3], 1]]], "conjugator": [1, 2, 3, 4, 1, 2, 3, 1, 2, 1, 1, 2, 1, 3, 2, 1, 4, 1, 2, 1, 3, 2, 4, 3, 2, 1, 1, 3, 2, 1, 4, 1, 2, 1, 3, 2, 4, 3, 2, 1, 1, 2, 3, 2, 1, 4, 3, 2, 1, 4]}, "search_s": 0.008633221998024965, "replay_s": 0.00020358399706310593}
+{"id": "exchange-8_13", "cert": {"method": "transport-stabilization", "verdict": "equivalent", "pair": [[4, [-1, -1, 2, -1, 2, 2, 3, -2, 3]], [4, [3, 3, 2, -1, 2, -1, -1, -3, 2]]], "lifts": [[[4, [2, 3], 1]], [[0, [3], 1]]], "conjugator": [1, 2, 1, 3, 2, 4, 2, 1, 4, 1, 2, 3, 4, 3, 2, 1]}, "search_s": 0.032599606001895154, "replay_s": 7.69159996707458e-05}
+{"id": "exchange-8_14", "cert": {"method": "transport-stabilization", "verdict": "equivalent", "pair": [[4, [-1, -1, -1, -2, 1, -2, 3, -2, 3]], [4, [-3, -3, -3, -2, 1, -2, 1, 3, -2]]], "lifts": [[[0, [-2, -3], 1]], [[3, [-3], 1]]], "conjugator": [1, 2, 3, 4, 1, 2, 3, 1, 2, 1, 1, 2, 1, 3, 2, 1, 4, 1, 2, 1, 3, 2, 4, 3, 2, 1, 1, 2, 3, 2, 1, 4, 3, 2, 1, 2, 1, 3, 4, 3, 1, 2, 3, 2, 1, 4, 3, 2, 1, 1, 2, 1, 3, 2, 4, 3, 2, 1, 1, 2, 3, 2, 1, 4, 3, 2, 1, 4]}, "search_s": 0.00596822300212807, "replay_s": 0.00020926299839629792}
+{"id": "exchange-8_15", "cert": {"method": "transport-stabilization", "verdict": "equivalent", "pair": [[4, [-1, -1, 2, -1, -3, -2, -2, -2, -3]], [4, [-3, -3, -2, -2, -3, -1, -1, 2, -1]]], "lifts": [[[0, [-2, -3], 1]], [[2, [-3], 1]]], "conjugator": [2, 3, 2, 4, 3, 2, 1, 1, 2, 3, 2, 1, 4, 3, 2, 1, 1, 2, 1, 3, 2, 4, 3, 2, 3, 2, 4, 2, 2, 1, 3, 3, 2]}, "search_s": 0.004796572000486776, "replay_s": 0.00014828300118097104}

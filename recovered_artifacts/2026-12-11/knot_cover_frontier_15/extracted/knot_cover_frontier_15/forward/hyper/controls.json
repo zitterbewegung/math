@@ -1,0 +1,190 @@
+[
+  {
+    "id": "chiral-5_2-mirror",
+    "pair": [
+      [
+        4,
+        [
+          -1,
+          2,
+          -3,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2
+        ]
+      ],
+      [
+        4,
+        [
+          1,
+          -2,
+          3,
+          -2,
+          -2,
+          -1,
+          -2,
+          -3,
+          -2
+        ]
+      ]
+    ],
+    "expected": "inequivalent"
+  },
+  {
+    "id": "noninvertible-8_17-reverse",
+    "pair": [
+      [
+        3,
+        [
+          -1,
+          2,
+          -1,
+          -1,
+          2,
+          2,
+          -1,
+          2
+        ]
+      ],
+      [
+        3,
+        [
+          2,
+          -1,
+          2,
+          2,
+          -1,
+          -1,
+          2,
+          -1
+        ]
+      ]
+    ],
+    "expected": "inequivalent"
+  },
+  {
+    "id": "invertible-5_2-reverse",
+    "pair": [
+      [
+        4,
+        [
+          -1,
+          2,
+          -3,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2
+        ]
+      ],
+      [
+        4,
+        [
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          -3,
+          2,
+          -1
+        ]
+      ]
+    ],
+    "expected": "equivalent"
+  },
+  {
+    "id": "amphichiral-4_1-mirror",
+    "pair": [
+      [
+        3,
+        [
+          1,
+          -2,
+          1,
+          -2
+        ]
+      ],
+      [
+        3,
+        [
+          -1,
+          2,
+          -1,
+          2
+        ]
+      ]
+    ],
+    "expected": "equivalent"
+  },
+  {
+    "id": "outside-domain-empty-unknot",
+    "pair": [
+      [
+        1,
+        []
+      ],
+      [
+        3,
+        [
+          1,
+          -2,
+          1,
+          -2
+        ]
+      ]
+    ],
+    "expected": "unknown"
+  },
+  {
+    "id": "outside-domain-two-components",
+    "pair": [
+      [
+        2,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        3,
+        [
+          1,
+          -2,
+          1,
+          -2
+        ]
+      ]
+    ],
+    "expected": "unknown"
+  },
+  {
+    "id": "outside-domain-trefoil",
+    "pair": [
+      [
+        2,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        3,
+        [
+          1,
+          -2,
+          1,
+          -2
+        ]
+      ]
+    ],
+    "expected": "unknown"
+  }
+]

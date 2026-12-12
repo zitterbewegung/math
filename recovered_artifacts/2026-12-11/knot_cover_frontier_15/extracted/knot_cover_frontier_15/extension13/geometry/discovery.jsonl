@@ -1,0 +1,6 @@
+{"canonical_tetrahedra":[16,16],"compute_seconds":0.347194144,"decision":"equivalent","id":"11a_311.direct","maxrss_kib":246216,"seed":147833645,"side_seconds":[0.321082902,0.025820363],"wall_seconds":0.363809014}
+{"canonical_tetrahedra":[16,16],"compute_seconds":0.199951497,"decision":"inequivalent","id":"11a_311.sign_negated","maxrss_kib":246300,"seed":1405077961,"side_seconds":[0.161051944,0.038656287],"wall_seconds":0.212312123}
+{"canonical_tetrahedra":[16,16],"compute_seconds":0.161455884,"decision":"equivalent","id":"11a_230.direct","maxrss_kib":246340,"seed":1060665535,"side_seconds":[0.139806544,0.021448577],"wall_seconds":0.173276725}
+{"canonical_tetrahedra":[16,16],"compute_seconds":0.293640142,"decision":"inequivalent","id":"11a_230.sign_negated","maxrss_kib":246340,"seed":1725285049,"side_seconds":[0.268835244,0.024514038],"wall_seconds":0.306793535}
+{"canonical_tetrahedra":[22,22],"compute_seconds":0.484271572,"decision":"equivalent","id":"12a_279.direct","maxrss_kib":248704,"seed":1983096701,"side_seconds":[0.216965413,0.266756909],"wall_seconds":0.500876836}
+{"canonical_tetrahedra":[22,22],"compute_seconds":0.558109009,"decision":"inequivalent","id":"12a_279.sign_negated","maxrss_kib":248768,"seed":1836181267,"side_seconds":[0.282221449,0.275588748],"wall_seconds":0.576411502}

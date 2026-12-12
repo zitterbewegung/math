@@ -1,0 +1,7 @@
+{"canonical_tetrahedra":[4,4],"compute_seconds":0.139023868,"decision":"inequivalent","id":"chiral-5_2-mirror","maxrss_kib":246852,"seed":2078326852,"side_seconds":[0.131898591,0.006899406],"wall_seconds":0.156658746}
+{"canonical_tetrahedra":[16,16],"compute_seconds":0.189986441,"decision":"inequivalent","id":"noninvertible-8_17-reverse","maxrss_kib":248040,"seed":1040190097,"side_seconds":[0.165276393,0.024322944],"wall_seconds":0.205245827}
+{"canonical_tetrahedra":[4,4],"compute_seconds":0.135219832,"decision":"equivalent","id":"invertible-5_2-reverse","maxrss_kib":246880,"seed":1575152787,"side_seconds":[0.128158442,0.006791543],"wall_seconds":0.151996283}
+{"canonical_tetrahedra":[2,2],"compute_seconds":0.129247573,"decision":"equivalent","id":"amphichiral-4_1-mirror","maxrss_kib":246628,"seed":83172227,"side_seconds":[0.123975191,0.005090127],"wall_seconds":0.144338404}
+{"compute_seconds":0.000213191,"decision":"unknown","error":"ValueError: empty one-strand braid is the non-hyperbolic unknot","id":"outside-domain-empty-unknot","maxrss_kib":175716,"wall_seconds":0.013493501}
+{"compute_seconds":0.000187983,"decision":"unknown","error":"ValueError: closure has more than one component","id":"outside-domain-two-components","maxrss_kib":175716,"wall_seconds":0.01219334}
+{"compute_seconds":0.120623797,"decision":"unknown","error":"RuntimeError: SnapPea failed to find the canonical triangulation.","id":"outside-domain-trefoil","maxrss_kib":192528,"wall_seconds":0.13004734}

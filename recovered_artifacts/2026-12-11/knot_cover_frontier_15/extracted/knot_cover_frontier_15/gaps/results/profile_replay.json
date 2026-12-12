@@ -1,0 +1,15 @@
+{
+  "verified_pairs": 215,
+  "endpoints": 381,
+  "counts": 2667,
+  "tables": [
+    "rig-12-3",
+    "rig-20-2",
+    "rig-30-3",
+    "rigclass-1512-779-84-1",
+    "rigclass-288-1025-48-1",
+    "rigclass-576-8652-72-2",
+    "rigclass-720-765-90-2"
+  ],
+  "smaller_covers": 0
+}

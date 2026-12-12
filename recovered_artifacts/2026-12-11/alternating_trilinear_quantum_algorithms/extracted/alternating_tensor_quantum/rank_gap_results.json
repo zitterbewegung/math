@@ -1,0 +1,1503 @@
+{
+  "status": "PASS",
+  "validation_type": "classical state-vector simulation and exhaustive tiny-instance checks",
+  "python_version": "3.12.16",
+  "numpy_version": "2.3.5",
+  "fixtures": [
+    {
+      "n": 5,
+      "h": 4,
+      "r": 1,
+      "construction": "finite-field alternating pencil, then invertible hidden-coordinate rotation",
+      "is_random_planted_distribution_sample": false,
+      "field_degree": 2,
+      "field_modulus_bitmask": 7,
+      "rotation_seed": 20261211,
+      "rotation_columns": [
+        26,
+        27,
+        25,
+        6,
+        22
+      ],
+      "nonzero_coefficients": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "hidden_basis": [
+        17,
+        18,
+        20,
+        8
+      ],
+      "hidden_dual_basis": [
+        23
+      ],
+      "coordinate_axes_inside_hidden_space": 1,
+      "gap_check": {
+        "exact_gap": true,
+        "hidden_dimension": 4,
+        "dimension_matches_codimension": true,
+        "isotropy": {
+          "valid": true,
+          "dimension": 4,
+          "checked_basis_triples": 4
+        },
+        "threshold": 2,
+        "accepted_vectors": 16,
+        "hidden_vectors": 16,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "maximum_inside_rank": 2,
+        "minimum_outside_rank": 4,
+        "directions_exhaustively_checked": 32
+      },
+      "contraction_rank_histogram": {
+        "0": 1,
+        "4": 16,
+        "2": 15
+      },
+      "state_vector_checks": [
+        {
+          "known_dual_dimension": 0,
+          "ambient_dimension": 5,
+          "membership_density": 0.4999999999999999,
+          "grover_iterations": 0,
+          "actual_acceptance_probability": 0.4999999999999999,
+          "predicted_acceptance_probability": 0.5000000000000001,
+          "state_norm_error": 2.220446049250313e-16,
+          "conditional_uniform_W_max_amplitude_error": 0.0,
+          "fourier_uniform_W_perp_max_amplitude_error": 0.0
+        }
+      ],
+      "recovery_runs": [
+        {
+          "seed": 0,
+          "logical_oracle_calls": 3,
+          "phase_calls": 0,
+          "value_calls": 3,
+          "attempts": 3,
+          "simulator_seconds": 0.01980503599952499
+        },
+        {
+          "seed": 1,
+          "logical_oracle_calls": 3,
+          "phase_calls": 0,
+          "value_calls": 3,
+          "attempts": 3,
+          "simulator_seconds": 0.00032054499934019987
+        },
+        {
+          "seed": 2,
+          "logical_oracle_calls": 3,
+          "phase_calls": 0,
+          "value_calls": 3,
+          "attempts": 3,
+          "simulator_seconds": 0.0003803019990300527
+        },
+        {
+          "seed": 3,
+          "logical_oracle_calls": 9,
+          "phase_calls": 0,
+          "value_calls": 9,
+          "attempts": 9,
+          "simulator_seconds": 0.0006152999994810671
+        },
+        {
+          "seed": 4,
+          "logical_oracle_calls": 4,
+          "phase_calls": 0,
+          "value_calls": 4,
+          "attempts": 4,
+          "simulator_seconds": 0.0003935470012947917
+        },
+        {
+          "seed": 5,
+          "logical_oracle_calls": 15,
+          "phase_calls": 0,
+          "value_calls": 15,
+          "attempts": 15,
+          "simulator_seconds": 0.0007534069991379511
+        },
+        {
+          "seed": 6,
+          "logical_oracle_calls": 3,
+          "phase_calls": 0,
+          "value_calls": 3,
+          "attempts": 3,
+          "simulator_seconds": 0.0003091039998253109
+        },
+        {
+          "seed": 7,
+          "logical_oracle_calls": 6,
+          "phase_calls": 0,
+          "value_calls": 6,
+          "attempts": 6,
+          "simulator_seconds": 0.0005020819990022574
+        },
+        {
+          "seed": 8,
+          "logical_oracle_calls": 1,
+          "phase_calls": 0,
+          "value_calls": 1,
+          "attempts": 1,
+          "simulator_seconds": 0.00025989299865614157
+        },
+        {
+          "seed": 9,
+          "logical_oracle_calls": 2,
+          "phase_calls": 0,
+          "value_calls": 2,
+          "attempts": 2,
+          "simulator_seconds": 0.00024472699988109525
+        },
+        {
+          "seed": 10,
+          "logical_oracle_calls": 2,
+          "phase_calls": 0,
+          "value_calls": 2,
+          "attempts": 2,
+          "simulator_seconds": 0.000607829999353271
+        },
+        {
+          "seed": 11,
+          "logical_oracle_calls": 8,
+          "phase_calls": 0,
+          "value_calls": 8,
+          "attempts": 8,
+          "simulator_seconds": 0.00045071100066707004
+        }
+      ],
+      "ideal_expected_logical_query_count_for_this_schedule": 3.999999999999999,
+      "example_complete_recovery_trace": {
+        "n": 5,
+        "codimension": 1,
+        "basis": [
+          17,
+          18,
+          20,
+          8
+        ],
+        "dual_basis": [
+          23
+        ],
+        "logical_phase_oracle_calls": 0,
+        "logical_value_oracle_calls": 3,
+        "logical_oracle_calls": 3,
+        "classical_predicate_precomputations": 32,
+        "classical_predicate_precomputation_seconds": 0.00022630500097875483,
+        "simulator_state_entries": 32,
+        "simulator_seconds": 0.01980503599952499,
+        "attempts": 3,
+        "trace": [
+          {
+            "stage_dual_dimension": 0,
+            "ambient_dimension": 5,
+            "assumed_membership_density": 0.5,
+            "grover_iterations": 0,
+            "predicate_acceptance_probability": 0.4999999999999999,
+            "predicate_accepted": false,
+            "cumulative_logical_oracle_calls": 1
+          },
+          {
+            "stage_dual_dimension": 0,
+            "ambient_dimension": 5,
+            "assumed_membership_density": 0.5,
+            "grover_iterations": 0,
+            "predicate_acceptance_probability": 0.4999999999999999,
+            "predicate_accepted": true,
+            "fourier_sample": 0,
+            "sample_independent": false,
+            "cumulative_logical_oracle_calls": 2
+          },
+          {
+            "stage_dual_dimension": 0,
+            "ambient_dimension": 5,
+            "assumed_membership_density": 0.5,
+            "grover_iterations": 0,
+            "predicate_acceptance_probability": 0.4999999999999999,
+            "predicate_accepted": true,
+            "fourier_sample": 23,
+            "sample_independent": true,
+            "cumulative_logical_oracle_calls": 3
+          }
+        ],
+        "certificate": {
+          "valid": true,
+          "dimension": 4,
+          "checked_basis_triples": 4
+        }
+      }
+    },
+    {
+      "n": 8,
+      "h": 6,
+      "r": 2,
+      "construction": "finite-field alternating pencil, then invertible hidden-coordinate rotation",
+      "is_random_planted_distribution_sample": false,
+      "field_degree": 3,
+      "field_modulus_bitmask": 11,
+      "rotation_seed": 20261212,
+      "rotation_columns": [
+        237,
+        223,
+        68,
+        74,
+        127,
+        25,
+        161,
+        128
+      ],
+      "nonzero_coefficients": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          2,
+          6
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          4,
+          7
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          7
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          2,
+          4,
+          7
+        ],
+        [
+          2,
+          5,
+          7
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          7
+        ],
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          3,
+          6,
+          7
+        ],
+        [
+          4,
+          5,
+          7
+        ],
+        [
+          4,
+          6,
+          7
+        ],
+        [
+          5,
+          6,
+          7
+        ]
+      ],
+      "hidden_basis": [
+        145,
+        146,
+        20,
+        24,
+        32,
+        192
+      ],
+      "hidden_dual_basis": [
+        31,
+        195
+      ],
+      "coordinate_axes_inside_hidden_space": 1,
+      "gap_check": {
+        "exact_gap": true,
+        "hidden_dimension": 6,
+        "dimension_matches_codimension": true,
+        "isotropy": {
+          "valid": true,
+          "dimension": 6,
+          "checked_basis_triples": 20
+        },
+        "threshold": 4,
+        "accepted_vectors": 64,
+        "hidden_vectors": 64,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "maximum_inside_rank": 4,
+        "minimum_outside_rank": 6,
+        "directions_exhaustively_checked": 256
+      },
+      "contraction_rank_histogram": {
+        "0": 1,
+        "6": 192,
+        "4": 63
+      },
+      "state_vector_checks": [
+        {
+          "known_dual_dimension": 0,
+          "ambient_dimension": 8,
+          "membership_density": 0.25,
+          "grover_iterations": 1,
+          "actual_acceptance_probability": 1.0,
+          "predicted_acceptance_probability": 1.0,
+          "state_norm_error": 0.0,
+          "conditional_uniform_W_max_amplitude_error": 0.0,
+          "fourier_uniform_W_perp_max_amplitude_error": 0.0
+        },
+        {
+          "known_dual_dimension": 1,
+          "ambient_dimension": 7,
+          "membership_density": 0.4999999999999999,
+          "grover_iterations": 0,
+          "actual_acceptance_probability": 0.4999999999999999,
+          "predicted_acceptance_probability": 0.5000000000000001,
+          "state_norm_error": 1.1102230246251565e-16,
+          "conditional_uniform_W_max_amplitude_error": 0.0,
+          "fourier_uniform_W_perp_max_amplitude_error": 0.0
+        }
+      ],
+      "recovery_runs": [
+        {
+          "seed": 0,
+          "logical_oracle_calls": 11,
+          "phase_calls": 1,
+          "value_calls": 10,
+          "attempts": 10,
+          "simulator_seconds": 0.005767638000179431
+        },
+        {
+          "seed": 1,
+          "logical_oracle_calls": 4,
+          "phase_calls": 1,
+          "value_calls": 3,
+          "attempts": 3,
+          "simulator_seconds": 0.003731731998414034
+        },
+        {
+          "seed": 2,
+          "logical_oracle_calls": 4,
+          "phase_calls": 1,
+          "value_calls": 3,
+          "attempts": 3,
+          "simulator_seconds": 0.0035625700002128724
+        },
+        {
+          "seed": 3,
+          "logical_oracle_calls": 5,
+          "phase_calls": 2,
+          "value_calls": 3,
+          "attempts": 3,
+          "simulator_seconds": 0.0034242439996887697
+        },
+        {
+          "seed": 4,
+          "logical_oracle_calls": 5,
+          "phase_calls": 1,
+          "value_calls": 4,
+          "attempts": 4,
+          "simulator_seconds": 0.004327971999373403
+        },
+        {
+          "seed": 5,
+          "logical_oracle_calls": 5,
+          "phase_calls": 1,
+          "value_calls": 4,
+          "attempts": 4,
+          "simulator_seconds": 0.0038294109999696957
+        },
+        {
+          "seed": 6,
+          "logical_oracle_calls": 7,
+          "phase_calls": 1,
+          "value_calls": 6,
+          "attempts": 6,
+          "simulator_seconds": 0.0036998140003561275
+        },
+        {
+          "seed": 7,
+          "logical_oracle_calls": 4,
+          "phase_calls": 1,
+          "value_calls": 3,
+          "attempts": 3,
+          "simulator_seconds": 0.005121556998346932
+        },
+        {
+          "seed": 8,
+          "logical_oracle_calls": 5,
+          "phase_calls": 1,
+          "value_calls": 4,
+          "attempts": 4,
+          "simulator_seconds": 0.004161471000770689
+        },
+        {
+          "seed": 9,
+          "logical_oracle_calls": 11,
+          "phase_calls": 1,
+          "value_calls": 10,
+          "attempts": 10,
+          "simulator_seconds": 0.005373796999265323
+        },
+        {
+          "seed": 10,
+          "logical_oracle_calls": 11,
+          "phase_calls": 4,
+          "value_calls": 7,
+          "attempts": 7,
+          "simulator_seconds": 0.04600583100000222
+        },
+        {
+          "seed": 11,
+          "logical_oracle_calls": 9,
+          "phase_calls": 1,
+          "value_calls": 8,
+          "attempts": 8,
+          "simulator_seconds": 0.005758167999374564
+        }
+      ],
+      "ideal_expected_logical_query_count_for_this_schedule": 6.666666666666666,
+      "example_complete_recovery_trace": {
+        "n": 8,
+        "codimension": 2,
+        "basis": [
+          145,
+          146,
+          20,
+          24,
+          32,
+          192
+        ],
+        "dual_basis": [
+          220,
+          31
+        ],
+        "logical_phase_oracle_calls": 1,
+        "logical_value_oracle_calls": 10,
+        "logical_oracle_calls": 11,
+        "classical_predicate_precomputations": 256,
+        "classical_predicate_precomputation_seconds": 0.004442434999873512,
+        "simulator_state_entries": 256,
+        "simulator_seconds": 0.005767638000179431,
+        "attempts": 10,
+        "trace": [
+          {
+            "stage_dual_dimension": 0,
+            "ambient_dimension": 8,
+            "assumed_membership_density": 0.25,
+            "grover_iterations": 1,
+            "predicate_acceptance_probability": 1.0,
+            "predicate_accepted": true,
+            "fourier_sample": 31,
+            "sample_independent": true,
+            "cumulative_logical_oracle_calls": 2
+          },
+          {
+            "stage_dual_dimension": 1,
+            "ambient_dimension": 7,
+            "assumed_membership_density": 0.5,
+            "grover_iterations": 0,
+            "predicate_acceptance_probability": 0.4999999999999999,
+            "predicate_accepted": true,
+            "fourier_sample": 0,
+            "sample_independent": false,
+            "cumulative_logical_oracle_calls": 3
+          },
+          {
+            "stage_dual_dimension": 1,
+            "ambient_dimension": 7,
+            "assumed_membership_density": 0.5,
+            "grover_iterations": 0,
+            "predicate_acceptance_probability": 0.4999999999999999,
+            "predicate_accepted": false,
+            "cumulative_logical_oracle_calls": 4
+          },
+          {
+            "stage_dual_dimension": 1,
+            "ambient_dimension": 7,
+            "assumed_membership_density": 0.5,
+            "grover_iterations": 0,
+            "predicate_acceptance_probability": 0.4999999999999999,
+            "predicate_accepted": false,
+            "cumulative_logical_oracle_calls": 5
+          },
+          {
+            "stage_dual_dimension": 1,
+            "ambient_dimension": 7,
+            "assumed_membership_density": 0.5,
+            "grover_iterations": 0,
+            "predicate_acceptance_probability": 0.4999999999999999,
+            "predicate_accepted": false,
+            "cumulative_logical_oracle_calls": 6
+          },
+          {
+            "stage_dual_dimension": 1,
+            "ambient_dimension": 7,
+            "assumed_membership_density": 0.5,
+            "grover_iterations": 0,
+            "predicate_acceptance_probability": 0.4999999999999999,
+            "predicate_accepted": false,
+            "cumulative_logical_oracle_calls": 7
+          },
+          {
+            "stage_dual_dimension": 1,
+            "ambient_dimension": 7,
+            "assumed_membership_density": 0.5,
+            "grover_iterations": 0,
+            "predicate_acceptance_probability": 0.4999999999999999,
+            "predicate_accepted": false,
+            "cumulative_logical_oracle_calls": 8
+          },
+          {
+            "stage_dual_dimension": 1,
+            "ambient_dimension": 7,
+            "assumed_membership_density": 0.5,
+            "grover_iterations": 0,
+            "predicate_acceptance_probability": 0.4999999999999999,
+            "predicate_accepted": false,
+            "cumulative_logical_oracle_calls": 9
+          },
+          {
+            "stage_dual_dimension": 1,
+            "ambient_dimension": 7,
+            "assumed_membership_density": 0.5,
+            "grover_iterations": 0,
+            "predicate_acceptance_probability": 0.4999999999999999,
+            "predicate_accepted": false,
+            "cumulative_logical_oracle_calls": 10
+          },
+          {
+            "stage_dual_dimension": 1,
+            "ambient_dimension": 7,
+            "assumed_membership_density": 0.5,
+            "grover_iterations": 0,
+            "predicate_acceptance_probability": 0.4999999999999999,
+            "predicate_accepted": true,
+            "fourier_sample": 220,
+            "sample_independent": true,
+            "cumulative_logical_oracle_calls": 11
+          }
+        ],
+        "certificate": {
+          "valid": true,
+          "dimension": 6,
+          "checked_basis_triples": 20
+        }
+      }
+    },
+    {
+      "n": 11,
+      "h": 8,
+      "r": 3,
+      "construction": "finite-field alternating pencil, then invertible hidden-coordinate rotation",
+      "is_random_planted_distribution_sample": false,
+      "field_degree": 4,
+      "field_modulus_bitmask": 19,
+      "rotation_seed": 20261213,
+      "rotation_columns": [
+        892,
+        1856,
+        3,
+        763,
+        2039,
+        1055,
+        1112,
+        1273,
+        1705,
+        859,
+        1165
+      ],
+      "nonzero_coefficients": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          1,
+          9
+        ],
+        [
+          0,
+          1,
+          10
+        ],
+        [
+          0,
+          2,
+          7
+        ],
+        [
+          0,
+          2,
+          9
+        ],
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          3,
+          9
+        ],
+        [
+          0,
+          3,
+          10
+        ],
+        [
+          0,
+          4,
+          9
+        ],
+        [
+          0,
+          4,
+          10
+        ],
+        [
+          0,
+          5,
+          6
+        ],
+        [
+          0,
+          5,
+          10
+        ],
+        [
+          0,
+          6,
+          7
+        ],
+        [
+          0,
+          6,
+          8
+        ],
+        [
+          0,
+          6,
+          9
+        ],
+        [
+          0,
+          7,
+          9
+        ],
+        [
+          0,
+          7,
+          10
+        ],
+        [
+          0,
+          8,
+          9
+        ],
+        [
+          0,
+          8,
+          10
+        ],
+        [
+          0,
+          9,
+          10
+        ],
+        [
+          1,
+          2,
+          10
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          3,
+          10
+        ],
+        [
+          1,
+          4,
+          9
+        ],
+        [
+          1,
+          4,
+          10
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          7
+        ],
+        [
+          1,
+          5,
+          8
+        ],
+        [
+          1,
+          5,
+          9
+        ],
+        [
+          1,
+          6,
+          7
+        ],
+        [
+          1,
+          6,
+          8
+        ],
+        [
+          1,
+          6,
+          9
+        ],
+        [
+          1,
+          6,
+          10
+        ],
+        [
+          1,
+          7,
+          9
+        ],
+        [
+          1,
+          8,
+          9
+        ],
+        [
+          1,
+          9,
+          10
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          10
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          2,
+          4,
+          7
+        ],
+        [
+          2,
+          4,
+          9
+        ],
+        [
+          2,
+          5,
+          7
+        ],
+        [
+          2,
+          5,
+          10
+        ],
+        [
+          2,
+          6,
+          7
+        ],
+        [
+          2,
+          6,
+          10
+        ],
+        [
+          2,
+          7,
+          8
+        ],
+        [
+          2,
+          7,
+          9
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          9
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          3,
+          5,
+          8
+        ],
+        [
+          3,
+          5,
+          10
+        ],
+        [
+          3,
+          6,
+          7
+        ],
+        [
+          3,
+          6,
+          8
+        ],
+        [
+          3,
+          6,
+          10
+        ],
+        [
+          3,
+          7,
+          8
+        ],
+        [
+          3,
+          7,
+          10
+        ],
+        [
+          3,
+          8,
+          9
+        ],
+        [
+          3,
+          8,
+          10
+        ],
+        [
+          4,
+          5,
+          9
+        ],
+        [
+          4,
+          6,
+          7
+        ],
+        [
+          4,
+          6,
+          8
+        ],
+        [
+          4,
+          7,
+          10
+        ],
+        [
+          4,
+          8,
+          9
+        ],
+        [
+          5,
+          6,
+          7
+        ],
+        [
+          5,
+          6,
+          9
+        ],
+        [
+          5,
+          7,
+          8
+        ],
+        [
+          5,
+          7,
+          10
+        ],
+        [
+          5,
+          8,
+          9
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          6,
+          7,
+          9
+        ],
+        [
+          6,
+          8,
+          9
+        ],
+        [
+          6,
+          8,
+          10
+        ],
+        [
+          6,
+          9,
+          10
+        ],
+        [
+          7,
+          8,
+          9
+        ],
+        [
+          7,
+          8,
+          10
+        ]
+      ],
+      "hidden_basis": [
+        513,
+        1538,
+        4,
+        1288,
+        1552,
+        1056,
+        1088,
+        1152
+      ],
+      "hidden_dual_basis": [
+        531,
+        795,
+        1522
+      ],
+      "coordinate_axes_inside_hidden_space": 1,
+      "gap_check": {
+        "exact_gap": true,
+        "hidden_dimension": 8,
+        "dimension_matches_codimension": true,
+        "isotropy": {
+          "valid": true,
+          "dimension": 8,
+          "checked_basis_triples": 56
+        },
+        "threshold": 6,
+        "accepted_vectors": 256,
+        "hidden_vectors": 256,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "maximum_inside_rank": 6,
+        "minimum_outside_rank": 8,
+        "directions_exhaustively_checked": 2048
+      },
+      "contraction_rank_histogram": {
+        "0": 1,
+        "8": 1792,
+        "6": 255
+      },
+      "state_vector_checks": [
+        {
+          "known_dual_dimension": 0,
+          "ambient_dimension": 11,
+          "membership_density": 0.12499999999999999,
+          "grover_iterations": 2,
+          "actual_acceptance_probability": 0.9453124999999993,
+          "predicted_acceptance_probability": 0.9453124999999999,
+          "state_norm_error": 6.661338147750939e-16,
+          "conditional_uniform_W_max_amplitude_error": 1.3877787807814457e-17,
+          "fourier_uniform_W_perp_max_amplitude_error": 1.1102230246251565e-16
+        },
+        {
+          "known_dual_dimension": 1,
+          "ambient_dimension": 10,
+          "membership_density": 0.25,
+          "grover_iterations": 1,
+          "actual_acceptance_probability": 1.0,
+          "predicted_acceptance_probability": 1.0,
+          "state_norm_error": 0.0,
+          "conditional_uniform_W_max_amplitude_error": 0.0,
+          "fourier_uniform_W_perp_max_amplitude_error": 0.0
+        },
+        {
+          "known_dual_dimension": 2,
+          "ambient_dimension": 9,
+          "membership_density": 0.49999999999999994,
+          "grover_iterations": 0,
+          "actual_acceptance_probability": 0.49999999999999994,
+          "predicted_acceptance_probability": 0.5000000000000001,
+          "state_norm_error": 1.1102230246251565e-16,
+          "conditional_uniform_W_max_amplitude_error": 0.0,
+          "fourier_uniform_W_perp_max_amplitude_error": 0.0
+        }
+      ],
+      "recovery_runs": [
+        {
+          "seed": 0,
+          "logical_oracle_calls": 13,
+          "phase_calls": 4,
+          "value_calls": 9,
+          "attempts": 9,
+          "simulator_seconds": 0.07853332000013324
+        },
+        {
+          "seed": 1,
+          "logical_oracle_calls": 10,
+          "phase_calls": 4,
+          "value_calls": 6,
+          "attempts": 6,
+          "simulator_seconds": 0.07042227100100718
+        },
+        {
+          "seed": 2,
+          "logical_oracle_calls": 11,
+          "phase_calls": 4,
+          "value_calls": 7,
+          "attempts": 7,
+          "simulator_seconds": 0.06804334399930667
+        },
+        {
+          "seed": 3,
+          "logical_oracle_calls": 6,
+          "phase_calls": 3,
+          "value_calls": 3,
+          "attempts": 3,
+          "simulator_seconds": 0.07041890700020303
+        },
+        {
+          "seed": 4,
+          "logical_oracle_calls": 9,
+          "phase_calls": 4,
+          "value_calls": 5,
+          "attempts": 5,
+          "simulator_seconds": 0.0732315559998824
+        },
+        {
+          "seed": 5,
+          "logical_oracle_calls": 6,
+          "phase_calls": 3,
+          "value_calls": 3,
+          "attempts": 3,
+          "simulator_seconds": 0.07316794100006518
+        },
+        {
+          "seed": 6,
+          "logical_oracle_calls": 15,
+          "phase_calls": 4,
+          "value_calls": 11,
+          "attempts": 11,
+          "simulator_seconds": 0.0760805320005602
+        },
+        {
+          "seed": 7,
+          "logical_oracle_calls": 9,
+          "phase_calls": 3,
+          "value_calls": 6,
+          "attempts": 6,
+          "simulator_seconds": 0.08295709899903159
+        },
+        {
+          "seed": 8,
+          "logical_oracle_calls": 7,
+          "phase_calls": 3,
+          "value_calls": 4,
+          "attempts": 4,
+          "simulator_seconds": 0.0877762679992884
+        },
+        {
+          "seed": 9,
+          "logical_oracle_calls": 10,
+          "phase_calls": 3,
+          "value_calls": 7,
+          "attempts": 7,
+          "simulator_seconds": 0.07911407299980056
+        },
+        {
+          "seed": 10,
+          "logical_oracle_calls": 9,
+          "phase_calls": 5,
+          "value_calls": 4,
+          "attempts": 4,
+          "simulator_seconds": 0.07383010900048248
+        },
+        {
+          "seed": 11,
+          "logical_oracle_calls": 8,
+          "phase_calls": 4,
+          "value_calls": 4,
+          "attempts": 4,
+          "simulator_seconds": 0.0716467719994398
+        }
+      ],
+      "ideal_expected_logical_query_count_for_this_schedule": 10.293585202676113,
+      "example_complete_recovery_trace": {
+        "n": 11,
+        "codimension": 3,
+        "basis": [
+          513,
+          1538,
+          4,
+          1288,
+          1552,
+          1056,
+          1088,
+          1152
+        ],
+        "dual_basis": [
+          2017,
+          531,
+          264
+        ],
+        "logical_phase_oracle_calls": 4,
+        "logical_value_oracle_calls": 9,
+        "logical_oracle_calls": 13,
+        "classical_predicate_precomputations": 2048,
+        "classical_predicate_precomputation_seconds": 0.07360855499973695,
+        "simulator_state_entries": 2048,
+        "simulator_seconds": 0.07853332000013324,
+        "attempts": 9,
+        "trace": [
+          {
+            "stage_dual_dimension": 0,
+            "ambient_dimension": 11,
+            "assumed_membership_density": 0.125,
+            "grover_iterations": 2,
+            "predicate_acceptance_probability": 0.9453124999999993,
+            "predicate_accepted": true,
+            "fourier_sample": 531,
+            "sample_independent": true,
+            "cumulative_logical_oracle_calls": 3
+          },
+          {
+            "stage_dual_dimension": 1,
+            "ambient_dimension": 10,
+            "assumed_membership_density": 0.25,
+            "grover_iterations": 1,
+            "predicate_acceptance_probability": 1.0,
+            "predicate_accepted": true,
+            "fourier_sample": 0,
+            "sample_independent": false,
+            "cumulative_logical_oracle_calls": 5
+          },
+          {
+            "stage_dual_dimension": 1,
+            "ambient_dimension": 10,
+            "assumed_membership_density": 0.25,
+            "grover_iterations": 1,
+            "predicate_acceptance_probability": 1.0,
+            "predicate_accepted": true,
+            "fourier_sample": 2017,
+            "sample_independent": true,
+            "cumulative_logical_oracle_calls": 7
+          },
+          {
+            "stage_dual_dimension": 2,
+            "ambient_dimension": 9,
+            "assumed_membership_density": 0.5,
+            "grover_iterations": 0,
+            "predicate_acceptance_probability": 0.49999999999999994,
+            "predicate_accepted": false,
+            "cumulative_logical_oracle_calls": 8
+          },
+          {
+            "stage_dual_dimension": 2,
+            "ambient_dimension": 9,
+            "assumed_membership_density": 0.5,
+            "grover_iterations": 0,
+            "predicate_acceptance_probability": 0.49999999999999994,
+            "predicate_accepted": false,
+            "cumulative_logical_oracle_calls": 9
+          },
+          {
+            "stage_dual_dimension": 2,
+            "ambient_dimension": 9,
+            "assumed_membership_density": 0.5,
+            "grover_iterations": 0,
+            "predicate_acceptance_probability": 0.49999999999999994,
+            "predicate_accepted": false,
+            "cumulative_logical_oracle_calls": 10
+          },
+          {
+            "stage_dual_dimension": 2,
+            "ambient_dimension": 9,
+            "assumed_membership_density": 0.5,
+            "grover_iterations": 0,
+            "predicate_acceptance_probability": 0.49999999999999994,
+            "predicate_accepted": false,
+            "cumulative_logical_oracle_calls": 11
+          },
+          {
+            "stage_dual_dimension": 2,
+            "ambient_dimension": 9,
+            "assumed_membership_density": 0.5,
+            "grover_iterations": 0,
+            "predicate_acceptance_probability": 0.49999999999999994,
+            "predicate_accepted": false,
+            "cumulative_logical_oracle_calls": 12
+          },
+          {
+            "stage_dual_dimension": 2,
+            "ambient_dimension": 9,
+            "assumed_membership_density": 0.5,
+            "grover_iterations": 0,
+            "predicate_acceptance_probability": 0.49999999999999994,
+            "predicate_accepted": true,
+            "fourier_sample": 1769,
+            "sample_independent": true,
+            "cumulative_logical_oracle_calls": 13
+          }
+        ],
+        "certificate": {
+          "valid": true,
+          "dimension": 8,
+          "checked_basis_triples": 56
+        }
+      }
+    }
+  ],
+  "promise_failure_example": {
+    "n": 4,
+    "h": 3,
+    "r": 1,
+    "nonzero_coefficients": [
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "isotropic_basis": [
+      1,
+      2,
+      8
+    ],
+    "gap_check": {
+      "exact_gap": false,
+      "hidden_dimension": 3,
+      "dimension_matches_codimension": true,
+      "isotropy": {
+        "valid": true,
+        "dimension": 3,
+        "checked_basis_triples": 1
+      },
+      "threshold": 2,
+      "accepted_vectors": 16,
+      "hidden_vectors": 8,
+      "false_positives": 8,
+      "false_negatives": 0,
+      "maximum_inside_rank": 2,
+      "minimum_outside_rank": 2,
+      "directions_exhaustively_checked": 16
+    },
+    "observed_outcome": "query budget exhausted",
+    "logical_oracle_calls": 32,
+    "recovered_dual_dimension": 0,
+    "all_32_fourier_samples_zero": true,
+    "reason": "All contraction ranks are at most 2, so the predicate reveals no hidden space."
+  },
+  "maximal_not_maximum_example": {
+    "n": 5,
+    "nonzero_coefficients": [
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        1,
+        3,
+        4
+      ]
+    ],
+    "maximal_isotropic_basis": [
+      16,
+      1,
+      2
+    ],
+    "maximal_dimension": 3,
+    "extension_space_basis": [
+      1,
+      2,
+      16
+    ],
+    "maximum_isotropic_basis": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "maximum_dimension": 4,
+    "maximum_dimension_proof": "A 4-space is exhibited; the only 5-space is the ambient space, on which T is nonzero.",
+    "all_outside_extensions_checked": 24
+  },
+  "zero_codimension_case": {
+    "n": 3,
+    "codimension": 0,
+    "basis": [
+      1,
+      2,
+      4
+    ],
+    "dual_basis": [],
+    "logical_phase_oracle_calls": 0,
+    "logical_value_oracle_calls": 0,
+    "logical_oracle_calls": 0,
+    "classical_predicate_precomputations": 0,
+    "simulator_state_entries": 8,
+    "attempts": 0,
+    "trace": [],
+    "certificate": {
+      "valid": true,
+      "dimension": 3,
+      "checked_basis_triples": 1
+    },
+    "simulator_seconds": 7.397999070235528e-06
+  },
+  "total_seconds": 1.88508422599989,
+  "limitations": [
+    "No quantum processor was used; dense state vectors take exponential classical memory.",
+    "The simulator enumerates all predicate values; this is reported separately from modeled logical quantum queries.",
+    "Rank-gap recovery assumes an exact global promise and a supplied codimension.",
+    "Output isotropy verification does not establish the global rank-gap promise or maximum dimension.",
+    "The structured fixtures are not random planted samples and do not empirically test the distributional failure bound.",
+    "Finite tests establish implementation checks only, not asymptotic speedup, optimality for explicit tensors, or novelty.",
+    "Logical oracle counts omit reversible gate synthesis, fault-tolerance overhead, and physical resource estimates."
+  ]
+}

@@ -1,0 +1,414 @@
+[
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "S4.2-2",
+    "search_s": 0.006153731999802403,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "S4.2-1-1",
+    "search_s": 0.000418170999182621,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "S4.4",
+    "search_s": 0.0003539339995768387,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "S4.3-1",
+    "search_s": 0.0005410370031313505,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "S5.2-1-1-1",
+    "search_s": 0.0004820180001843255,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "S5.2-2-1",
+    "search_s": 0.0005901010008528829,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "S5.3-1-1",
+    "search_s": 0.0040810930004226975,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "S5.3-2",
+    "search_s": 0.0006344979992718436,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "S5.5",
+    "search_s": 0.0009086929967452306,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "S5.4-1",
+    "search_s": 0.0008132879993354436,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "PSL2(7).t0.s1",
+    "search_s": 0.0008060279978963081,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "PSL2(7).t2.s1",
+    "search_s": 0.0011842679996334482,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "PSL2(7).t2.s3",
+    "search_s": 0.0008182359997590538,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "PSL2(7).t3.s1",
+    "search_s": 0.0013609560010081623,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "PSL2(7).t1.s1",
+    "search_s": 0.002056033998087514,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "S6.2-1-1-1-1",
+    "search_s": 0.0006159500007925089,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "S6.2-2-2",
+    "search_s": 0.0004363190018921159,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "S6.3-1-1-1",
+    "search_s": 0.0010763460013549775,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "S6.3-3",
+    "search_s": 0.001117015999625437,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "S6.2-2-1-1",
+    "search_s": 0.0011484940005175304,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "S6.4-1-1",
+    "search_s": 0.003791325998463435,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "S6.4-2",
+    "search_s": 0.003057898000406567,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "S6.3-2-1",
+    "search_s": 0.005674189000274055,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "S6.6",
+    "search_s": 0.005022514000302181,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "S6.5-1",
+    "search_s": 0.007878307002101792,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "PSL2(11).t0.s1",
+    "search_s": 0.0016048739998950623,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "PSL2(11).t2.s1",
+    "search_s": 0.002797514000121737,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "PSL2(11).t2.s2",
+    "search_s": 0.0027359820014680736,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "PSL2(11).t1.s1",
+    "search_s": 0.005096205000882037,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "PSL2(11).t5.s1",
+    "search_s": 0.004392743998323567,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "PSL2(11).t3.s1",
+    "search_s": 0.007221955998829799,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "PSL2(11).t4.s1",
+    "search_s": 0.006774830002541421,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "PSL2(13).t2.s1",
+    "search_s": 0.0033532739980728365,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "PSL2(13).t2.s2",
+    "search_s": 0.0034907609988295007,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "PSL2(13).t0.s1",
+    "search_s": 0.0034269050011062063,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "PSL2(13).t3.s1",
+    "search_s": 0.010133612999197794,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "PSL2(13).t5.s1",
+    "search_s": 0.009053382000274723,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "PSL2(13).t6.s1",
+    "search_s": 0.0088930790006998,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "PSL2(13).t1.s1",
+    "search_s": 0.017933221999555826,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "PSL2(13).t4.s1",
+    "search_s": 0.012818997998692794,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "S7.2-1-1-1-1-1",
+    "search_s": 0.0007645139994565398,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "S7.3-1-1-1-1",
+    "search_s": 0.0018837450006685685,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "S7.2-2-1-1-1",
+    "search_s": 0.003622560998337576,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "S7.2-2-2-1",
+    "search_s": 0.0054345959979400504,
+    "certificate": null
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "target": "S7.3-2-2",
+    "search_s": 0.013845108001987683,
+    "certificate": {
+      "method": "finite-group-longitude",
+      "verdict": "inequivalent",
+      "pair": [
+        [
+          5,
+          [
+            1,
+            2,
+            2,
+            3,
+            -4,
+            1,
+            -4,
+            1,
+            -2,
+            -3,
+            -3,
+            -4,
+            -4,
+            -4
+          ]
+        ],
+        [
+          5,
+          [
+            1,
+            2,
+            2,
+            3,
+            -4,
+            1,
+            -4,
+            1,
+            -2,
+            -4,
+            -3,
+            -3,
+            -4,
+            -4
+          ]
+        ]
+      ],
+      "target": {
+        "generators": [
+          [
+            1,
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ]
+        ],
+        "meridian": [
+          1,
+          2,
+          0,
+          4,
+          3,
+          6,
+          5
+        ]
+      },
+      "polynomials": [
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            1
+          ],
+          [
+            [
+              1,
+              2,
+              0,
+              3,
+              4,
+              5,
+              6
+            ],
+            24
+          ],
+          [
+            [
+              1,
+              2,
+              0,
+              4,
+              3,
+              6,
+              5
+            ],
+            24
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            1
+          ],
+          [
+            [
+              1,
+              2,
+              0,
+              3,
+              4,
+              5,
+              6
+            ],
+            24
+          ]
+        ]
+      ]
+    },
+    "replay": "inequivalent",
+    "replay_s": 0.013915503997850465
+  }
+]

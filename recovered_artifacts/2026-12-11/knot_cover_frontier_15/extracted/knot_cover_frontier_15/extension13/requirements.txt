@@ -1,0 +1,4 @@
+-r ../gaps/requirements.txt
+snappy-15-knots==1.2.1
+snappy-manifolds==1.4
+python-flint==0.9.0

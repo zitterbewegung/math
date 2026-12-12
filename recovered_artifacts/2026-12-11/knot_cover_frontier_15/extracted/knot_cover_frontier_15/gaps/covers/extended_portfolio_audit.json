@@ -1,0 +1,237 @@
+{
+  "sources_sha256": {
+    "earlier.jsonl": "f301e4f72a53c080fc30cec56321b5501ce94b106b830ecad8328bd4429614d1",
+    "fresh.jsonl": "b9074c88fc661644fc2866fcd4103b6ea98922441b6388e1af8ac6cd829da312",
+    "main.jsonl": "cdb4fca1c1a61f99ecf7c5d7685d0b0a88a415d1f399d68ad94d4e78332464bb",
+    "regression.jsonl": "09b15cb26c0f8b56a8d162453119e47125a4101b88f378dbafb96e6a75e85847",
+    "remaining.jsonl": "013fa37d6a8dab97d0d526b0b687115b09251bed59df465d231e70c1b54eb85e",
+    "../deep.jsonl": "2f312d8e32dd54ceeefea8519b17481fbe9f250c4054973e578bc18846e95be2"
+  },
+  "verified_all": true,
+  "runs": [
+    {
+      "id": "hold-shift-9_6-9_7",
+      "file": "earlier.jsonl",
+      "degree": 2,
+      "raw_replay": true,
+      "raw_replay_s": 0.005621168998914072
+    },
+    {
+      "id": "hold-shift-9_11-9_2",
+      "file": "earlier.jsonl",
+      "degree": 2,
+      "raw_replay": true,
+      "raw_replay_s": 0.019400694000069052
+    },
+    {
+      "id": "fresh-tie-12a_36-12a_694",
+      "file": "fresh.jsonl",
+      "degree": 4,
+      "raw_replay": true,
+      "raw_replay_s": 0.04558283599908464
+    },
+    {
+      "id": "fresh-tie-12a_45-12a_65",
+      "file": "fresh.jsonl",
+      "degree": 5,
+      "raw_replay": true,
+      "raw_replay_s": 0.029366154998569982
+    },
+    {
+      "id": "tie-11a_186-11a_241",
+      "file": "main.jsonl",
+      "degree": 5,
+      "raw_replay": true,
+      "raw_replay_s": 0.019491940998705104
+    },
+    {
+      "id": "regression-37",
+      "file": "regression.jsonl",
+      "degree": 3,
+      "raw_replay": true,
+      "raw_replay_s": 0.0023519169990322553
+    },
+    {
+      "id": "regression-40",
+      "file": "regression.jsonl",
+      "degree": 2,
+      "raw_replay": true,
+      "raw_replay_s": 0.0008646040005260147
+    },
+    {
+      "id": "regression-42",
+      "file": "regression.jsonl",
+      "degree": 2,
+      "raw_replay": true,
+      "raw_replay_s": 0.0009075189991563093
+    },
+    {
+      "id": "regression-39",
+      "file": "regression.jsonl",
+      "degree": 2,
+      "raw_replay": true,
+      "raw_replay_s": 0.0006058840008336119
+    },
+    {
+      "id": "regression-36",
+      "file": "regression.jsonl",
+      "degree": 2,
+      "raw_replay": true,
+      "raw_replay_s": 0.0011726789998647291
+    },
+    {
+      "id": "regression-35",
+      "file": "regression.jsonl",
+      "degree": 2,
+      "raw_replay": true,
+      "raw_replay_s": 0.0008319650005432777
+    },
+    {
+      "id": "regression-22",
+      "file": "regression.jsonl",
+      "degree": 2,
+      "raw_replay": true,
+      "raw_replay_s": 0.0008729670007596724
+    },
+    {
+      "id": "regression-3",
+      "file": "regression.jsonl",
+      "degree": 2,
+      "raw_replay": true,
+      "raw_replay_s": 0.0005199340012040921
+    },
+    {
+      "id": "regression-21",
+      "file": "regression.jsonl",
+      "degree": 2,
+      "raw_replay": true,
+      "raw_replay_s": 0.0005518219986697659
+    },
+    {
+      "id": "regression-20",
+      "file": "regression.jsonl",
+      "degree": 2,
+      "raw_replay": true,
+      "raw_replay_s": 0.000518332002684474
+    },
+    {
+      "id": "regression-19",
+      "file": "regression.jsonl",
+      "degree": 2,
+      "raw_replay": true,
+      "raw_replay_s": 0.000667085998429684
+    },
+    {
+      "id": "fresh-tie-12n_209-12n_213",
+      "file": "remaining.jsonl",
+      "degree": 5,
+      "raw_replay": true,
+      "raw_replay_s": 0.021714193000661908
+    },
+    {
+      "id": "fresh-tie-12a_154-12a_162",
+      "file": "remaining.jsonl",
+      "degree": 5,
+      "raw_replay": true,
+      "raw_replay_s": 0.03958701200099313
+    },
+    {
+      "id": "fresh-tie-12n_206-12n_227",
+      "file": "remaining.jsonl",
+      "degree": 5,
+      "raw_replay": true,
+      "raw_replay_s": 0.02473290700072539
+    },
+    {
+      "id": "fresh-tie-12a_734-12a_1071",
+      "file": "remaining.jsonl",
+      "degree": 5,
+      "raw_replay": true,
+      "raw_replay_s": 0.017506145999504952
+    },
+    {
+      "id": "fresh-tie-12a_114-12a_117",
+      "file": "remaining.jsonl",
+      "degree": 4,
+      "raw_replay": true,
+      "raw_replay_s": 0.04388268199909362
+    },
+    {
+      "id": "fresh-tie-12a_284-12a_673",
+      "file": "remaining.jsonl",
+      "degree": 5,
+      "raw_replay": true,
+      "raw_replay_s": 0.019457459002296673
+    },
+    {
+      "id": "fresh-tie-12n_55-12n_223",
+      "file": "remaining.jsonl",
+      "degree": 4,
+      "raw_replay": true,
+      "raw_replay_s": 0.04056820199912181
+    },
+    {
+      "id": "fresh-tie-12a_606-12a_715",
+      "file": "remaining.jsonl",
+      "degree": 6,
+      "raw_replay": true,
+      "raw_replay_s": 0.38126280400319956
+    },
+    {
+      "id": "fresh-tie-12n_693-12n_696",
+      "file": "remaining.jsonl",
+      "degree": 5,
+      "raw_replay": true,
+      "raw_replay_s": 0.03884896900126478
+    },
+    {
+      "id": "fresh-tie-12a_829-12a_832",
+      "file": "remaining.jsonl",
+      "degree": 5,
+      "raw_replay": true,
+      "raw_replay_s": 0.03453952799827675
+    },
+    {
+      "id": "fresh-tie-12a_307-12a_781",
+      "file": "remaining.jsonl",
+      "degree": 5,
+      "raw_replay": true,
+      "raw_replay_s": 0.015064342998812208
+    },
+    {
+      "id": "fresh-tie-12a_830-12a_831",
+      "file": "remaining.jsonl",
+      "degree": 5,
+      "raw_replay": true,
+      "raw_replay_s": 0.02820600500126602
+    },
+    {
+      "id": "fresh-tie-12n_122-12n_127",
+      "file": "remaining.jsonl",
+      "degree": 5,
+      "raw_replay": true,
+      "raw_replay_s": 0.03142053400006262
+    },
+    {
+      "id": "fresh-tie-12n_64-12n_261",
+      "file": "remaining.jsonl",
+      "degree": 4,
+      "raw_replay": true,
+      "raw_replay_s": 0.03990399000031175
+    },
+    {
+      "id": "fresh-tie-12a_131-12a_133",
+      "file": "deep.jsonl",
+      "degree": 6,
+      "raw_replay": true,
+      "raw_replay_s": 0.5006909709991305
+    },
+    {
+      "id": "fresh-tie-12a_606-12a_715",
+      "file": "deep.jsonl",
+      "degree": 6,
+      "raw_replay": true,
+      "raw_replay_s": 0.11886311900161672
+    }
+  ]
+}

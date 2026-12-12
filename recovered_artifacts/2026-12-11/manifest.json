@@ -1,0 +1,62 @@
+[
+  {
+    "name": "alternating_trilinear_quantum_algorithms.zip",
+    "sha256": "79af14dab4704eec2c972bf3ffc413074bd2dd295adfc5aac7298c8bf65d76ec",
+    "bytes": 52241
+  },
+  {
+    "name": "first_separating_degree_anonymous.pdf",
+    "sha256": "24cb0f8aa5f997a1f38d33e62fbb17b7352087375d8787c90f99e3a2ba68ada6",
+    "bytes": 460791
+  },
+  {
+    "name": "iqp_benchmark_matrix_modules.zip",
+    "sha256": "8f9d2ceb29c8149cbcf9b19f84a9ca76ab4e8a8057d79916e962f1968f9cf6c9",
+    "bytes": 8007278
+  },
+  {
+    "name": "iqp_deterministic_private_space.zip",
+    "sha256": "827c83cf59b81c0a6a4286252eeef5023a88d477948f4ad361384c2eba4886b8",
+    "bytes": 782340
+  },
+  {
+    "name": "knot_cover_frontier_15.zip",
+    "sha256": "d9d140172cabfdd91c2be9e8abf671bb204d03ee9fe8d892f810aaeae940f792",
+    "bytes": 28686129
+  },
+  {
+    "name": "pennylane_generalized_iqp_integration.zip",
+    "sha256": "1d09edffcd70a3c3e18529ba8d8f50b62bbcd6c92586f3d6b6cfbe81833d30f3",
+    "bytes": 20486
+  },
+  {
+    "name": "quantum_algorithm_candidate.zip",
+    "sha256": "fcb2d63cc42149399c327281b6ab77fa44ce558d9ffcc9859b9bbb7edd585ad2",
+    "bytes": 28585
+  },
+  {
+    "name": "quantum_simulator_aggregation_2026-12-11.zip",
+    "sha256": "ee2a590107a93ecfec819e2e262490323e205e928f4a37d6b29eb83cd90ecc39",
+    "bytes": 261646
+  },
+  {
+    "name": "quantum_simulator_benchmark_non_iqp_update.zip",
+    "sha256": "acab352eb32927049e6ddb53e6a981532695a8d5e35f3b9d7ce29ba2425cdad4",
+    "bytes": 8736730
+  },
+  {
+    "name": "regina-knot-census-pilot.zip",
+    "sha256": "950a75bc5ee709237938638298690fa31672d688a49106b841f5f16161800a7e",
+    "bytes": 1839952
+  },
+  {
+    "name": "structural_simulability_proofs.zip",
+    "sha256": "0cb5c152290af4b4ddf7983f7bb289f97fe25816ee9549428b48f990f94e6978",
+    "bytes": 105562
+  },
+  {
+    "name": "unified_subexponential_simulator.zip",
+    "sha256": "32318d52cac7f6c0de7e1cbc93da70d666bb29882c008d468c87fb6cec298a87",
+    "bytes": 743874
+  }
+]

@@ -1,0 +1,2 @@
+{"stage": "boot", "peak_mib": 53.1953125}
+{"stage": "declined", "peak_mib": 53.1953125, "cold_s": 0.35108098599994264, "reason": "no verified kernel-consensus plan: []"}

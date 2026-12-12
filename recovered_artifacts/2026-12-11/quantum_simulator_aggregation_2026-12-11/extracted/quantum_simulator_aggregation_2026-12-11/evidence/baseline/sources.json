@@ -1,0 +1,368 @@
+{
+  "aggregation_date": "2026-12-10",
+  "user_timezone": "America/Chicago",
+  "scope": "Current source snapshot; not an exhaustive inventory of every historical conversation or archive.",
+  "simulator_suites_rerun": false,
+  "source_name_collision_warning": "Use exact IDs, versions and archive members, not filenames alone.",
+  "sources": [
+    {
+      "key": "P01",
+      "name": "Quantum circuits and low-degree polynomials over F2",
+      "authors": "Montanaro",
+      "url": "https://arxiv.org/pdf/1607.08473",
+      "inspected": "Propositions 6, 13, 14; Corollary 15",
+      "evidence": "Primary full text inspected in bounded prior-art comparison on 2026-12-10."
+    },
+    {
+      "key": "P02",
+      "name": "Verifiable quantum advantage based on polynomials with planted structures",
+      "authors": "Bläser et al.",
+      "url": "https://arxiv.org/html/2609.39918v1",
+      "inspected": "Theorems 41, 67; Appendix A",
+      "evidence": "Primary full text inspected in bounded prior-art comparison on 2026-12-10."
+    },
+    {
+      "key": "P03",
+      "name": "The stability of the algebraic degree of Boolean functions when restricted to affine spaces",
+      "authors": "Carlet, Feukoua and Sălăgean",
+      "url": "https://link.springer.com/article/10.1007/s10623-025-01702-z",
+      "inspected": "Theorems 9 and 15",
+      "evidence": "Primary full text inspected in bounded prior-art comparison on 2026-12-10."
+    },
+    {
+      "key": "P04",
+      "name": "Slice Rank and Analytic Rank for Trilinear Forms",
+      "authors": "Lampert",
+      "url": "https://arxiv.org/html/2404.19704v2",
+      "inspected": "Theorem 1.2 and rank-drop lemmas",
+      "evidence": "Primary full text inspected in bounded prior-art comparison on 2026-12-10."
+    },
+    {
+      "key": "P05",
+      "name": "Breaking the Treewidth Barrier in Quantum Circuit Simulation with Decision Diagrams",
+      "authors": "Cheng et al.",
+      "url": "https://arxiv.org/html/2510.06775v2",
+      "inspected": "Theorems 3–4; supplementary Proposition S1",
+      "evidence": "Primary full text inspected in bounded prior-art comparison on 2026-12-10."
+    },
+    {
+      "key": "P06",
+      "name": "Quadratic Sums-of-Powers for Fixed-Parameter Tractable Quantum-Circuit Simulation",
+      "authors": "de Colnet et al.",
+      "url": "https://arxiv.org/html/2605.29944v2",
+      "inspected": "Theorems 2–3; Appendix D",
+      "evidence": "Primary full text inspected in bounded prior-art comparison on 2026-12-10."
+    },
+    {
+      "key": "P07",
+      "name": "Unifying and Extending Strong Simulation of Quantum Circuits",
+      "authors": "Geerts et al.",
+      "url": "https://arxiv.org/html/2610.00547v1",
+      "inspected": "Theorem 6.10",
+      "evidence": "Primary full text inspected in bounded prior-art comparison on 2026-12-10."
+    },
+    {
+      "key": "P08",
+      "name": "Factor Rank: A Canonical Algebraic Generalization of Tree Decision Diagrams",
+      "authors": "de Colnet and Szeider",
+      "url": "https://arxiv.org/html/2611.10842v1",
+      "inspected": "Proposition 4; Theorems 18 and 20",
+      "evidence": "Primary full text inspected in bounded prior-art comparison on 2026-12-10."
+    },
+    {
+      "key": "P09",
+      "name": "Quantum algorithms for highly non-linear Boolean functions",
+      "authors": "Rötteler",
+      "url": "https://arxiv.org/pdf/0811.3208",
+      "inspected": "Corollary 3 and Lemma 4, including the Fourier proof",
+      "evidence": "Primary full text inspected in bounded prior-art comparison on 2026-12-10."
+    },
+    {
+      "key": "P10",
+      "name": "Finding isomorphisms between trilinear forms, slightly faster",
+      "authors": "Narayanan, Qiao and Tang",
+      "url": "https://csrc.nist.gov/csrc/media/Events/2024/fifth-pqc-standardization-conference/documents/papers/finding-isomorphisms-between-trilinear-forms.pdf",
+      "inspected": "Section 5.2, low-rank isomorphism invariants and heuristic costs",
+      "evidence": "Primary full text inspected in bounded prior-art comparison on 2026-12-10."
+    },
+    {
+      "key": "S01",
+      "name": "RESEARCH.md",
+      "library_file_id": "libfile_fde3_f-b25cece4c24481918ff72793a6911ced_2ee6d50be8bc819199a0016a10fe3e91",
+      "backing_file_id": "file_00000000168c8212b4f5986b413dbdd2",
+      "version": "4",
+      "modified_at": "2026-12-10T21:18:23.607957Z",
+      "lines": 96,
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-b25cece4c24481918ff72793a6911ced_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal",
+      "purpose": "Current v4 monomial width, shared-control, signed sampler and raw-window theorems.",
+      "evidence": "Current contents read; selected scope/proof review, not a new full execution."
+    },
+    {
+      "key": "S02",
+      "name": "README(20261210-211821).md",
+      "library_file_id": "libfile_fde3_f-59902a033c048191b60c47c0d628384d_2ee6d50be8bc819199a0016a10fe3e91",
+      "backing_file_id": "file_00000000c9cc821296ef2e6c19ed0dda",
+      "version": "0",
+      "modified_at": "2026-12-10T21:18:21.668616Z",
+      "lines": 42,
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-59902a033c048191b60c47c0d628384d_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal",
+      "purpose": "Current APIs, exact arithmetic, input conventions and explicit refusal behavior.",
+      "evidence": "Current contents read; selected scope/proof review, not a new full execution."
+    },
+    {
+      "key": "S03",
+      "name": "iqp_residual_campaign_report.md",
+      "library_file_id": "libfile_fde3_f-203147aa334c8191bb60ebdefcdcc61a_2ee6d50be8bc819199a0016a10fe3e91",
+      "backing_file_id": "file_00000000d74c8212b7f866f87e973836",
+      "version": "0",
+      "modified_at": "2026-12-10T20:53:02.844150Z",
+      "lines": 408,
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-203147aa334c8191bb60ebdefcdcc61a_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal",
+      "purpose": "Indecomposable reduction, event bridge, polynomial subcases, full-sample comparison.",
+      "evidence": "Current contents read; selected scope/proof review, not a new full execution."
+    },
+    {
+      "key": "S04",
+      "name": "REPORT(20261210-052911).md",
+      "library_file_id": "libfile_fde3_f-6166265225a8819194fb88085fdd4227_2ee6d50be8bc819199a0016a10fe3e91",
+      "backing_file_id": "file_00000000b6d88212b7ed3aede3b32673",
+      "version": "0",
+      "modified_at": "2026-12-10T05:29:11.095743Z",
+      "lines": 84,
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-6166265225a8819194fb88085fdd4227_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal",
+      "purpose": "Intrinsic/signature discovery, exact optimization and weighted mod-8 extensions.",
+      "evidence": "Current contents read; selected scope/proof review, not a new full execution."
+    },
+    {
+      "key": "S05",
+      "name": "iqp_residual_report.pdf",
+      "library_file_id": "libfile_fde3_f-d5884f9fea508191bdef387d2e8f4f2f_2ee6d50be8bc819199a0016a10fe3e91",
+      "backing_file_id": "file_0000000062e48212810c3e8d2b82f697",
+      "version": "0",
+      "modified_at": "2026-12-10T17:32:41.139365Z",
+      "lines": 373,
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-d5884f9fea508191bdef387d2e8f4f2f_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal",
+      "purpose": "Earlier Pfaffian recovery and expected polynomial exact-sampling family.",
+      "evidence": "Current contents read; selected scope/proof review, not a new full execution."
+    },
+    {
+      "key": "S06",
+      "name": "quantum_research_frontier.pdf",
+      "library_file_id": "libfile_fde3_f-47bf08c6bb288191857a04915ad2c08e_2ee6d50be8bc819199a0016a10fe3e91",
+      "backing_file_id": "file_00000000501882129874da2efeff8742",
+      "version": "0",
+      "modified_at": "2026-12-10T17:26:41.641202Z",
+      "lines": 437,
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-47bf08c6bb288191857a04915ad2c08e_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal",
+      "purpose": "Conserved readout rank, dense exponential bounds and restricted-model obstructions.",
+      "evidence": "Current contents read; selected scope/proof review, not a new full execution."
+    },
+    {
+      "key": "S07",
+      "name": "REPORT(7).md",
+      "library_file_id": "libfile_fde3_f-c7fb8b6547f08191b911ade099b67472_2ee6d50be8bc819199a0016a10fe3e91",
+      "backing_file_id": "file_0000000087e082128bc0e23ab2a106d1",
+      "version": "0",
+      "modified_at": "2026-12-10T03:44:08.129178Z",
+      "lines": 133,
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c7fb8b6547f08191b911ade099b67472_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal",
+      "purpose": "Factored certificate search and supplied-certificate evaluation.",
+      "evidence": "Current contents read; selected scope/proof review, not a new full execution."
+    },
+    {
+      "key": "S08",
+      "name": "quantum_compiler_simulator_index.md",
+      "library_file_id": "libfile_fde3_f-cbc38abf3b308191ae445e7fe0b8fd98_2ee6d50be8bc819199a0016a10fe3e91",
+      "backing_file_id": "file_0000000085dc8212bc2a97c1eeca4986",
+      "version": "1",
+      "modified_at": "2026-12-10T17:24:27.153278Z",
+      "lines": 141,
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-cbc38abf3b308191ae445e7fe0b8fd98_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal",
+      "purpose": "Historical project branches and audited original/rerun benchmark distinction.",
+      "evidence": "Current contents read; selected scope/proof review, not a new full execution."
+    },
+    {
+      "name": "verify.log",
+      "library_file_id": "libfile_fde3_f-71659dcb8f088191b48785e05893dda9_2ee6d50be8bc819199a0016a10fe3e91",
+      "version": 2,
+      "archive_member": null,
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-71659dcb8f088191b48785e05893dda9_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal",
+      "key": "S09",
+      "purpose": "Latest recorded finite checks. Statistical shots are not a proof of exactness.",
+      "evidence": "Retained source inspected by benchmark audit; no simulator-suite rerun.",
+      "backing_file_id": "file_00000000b0548212818b44519084a55c"
+    },
+    {
+      "name": "shared_benchmark.csv",
+      "library_file_id": "libfile_fde3_f-48db6624c2108191a3109ef2700cd028_2ee6d50be8bc819199a0016a10fe3e91",
+      "version": 1,
+      "archive_member": "iqp_recursive/shared_benchmark.csv",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-48db6624c2108191a3109ef2700cd028_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal",
+      "key": "S10",
+      "purpose": "Shared-control discovery, verification and warm-query timings.",
+      "evidence": "Retained source inspected by benchmark audit; no simulator-suite rerun.",
+      "backing_file_id": "file_0000000012ec8212a16cc75f2fa36d92"
+    },
+    {
+      "name": "coherent_benchmark.csv",
+      "library_file_id": "libfile_fde3_f-2834e207759c8191a3865b87ffd30f90_2ee6d50be8bc819199a0016a10fe3e91",
+      "version": 2,
+      "archive_member": "iqp_recursive/coherent_benchmark.csv",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-2834e207759c8191a3865b87ffd30f90_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal",
+      "key": "S11",
+      "purpose": "Current local coherent compilation and reusable-sampling timings.",
+      "evidence": "Retained source inspected by benchmark audit; no simulator-suite rerun.",
+      "backing_file_id": "file_00000000a63482128c2dd21934839626"
+    },
+    {
+      "name": "dense_benchmark.csv",
+      "library_file_id": "libfile_fde3_f-c28b8a08cad48191a0066e1f0ce2a45d_2ee6d50be8bc819199a0016a10fe3e91",
+      "version": 1,
+      "archive_member": "iqp_recursive/dense_benchmark.csv",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c28b8a08cad48191a0066e1f0ce2a45d_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal",
+      "key": "S12",
+      "purpose": "Structured dense-phase amplitude and sampling timings.",
+      "evidence": "Retained source inspected by benchmark audit; no simulator-suite rerun.",
+      "backing_file_id": "file_0000000047848212b92f565704593625"
+    },
+    {
+      "name": "iqp_recursive.zip",
+      "library_file_id": "libfile_fde3_f-ece47ca73f2881919e32a8d4cfa0d2b1_2ee6d50be8bc819199a0016a10fe3e91",
+      "version": 0,
+      "archive_member": null,
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-ece47ca73f2881919e32a8d4cfa0d2b1_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal",
+      "key": "S13",
+      "purpose": "Current code plus preserved legacy implementations, benchmarks and timing code.",
+      "evidence": "Retained source inspected by benchmark audit; no simulator-suite rerun.",
+      "backing_file_id": "file_000000003f348212b1d6b9f3dc4bbe05"
+    },
+    {
+      "name": "REPORT(20261210-172510).md",
+      "library_file_id": "libfile_fde3_f-25400308e4208191bfaac48ce5f289c4_2ee6d50be8bc819199a0016a10fe3e91",
+      "version": 0,
+      "archive_member": null,
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-25400308e4208191bfaac48ce5f289c4_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal",
+      "key": "S14",
+      "purpose": "No-hint graph scalar benchmark protocol and application limitations.",
+      "evidence": "Retained source inspected by benchmark audit; no simulator-suite rerun.",
+      "backing_file_id": "file_00000000fb5c82129a3a50bf2798c02d"
+    },
+    {
+      "name": "timings.csv",
+      "library_file_id": "libfile_fde3_f-6dd763d67bac819184e244f1846da534_2ee6d50be8bc819199a0016a10fe3e91",
+      "version": 0,
+      "archive_member": null,
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-6dd763d67bac819184e244f1846da534_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal",
+      "key": "S15",
+      "purpose": "Raw graph timings used to recompute seven-repeat medians.",
+      "evidence": "Retained source inspected by benchmark audit; no simulator-suite rerun.",
+      "backing_file_id": "file_000000006af08212b6f14e53a7a49692"
+    },
+    {
+      "name": "quantum_simulator_comparison.zip",
+      "library_file_id": "libfile_fde3_f-b4e46d3779cc8191a6459b065f370ad8_2ee6d50be8bc819199a0016a10fe3e91",
+      "version": 0,
+      "archive_member": "quantum_comparison/results.csv",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-b4e46d3779cc8191a6459b065f370ad8_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal",
+      "key": "S16",
+      "purpose": "Original factor/SOP comparison; use archive member, not overwritten loose results.csv.",
+      "evidence": "Retained source inspected by benchmark audit; no simulator-suite rerun.",
+      "backing_file_id": "file_000000002f9c8212a18eba02ed3f6e48"
+    },
+    {
+      "name": "run.log",
+      "library_file_id": "libfile_fde3_f-342bc597a4c4819192cd0359b3ad368b_2ee6d50be8bc819199a0016a10fe3e91",
+      "version": 3,
+      "archive_member": null,
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-342bc597a4c4819192cd0359b3ad368b_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal",
+      "key": "S17",
+      "purpose": "Recursive selected-amplitude comparisons, including planning.",
+      "evidence": "Retained source inspected by benchmark audit; no simulator-suite rerun.",
+      "backing_file_id": "file_000000002b5c82129eb58f944e45c0b1"
+    },
+    {
+      "name": "results.csv",
+      "library_file_id": "libfile_fde3_f-30e8f2299288819181a4d872d908255b_2ee6d50be8bc819199a0016a10fe3e91",
+      "version": 2,
+      "archive_member": null,
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-30e8f2299288819181a4d872d908255b_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal",
+      "key": "S18",
+      "purpose": "Current loose results.csv v2: recursive cut-rank scalar experiment.",
+      "evidence": "Retained source inspected by benchmark audit; no simulator-suite rerun.",
+      "backing_file_id": "file_0000000001408212869c47e161c2006e"
+    },
+    {
+      "name": "README(20261210-171640).md",
+      "library_file_id": "libfile_fde3_f-87f699b7d274819187b740fb01f6735f_2ee6d50be8bc819199a0016a10fe3e91",
+      "version": 0,
+      "archive_member": null,
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-87f699b7d274819187b740fb01f6735f_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal",
+      "key": "S19",
+      "purpose": "Grover dense demo and supplied-hint 65-qubit demonstration.",
+      "evidence": "Retained source inspected by benchmark audit; no simulator-suite rerun.",
+      "backing_file_id": "file_00000000e5bc82128afea19be9d365a5"
+    },
+    {
+      "key": "S20",
+      "name": "nohint_quantum_benchmark.zip",
+      "library_file_id": "libfile_fde3_f-cf6eb548399c8191b9fde3edb7dd375a_2ee6d50be8bc819199a0016a10fe3e91",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-cf6eb548399c8191b9fde3edb7dd375a_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal",
+      "purpose": "Associated application benchmark package; report and CSV audited separately.",
+      "version": null,
+      "evidence": "Known associated archive reference; not a new complete archive audit."
+    },
+    {
+      "key": "S21",
+      "name": "iqp_residual_campaign.zip",
+      "library_file_id": "libfile_fde3_f-b7ad690549f8819183a99b77ac7c4e4c_2ee6d50be8bc819199a0016a10fe3e91",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-b7ad690549f8819183a99b77ac7c4e4c_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal",
+      "purpose": "Associated campaign package; source report audited separately.",
+      "version": null,
+      "evidence": "Known associated archive reference; not a new complete archive audit."
+    },
+    {
+      "name": "cache_comparison.csv",
+      "library_file_id": "libfile_fde3_f-7feec7a12f7c81918446f113fbcf8d34_2ee6d50be8bc819199a0016a10fe3e91",
+      "version": 0,
+      "archive_member": "iqp_recursive/legacy/iqp_hidden_coherent/previous/cache_comparison.csv",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-7feec7a12f7c81918446f113fbcf8d34_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal",
+      "key": "S22",
+      "purpose": "Historical 1,152-qubit cache comparison, 13,720 gates.",
+      "evidence": "Retained source inspected by benchmark audit; no simulator-suite rerun.",
+      "backing_file_id": "file_00000000b0888212b2a93fa648aea327"
+    },
+    {
+      "name": "benchmark.csv",
+      "library_file_id": "libfile_fde3_f-cfeee0441c848191ade2b12211f34400_2ee6d50be8bc819199a0016a10fe3e91",
+      "version": 0,
+      "archive_member": "iqp_recursive/legacy/iqp_hidden_coherent/previous/benchmark.csv",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-cfeee0441c848191ade2b12211f34400_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal",
+      "key": "S23",
+      "purpose": "Separate 1,152-qubit instance and unplanted random-cubic negative controls.",
+      "evidence": "Retained source inspected by benchmark audit; no simulator-suite rerun.",
+      "backing_file_id": "file_00000000f1c082129d8f181343faa526"
+    },
+    {
+      "name": "hidden_benchmark.csv",
+      "library_file_id": "libfile_fde3_f-9337e6fd2228819180e371d3c62612ff_2ee6d50be8bc819199a0016a10fe3e91",
+      "version": 0,
+      "archive_member": "iqp_recursive/legacy/iqp_hidden_coherent/hidden_benchmark.csv",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-9337e6fd2228819180e371d3c62612ff_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal",
+      "key": "S24",
+      "purpose": "Legacy private hidden-family benchmark, distinct from shared-control and 136-variable branches.",
+      "evidence": "Retained source inspected by benchmark audit; no simulator-suite rerun.",
+      "backing_file_id": "file_00000000985c82128c0d07648e711075"
+    },
+    {
+      "name": "README(20261210-144434).md",
+      "library_file_id": "libfile_fde3_f-53d70e3bf620819198da9e2d9b941808_2ee6d50be8bc819199a0016a10fe3e91",
+      "version": 0,
+      "archive_member": null,
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-53d70e3bf620819198da9e2d9b941808_2ee6d50be8bc819199a0016a10fe3e91&account_id=personal",
+      "key": "S25",
+      "purpose": "Recursive benchmark methodology and scope.",
+      "evidence": "Retained source inspected by benchmark audit; no simulator-suite rerun.",
+      "backing_file_id": "file_0000000093fc82129a1edd95970ff992"
+    }
+  ]
+}

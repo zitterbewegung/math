@@ -1,0 +1,11 @@
+{
+  "universe": "Nine-crossing prime knots in the pinned KnotInfo table",
+  "ordering": "Rolfsen numeric suffix, ascending",
+  "filter": "geometric_type == hyperbolic and symmetry_type in {reversible, fully amphicheiral}",
+  "take": 10,
+  "selected": ["9_2", "9_3", "9_4", "9_5", "9_6", "9_7", "9_8", "9_9", "9_10", "9_11"],
+  "positive_inputs": "KnotInfo first braid and Vogel braid from the independently encoded named Rolfsen DT diagram, aligned by the full Jones vectors; retain ambiguities",
+  "negative_inputs": "For each index i, pair the KnotInfo braid at i with the aligned Vogel braid at (i+1) mod 10",
+  "initial_search": {"extra": 1, "cap": 600, "max_tests": 256, "deadline_s": 5},
+  "collection_policy": "Frozen before evaluating these pairs; no solver outcomes or word lengths used for selection."
+}

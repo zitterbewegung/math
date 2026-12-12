@@ -1,0 +1,85 @@
+{
+  "panel": "main",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "cover_available": true,
+  "regina_available": true,
+  "prep_s": 0.7957199560005392,
+  "seconds": 1,
+  "workers": 2,
+  "extended": true,
+  "summary": {
+    "all": {
+      "after": {
+        "cases": 55,
+        "certified": 55,
+        "verdicts": {
+          "equivalent": 22,
+          "inequivalent": 33
+        },
+        "methods": {
+          "diagram-bridge": 22,
+          "finite-group-longitude": 32,
+          "cover-homology": 1
+        },
+        "seconds": 2.4657198139902903,
+        "median_s": 0.028020108002237976,
+        "median_verified_replay_s": 0.013642234000144526,
+        "unknown": [],
+        "errors": []
+      }
+    },
+    "alexander_jones_tie": {
+      "after": {
+        "cases": 33,
+        "certified": 33,
+        "verdicts": {
+          "inequivalent": 33
+        },
+        "methods": {
+          "finite-group-longitude": 32,
+          "cover-homology": 1
+        },
+        "seconds": 1.0765425299905473,
+        "median_s": 0.024698885998077458,
+        "median_verified_replay_s": 0.01482234399736626,
+        "unknown": [],
+        "errors": []
+      }
+    },
+    "independent_positive": {
+      "after": {
+        "cases": 10,
+        "certified": 10,
+        "verdicts": {
+          "equivalent": 10
+        },
+        "methods": {
+          "diagram-bridge": 10
+        },
+        "seconds": 0.3618594879990269,
+        "median_s": 0.030338140000822023,
+        "median_verified_replay_s": 0.009877202999632573,
+        "unknown": [],
+        "errors": []
+      }
+    },
+    "published_exchange": {
+      "after": {
+        "cases": 12,
+        "certified": 12,
+        "verdicts": {
+          "equivalent": 12
+        },
+        "methods": {
+          "diagram-bridge": 12
+        },
+        "seconds": 1.027317796000716,
+        "median_s": 0.07417250949947629,
+        "median_verified_replay_s": 0.007274841500475304,
+        "unknown": [],
+        "errors": []
+      }
+    }
+  }
+}

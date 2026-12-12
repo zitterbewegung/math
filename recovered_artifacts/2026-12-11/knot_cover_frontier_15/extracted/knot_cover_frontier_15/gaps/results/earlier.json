@@ -1,0 +1,121 @@
+{
+  "panel": "earlier",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "cover_available": true,
+  "prep_s": 0.6091843979993428,
+  "seconds": 1,
+  "workers": 2,
+  "summary": {
+    "all": {
+      "after": {
+        "cases": 20,
+        "certified": 20,
+        "verdicts": {
+          "inequivalent": 10,
+          "equivalent": 10
+        },
+        "methods": {
+          "finite-group-longitude": 8,
+          "diagram-bridge": 10,
+          "cover-homology": 2
+        },
+        "seconds": 1.383905059996323,
+        "median_s": 0.020096490499781794,
+        "median_verified_replay_s": 0.004350662500655744,
+        "unknown": [],
+        "errors": []
+      },
+      "before": {
+        "cases": 20,
+        "certified": 18,
+        "verdicts": {
+          "inequivalent": 10,
+          "equivalent": 8
+        },
+        "methods": {
+          "alexander": 4,
+          "diagram-bridge": 8,
+          "quandle": 6
+        },
+        "seconds": 2.919671053005004,
+        "median_s": 0.028837650999776088,
+        "median_verified_replay_s": 0.00513964650053822,
+        "unknown": [
+          "hold-positive-9_2",
+          "hold-positive-9_5"
+        ],
+        "errors": []
+      }
+    },
+    "holdout_positive": {
+      "after": {
+        "cases": 10,
+        "certified": 10,
+        "verdicts": {
+          "equivalent": 10
+        },
+        "methods": {
+          "diagram-bridge": 10
+        },
+        "seconds": 0.7098628800013103,
+        "median_s": 0.04411851949953416,
+        "median_verified_replay_s": 0.0037325954999687383,
+        "unknown": [],
+        "errors": []
+      },
+      "before": {
+        "cases": 10,
+        "certified": 8,
+        "verdicts": {
+          "equivalent": 8
+        },
+        "methods": {
+          "diagram-bridge": 8
+        },
+        "seconds": 2.790931917999842,
+        "median_s": 0.1369606335010758,
+        "median_verified_replay_s": 0.0035911824998038355,
+        "unknown": [
+          "hold-positive-9_2",
+          "hold-positive-9_5"
+        ],
+        "errors": []
+      }
+    },
+    "holdout_shift": {
+      "after": {
+        "cases": 10,
+        "certified": 10,
+        "verdicts": {
+          "inequivalent": 10
+        },
+        "methods": {
+          "finite-group-longitude": 8,
+          "cover-homology": 2
+        },
+        "seconds": 0.6740421799950127,
+        "median_s": 0.009898347501803073,
+        "median_verified_replay_s": 0.006272134000028018,
+        "unknown": [],
+        "errors": []
+      },
+      "before": {
+        "cases": 10,
+        "certified": 10,
+        "verdicts": {
+          "inequivalent": 10
+        },
+        "methods": {
+          "alexander": 4,
+          "quandle": 6
+        },
+        "seconds": 0.1287391350051621,
+        "median_s": 0.010742470500190393,
+        "median_verified_replay_s": 0.005757689999882132,
+        "unknown": [],
+        "errors": []
+      }
+    }
+  }
+}

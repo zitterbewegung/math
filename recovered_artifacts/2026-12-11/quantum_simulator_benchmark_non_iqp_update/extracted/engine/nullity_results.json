@@ -1,0 +1,112 @@
+[
+  {
+    "n": 18,
+    "gates": 62,
+    "backend": "dynamic",
+    "static_certificate": "declined",
+    "exact_probability": "975/8192",
+    "returned_probability": 0.1190185546875,
+    "peak_nullity": 3,
+    "cold_s": 0.007902246999947238,
+    "warm_1000_s": 1.8332987030000822,
+    "cold_trials_s": [
+      0.0026824399999441084,
+      0.007902246999947238,
+      0.008365568000044732
+    ],
+    "warm_trials_s": [
+      1.8332987030000822,
+      1.903902429000027,
+      1.654883130999906
+    ],
+    "checked_draws": 3000
+  },
+  {
+    "n": 18,
+    "gates": 62,
+    "backend": "aer_mps",
+    "static_certificate": "declined",
+    "exact_probability": "975/8192",
+    "returned_probability": 0.11901855468749893,
+    "peak_nullity": null,
+    "cold_s": 0.004273864000197136,
+    "warm_1000_s": 0.0825656810000055,
+    "cold_trials_s": [
+      0.009213183999918328,
+      0.004018912999981694,
+      0.004273864000197136
+    ],
+    "warm_trials_s": [
+      0.08325044599996545,
+      0.07623336100004963,
+      0.0825656810000055
+    ],
+    "checked_draws": 3000
+  },
+  {
+    "n": 18,
+    "gates": 62,
+    "backend": "qsim",
+    "static_certificate": "declined",
+    "exact_probability": "975/8192",
+    "returned_probability": 0.11901858076453209,
+    "peak_nullity": null,
+    "cold_s": 0.01157006900007218,
+    "warm_1000_s": 0.0029369349999797123,
+    "cold_trials_s": [
+      0.026133972000025096,
+      0.01157006900007218,
+      0.01086012199994002
+    ],
+    "warm_trials_s": [
+      0.0029369349999797123,
+      0.0020356970001103036,
+      0.003015348999952039
+    ],
+    "checked_draws": 3000
+  },
+  {
+    "n": 128,
+    "gates": 172,
+    "backend": "dynamic",
+    "static_certificate": "declined",
+    "exact_probability": "975/8192",
+    "returned_probability": 0.1190185546875,
+    "peak_nullity": 3,
+    "cold_s": 0.013235558999895147,
+    "warm_1000_s": 9.676769361999959,
+    "cold_trials_s": [
+      0.005529587999944852,
+      0.01728233799985901,
+      0.013235558999895147
+    ],
+    "warm_trials_s": [
+      9.676769361999959,
+      10.769447321999905,
+      9.510945858000014
+    ],
+    "checked_draws": 3000
+  },
+  {
+    "n": 128,
+    "gates": 172,
+    "backend": "aer_mps",
+    "static_certificate": "declined",
+    "exact_probability": "975/8192",
+    "returned_probability": 0.11901855468749893,
+    "peak_nullity": null,
+    "cold_s": 0.022982666999951107,
+    "warm_1000_s": 1.3164735109999128,
+    "cold_trials_s": [
+      0.042289915000083056,
+      0.022982666999951107,
+      0.018923236999853543
+    ],
+    "warm_trials_s": [
+      1.3164735109999128,
+      1.2926760330001343,
+      1.6457192149998718
+    ],
+    "checked_draws": 3000
+  }
+]

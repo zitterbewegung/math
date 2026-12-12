@@ -1,0 +1,23 @@
+case,n,enabled,status,probability,seconds,accepted_width,weight_modes
+bernstein_vazirani_64,64,False,matched,1,0.005145962999904441,,0
+bernstein_vazirani_64,64,True,matched,1,0.008765202999938992,,0
+bernstein_vazirani_128,128,False,matched,1,0.013982383999973536,,0
+bernstein_vazirani_128,128,True,matched,1,0.014199770999994143,,0
+ghz_128,128,False,matched,1/2,0.0007355999998708285,,0
+ghz_128,128,True,matched,1/2,0.0006637520000367658,,0
+mixed_clifford_t_8,8,False,matched,(93/16384) + (29/8192)*sqrt(2),0.0024371970000629517,,0
+mixed_clifford_t_8,8,True,matched,(93/16384) + (29/8192)*sqrt(2),0.0024546839999857184,2,0
+mixed_clifford_t_12,12,False,matched,(2025/8388608) + (2691/16777216)*sqrt(2),0.005051560999845606,,0
+mixed_clifford_t_12,12,True,matched,(2025/8388608) + (2691/16777216)*sqrt(2),0.0036791610000364017,3,0
+florentine_triangles_15,15,False,matched,1/65536,0.029956903000083912,,0
+florentine_triangles_15,15,True,matched,1/65536,0.0033651669998562284,3,0
+karate_triangles_34,34,False,matched,1/67108864,0.008484960999794566,,0
+karate_triangles_34,34,True,matched,1/67108864,0.010831800999994812,5,0
+scrambled_gf4_10,10,False,matched,1/1024,0.004039203000047564,,0
+scrambled_gf4_10,10,True,matched,1/1024,0.018954293999968286,9,2
+coherent_reused_window_11,11,False,matched,(1/1024) + (-1/2048)*sqrt(2),0.004399417000058747,,0
+coherent_reused_window_11,11,True,matched,(1/1024) + (-1/2048)*sqrt(2),0.0049498369999128045,3,0
+coupled_rank_one_18,18,False,matched,5329/16777216,0.009079608000092776,,0
+coupled_rank_one_18,18,True,matched,5329/16777216,0.005367787000068347,2,2
+coupled_rank_one_36,36,False,matched,2122849/281474976710656,0.05452494799988017,,0
+coupled_rank_one_36,36,True,matched,2122849/281474976710656,0.009452380000084304,2,2

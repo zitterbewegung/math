@@ -1,0 +1,44 @@
+PASS directed_cubic: n=9, r=3, residual degree <= 3
+PASS directed_quartic: n=10, r=4, residual degree <= 4
+PASS random_00: n=3, r=1, residual degree <= 0
+PASS random_01: n=4, r=2, residual degree <= 2
+PASS random_02: n=5, r=3, residual degree <= 3
+PASS random_03: n=6, r=4, residual degree <= 3
+PASS random_04: n=5, r=1, residual degree <= 1
+PASS random_05: n=6, r=2, residual degree <= 2
+PASS random_06: n=7, r=3, residual degree <= 3
+PASS random_07: n=8, r=4, residual degree <= 3
+PASS random_08: n=7, r=1, residual degree <= 1
+PASS random_09: n=8, r=2, residual degree <= 1
+PASS random_10: n=9, r=3, residual degree <= 3
+PASS random_11: n=10, r=4, residual degree <= 3
+PASS random_12: n=9, r=1, residual degree <= 1
+PASS random_13: n=10, r=2, residual degree <= 2
+PASS random_14: n=3, r=1, residual degree <= 1
+PASS random_15: n=4, r=2, residual degree <= 1
+PASS random_16: n=5, r=3, residual degree <= 2
+PASS random_17: n=6, r=4, residual degree <= 3
+PASS random_18: n=5, r=1, residual degree <= 1
+PASS random_19: n=6, r=2, residual degree <= 2
+PASS random_20: n=7, r=3, residual degree <= 3
+PASS random_21: n=8, r=4, residual degree <= 2
+PASS random_22: n=7, r=1, residual degree <= 1
+PASS random_23: n=8, r=2, residual degree <= 2
+PASS random_24: n=9, r=3, residual degree <= 3
+PASS random_25: n=10, r=4, residual degree <= 4
+PASS random_26: n=9, r=1, residual degree <= 1
+PASS random_27: n=10, r=2, residual degree <= 2
+PASS random_28: n=3, r=1, residual degree <= 0
+PASS random_29: n=4, r=2, residual degree <= 2
+PASS standalone phase emitter: degree=0, qubits=1
+PASS standalone phase emitter: degree=1, qubits=1
+PASS standalone phase emitter: degree=2, qubits=2
+PASS standalone phase emitter: degree=3, qubits=3
+PASS standalone phase emitter: degree=4, qubits=5
+PASS standalone phase emitter: degree=5, qubits=7
+PASS standalone phase emitter: degree=6, qubits=9
+PASS standalone phase emitter: degree=7, qubits=11
+PASS standalone phase emitter: degree=8, qubits=13
+PASS singular-source rejection and false-nilpotency rejection
+PASS dephasing counterexample: control P0 is 3/4 coherently, 1/2 after dephasing
+ALL CHECKS PASSED: 32 source cases, 9672 exact signed amplitudes, 73 emitted programs

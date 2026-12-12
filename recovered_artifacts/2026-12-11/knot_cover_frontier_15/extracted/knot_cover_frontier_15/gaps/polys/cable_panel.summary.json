@@ -1,0 +1,15 @@
+{
+  "input_sha256": "d5a14aaab388ed1d816c8808d320818ab25d3612ab8175657f278f8268b446a1",
+  "A": 2,
+  "prime": 101,
+  "max_width": 5,
+  "import_warmup_s": 0.04677095199804171,
+  "counts": {
+    "tie": 34,
+    "outside-width": 2,
+    "distinguished": 19
+  },
+  "median_attempt_s": 0.013922518999606837,
+  "sum_attempt_s": 1.2482161699990684,
+  "independent_rational_checks": 12
+}

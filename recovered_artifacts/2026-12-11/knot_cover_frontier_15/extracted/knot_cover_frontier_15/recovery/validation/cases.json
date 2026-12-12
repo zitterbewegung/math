@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "hold-positive-9_2",
+    "names": [
+      "9_2",
+      "9_2"
+    ],
+    "family": "holdout_positive",
+    "expected": "equivalent",
+    "pair": [
+      [
+        5,
+        [
+          1,
+          1,
+          1,
+          2,
+          -1,
+          2,
+          3,
+          -2,
+          3,
+          4,
+          -3,
+          4
+        ]
+      ],
+      [
+        8,
+        [
+          1,
+          -2,
+          3,
+          4,
+          5,
+          4,
+          -6,
+          -3,
+          -7,
+          2,
+          -1,
+          3,
+          4,
+          5,
+          4,
+          -6,
+          -3,
+          2,
+          3,
+          4,
+          5,
+          4,
+          -3,
+          -2,
+          4,
+          4,
+          -5,
+          6,
+          -5,
+          7,
+          6,
+          -5,
+          4
+        ]
+      ]
+    ],
+    "vogel_as_printed": [
+      8,
+      [
+        -1,
+        2,
+        -3,
+        -4,
+        -5,
+        -4,
+        6,
+        3,
+        7,
+        -2,
+        1,
+        -3,
+        -4,
+        -5,
+        -4,
+        6,
+        3,
+        -2,
+        -3,
+        -4,
+        -5,
+        -4,
+        3,
+        2,
+        -4,
+        -4,
+        5,
+        -6,
+        5,
+        -7,
+        -6,
+        5,
+        -4
+      ]
+    ],
+    "dt_source": "iaiHGFEICBAD.000001111",
+    "symmetry_type": "reversible",
+    "polynomials": {
+      "alexander": [
+        0,
+        2,
+        4,
+        -7,
+        4
+      ],
+      "jones": [
+        1,
+        10,
+        1,
+        -1,
+        2,
+        -2,
+        2,
+        -2,
+        2,
+        -1,
+        1,
+        -1
+      ]
+    },
+    "mirror_alignment": "reflected",
+    "sources": [
+      "https://knotinfo.org/",
+      "https://snappy.computop.org/spherogram.html"
+    ]
+  },
+  {
+    "id": "hold-positive-9_3",
+    "names": [
+      "9_3",
+      "9_3"
+    ],
+    "family": "holdout_positive",
+    "expected": "equivalent",
+    "pair": [
+      [
+        3,
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          -1,
+          2
+        ]
+      ],
+      [
+        4,
+        [
+          -1,
+          2,
+          -3,
+          2,
+          1,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      ]
+    ],
+    "vogel_as_printed": [
+      4,
+      [
+        -1,
+        2,
+        -3,
+        2,
+        1,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "dt_source": "iaiEFGIHABCD.111110000",
+    "symmetry_type": "reversible",
+    "polynomials": {
+      "alexander": [
+        0,
+        6,
+        2,
+        -3,
+        3,
+        -3,
+        3,
+        -3,
+        2
+      ],
+      "jones": [
+        3,
+        12,
+        1,
+        -1,
+        2,
+        -2,
+        3,
+        -3,
+        3,
+        -2,
+        1,
+        -1
+      ]
+    },
+    "mirror_alignment": "as_printed",
+    "sources": [
+      "https://knotinfo.org/",
+      "https://snappy.computop.org/spherogram.html"
+    ]
+  },
+  {
+    "id": "hold-positive-9_4",
+    "names": [
+      "9_4",
+      "9_4"
+    ],
+    "family": "holdout_positive",
+    "expected": "equivalent",
+    "pair": [
+      [
+        4,
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          -1,
+          2,
+          3,
+          -2,
+          3
+        ]
+      ],
+      [
+        6,
+        [
+          -1,
+          -2,
+          3,
+          -4,
+          3,
+          5,
+          2,
+          1,
+          3,
+          -4,
+          3,
+          3,
+          3,
+          3,
+          -2,
+          3,
+          4,
+          -5,
+          4,
+          3,
+          2
+        ]
+      ]
+    ],
+    "vogel_as_printed": [
+      6,
+      [
+        -1,
+        -2,
+        3,
+        -4,
+        3,
+        5,
+        2,
+        1,
+        3,
+        -4,
+        3,
+        3,
+        3,
+        3,
+        -2,
+        3,
+        4,
+        -5,
+        4,
+        3,
+        2
+      ]
+    ],
+    "dt_source": "iaiGFEHIBACD.111110000",
+    "symmetry_type": "reversible",
+    "polynomials": {
+      "alexander": [
+        0,
+        4,
+        3,
+        -5,
+        5,
+        -5,
+        3
+      ],
+      "jones": [
+        2,
+        11,
+        1,
+        -1,
+        2,
+        -3,
+        4,
+        -3,
+        3,
+        -2,
+        1,
+        -1
+      ]
+    },
+    "mirror_alignment": "as_printed",
+    "sources": [
+      "https://knotinfo.org/",
+      "https://snappy.computop.org/spherogram.html"
+    ]
+  },
+  {
+    "id": "hold-positive-9_5",
+    "names": [
+      "9_5",
+      "9_5"
+    ],
+    "family": "holdout_positive",
+    "expected": "equivalent",
+    "pair": [
+      [
+        5,
+        [
+          1,
+          1,
+          2,
+          -1,
+          2,
+          2,
+          3,
+          -2,
+          3,
+          4,
+          -3,
+          4
+        ]
+      ],
+      [
+        8,
+        [
+          -1,
+          2,
+          -3,
+          4,
+          5,
+          -6,
+          5,
+          -7,
+          -6,
+          5,
+          4,
+          3,
+          -2,
+          1,
+          -3,
+          4,
+          -5,
+          4,
+          6,
+          3,
+          7,
+          -2,
+          4,
+          -5,
+          4,
+          6,
+          -3,
+          4,
+          -5,
+          4,
+          3,
+          2,
+          4
+        ]
+      ]
+    ],
+    "vogel_as_printed": [
+      8,
+      [
+        -1,
+        2,
+        -3,
+        4,
+        5,
+        -6,
+        5,
+        -7,
+        -6,
+        5,
+        4,
+        3,
+        -2,
+        1,
+        -3,
+        4,
+        -5,
+        4,
+        6,
+        3,
+        7,
+        -2,
+        4,
+        -5,
+        4,
+        6,
+        -3,
+        4,
+        -5,
+        4,
+        3,
+        2,
+        4
+      ]
+    ],
+    "dt_source": "iaiGFEHIBADC.111110000",
+    "symmetry_type": "reversible",
+    "polynomials": {
+      "alexander": [
+        0,
+        2,
+        6,
+        -11,
+        6
+      ],
+      "jones": [
+        1,
+        10,
+        1,
+        -2,
+        3,
+        -3,
+        4,
+        -3,
+        3,
+        -2,
+        1,
+        -1
+      ]
+    },
+    "mirror_alignment": "as_printed",
+    "sources": [
+      "https://knotinfo.org/",
+      "https://snappy.computop.org/spherogram.html"
+    ]
+  },
+  {
+    "id": "hold-positive-9_6",
+    "names": [
+      "9_6",
+      "9_6"
+    ],
+    "family": "holdout_positive",
+    "expected": "equivalent",
+    "pair": [
+      [
+        3,
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          -1,
+          2,
+          2
+        ]
+      ],
+      [
+        4,
+        [
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          -1,
+          2,
+          -3,
+          2
+        ]
+      ]
+    ],
+    "vogel_as_printed": [
+      4,
+      [
+        -1,
+        -2,
+        -2,
+        -2,
+        -2,
+        -2,
+        -3,
+        -2,
+        -2,
+        1,
+        -2,
+        3,
+        -2
+      ]
+    ],
+    "dt_source": "iaidefhabicg.111100100",
+    "symmetry_type": "reversible",
+    "polynomials": {
+      "alexander": [
+        0,
+        6,
+        2,
+        -4,
+        5,
+        -5,
+        5,
+        -4,
+        2
+      ],
+      "jones": [
+        3,
+        12,
+        1,
+        -1,
+        3,
+        -3,
+        4,
+        -5,
+        4,
+        -3,
+        2,
+        -1
+      ]
+    },
+    "mirror_alignment": "reflected",
+    "sources": [
+      "https://knotinfo.org/",
+      "https://snappy.computop.org/spherogram.html"
+    ]
+  },
+  {
+    "id": "hold-positive-9_7",
+    "names": [
+      "9_7",
+      "9_7"
+    ],
+    "family": "holdout_positive",
+    "expected": "equivalent",
+    "pair": [
+      [
+        4,
+        [
+          1,
+          1,
+          1,
+          1,
+          2,
+          -1,
+          2,
+          3,
+          -2,
+          3,
+          3
+        ]
+      ],
+      [
+        6,
+        [
+          1,
+          2,
+          3,
+          4,
+          3,
+          -2,
+          -1,
+          3,
+          3,
+          -4,
+          5,
+          -4,
+          3,
+          3,
+          3,
+          2,
+          3,
+          4,
+          3,
+          -5,
+          -2
+        ]
+      ]
+    ],
+    "vogel_as_printed": [
+      6,
+      [
+        -1,
+        -2,
+        -3,
+        -4,
+        -3,
+        2,
+        1,
+        -3,
+        -3,
+        4,
+        -5,
+        4,
+        -3,
+        -3,
+        -3,
+        -2,
+        -3,
+        -4,
+        -3,
+        5,
+        2
+      ]
+    ],
+    "dt_source": "iaiGHFEICBAD.000001111",
+    "symmetry_type": "reversible",
+    "polynomials": {
+      "alexander": [
+        0,
+        4,
+        3,
+        -7,
+        9,
+        -7,
+        3
+      ],
+      "jones": [
+        2,
+        11,
+        1,
+        -1,
+        3,
+        -4,
+        5,
+        -5,
+        4,
+        -3,
+        2,
+        -1
+      ]
+    },
+    "mirror_alignment": "reflected",
+    "sources": [
+      "https://knotinfo.org/",
+      "https://snappy.computop.org/spherogram.html"
+    ]
+  },
+  {
+    "id": "hold-positive-9_8",
+    "names": [
+      "9_8",
+      "9_8"
+    ],
+    "family": "holdout_positive",
+    "expected": "equivalent",
+    "pair": [
+      [
+        5,
+        [
+          1,
+          1,
+          -2,
+          1,
+          -2,
+          -3,
+          2,
+          4,
+          -3,
+          4
+        ]
+      ],
+      [
+        6,
+        [
+          1,
+          2,
+          3,
+          -4,
+          3,
+          5,
+          -2,
+          -1,
+          3,
+          3,
+          -2,
+          -4,
+          3,
+          -4,
+          -5,
+          -4,
+          -3,
+          2,
+          3
+        ]
+      ]
+    ],
+    "vogel_as_printed": [
+      6,
+      [
+        -1,
+        -2,
+        -3,
+        4,
+        -3,
+        -5,
+        2,
+        1,
+        -3,
+        -3,
+        2,
+        4,
+        -3,
+        4,
+        5,
+        4,
+        3,
+        -2,
+        -3
+      ]
+    ],
+    "dt_source": "iaiHGEIFCBAD.110001001",
+    "symmetry_type": "reversible",
+    "polynomials": {
+      "alexander": [
+        0,
+        4,
+        -2,
+        8,
+        -11,
+        8,
+        -2
+      ],
+      "jones": [
+        -3,
+        6,
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -5,
+        5,
+        -3,
+        2,
+        -1
+      ]
+    },
+    "mirror_alignment": "reflected",
+    "sources": [
+      "https://knotinfo.org/",
+      "https://snappy.computop.org/spherogram.html"
+    ]
+  },
+  {
+    "id": "hold-positive-9_9",
+    "names": [
+      "9_9",
+      "9_9"
+    ],
+    "family": "holdout_positive",
+    "expected": "equivalent",
+    "pair": [
+      [
+        3,
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          -1,
+          2,
+          2,
+          2
+        ]
+      ],
+      [
+        4,
+        [
+          1,
+          2,
+          3,
+          2,
+          2,
+          2,
+          -1,
+          2,
+          2,
+          2,
+          2,
+          -3,
+          2
+        ]
+      ]
+    ],
+    "vogel_as_printed": [
+      4,
+      [
+        -1,
+        -2,
+        -3,
+        -2,
+        -2,
+        -2,
+        1,
+        -2,
+        -2,
+        -2,
+        -2,
+        3,
+        -2
+      ]
+    ],
+    "dt_source": "iaiGEFHIBACD.000001111",
+    "symmetry_type": "reversible",
+    "polynomials": {
+      "alexander": [
+        0,
+        6,
+        2,
+        -4,
+        6,
+        -7,
+        6,
+        -4,
+        2
+      ],
+      "jones": [
+        3,
+        12,
+        1,
+        -1,
+        3,
+        -4,
+        5,
+        -5,
+        5,
+        -4,
+        2,
+        -1
+      ]
+    },
+    "mirror_alignment": "reflected",
+    "sources": [
+      "https://knotinfo.org/",
+      "https://snappy.computop.org/spherogram.html"
+    ]
+  },
+  {
+    "id": "hold-positive-9_10",
+    "names": [
+      "9_10",
+      "9_10"
+    ],
+    "family": "holdout_positive",
+    "expected": "equivalent",
+    "pair": [
+      [
+        4,
+        [
+          1,
+          1,
+          2,
+          -1,
+          2,
+          2,
+          2,
+          2,
+          3,
+          -2,
+          3
+        ]
+      ],
+      [
+        6,
+        [
+          -1,
+          -2,
+          3,
+          -4,
+          3,
+          2,
+          1,
+          3,
+          4,
+          3,
+          -5,
+          3,
+          3,
+          4,
+          3,
+          -2,
+          3,
+          -4,
+          3,
+          5,
+          2
+        ]
+      ]
+    ],
+    "vogel_as_printed": [
+      6,
+      [
+        -1,
+        -2,
+        3,
+        -4,
+        3,
+        2,
+        1,
+        3,
+        4,
+        3,
+        -5,
+        3,
+        3,
+        4,
+        3,
+        -2,
+        3,
+        -4,
+        3,
+        5,
+        2
+      ]
+    ],
+    "dt_source": "iaiEFGIHACBD.111110000",
+    "symmetry_type": "reversible",
+    "polynomials": {
+      "alexander": [
+        0,
+        4,
+        4,
+        -8,
+        9,
+        -8,
+        4
+      ],
+      "jones": [
+        2,
+        11,
+        1,
+        -2,
+        4,
+        -5,
+        6,
+        -5,
+        5,
+        -3,
+        1,
+        -1
+      ]
+    },
+    "mirror_alignment": "as_printed",
+    "sources": [
+      "https://knotinfo.org/",
+      "https://snappy.computop.org/spherogram.html"
+    ]
+  },
+  {
+    "id": "hold-positive-9_11",
+    "names": [
+      "9_11",
+      "9_11"
+    ],
+    "family": "holdout_positive",
+    "expected": "equivalent",
+    "pair": [
+      [
+        4,
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          2,
+          -1,
+          -3,
+          2,
+          -3
+        ]
+      ],
+      [
+        4,
+        [
+          1,
+          -2,
+          3,
+          -2,
+          -1,
+          -2,
+          -2,
+          -2,
+          -2,
+          3,
+          -2
+        ]
+      ]
+    ],
+    "vogel_as_printed": [
+      4,
+      [
+        -1,
+        2,
+        -3,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        -3,
+        2
+      ]
+    ],
+    "dt_source": "iaidehfabicg.000011110",
+    "symmetry_type": "reversible",
+    "polynomials": {
+      "alexander": [
+        0,
+        6,
+        -1,
+        5,
+        -7,
+        7,
+        -7,
+        5,
+        -1
+      ],
+      "jones": [
+        -9,
+        0,
+        -1,
+        2,
+        -4,
+        5,
+        -5,
+        6,
+        -4,
+        3,
+        -2,
+        1
+      ]
+    },
+    "mirror_alignment": "reflected",
+    "sources": [
+      "https://knotinfo.org/",
+      "https://snappy.computop.org/spherogram.html"
+    ]
+  },
+  {
+    "id": "hold-shift-9_2-9_3",
+    "names": [
+      "9_2",
+      "9_3"
+    ],
+    "family": "holdout_shift",
+    "expected": "inequivalent",
+    "pair": [
+      [
+        5,
+        [
+          1,
+          1,
+          1,
+          2,
+          -1,
+          2,
+          3,
+          -2,
+          3,
+          4,
+          -3,
+          4
+        ]
+      ],
+      [
+        4,
+        [
+          -1,
+          2,
+          -3,
+          2,
+          1,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "hold-shift-9_3-9_4",
+    "names": [
+      "9_3",
+      "9_4"
+    ],
+    "family": "holdout_shift",
+    "expected": "inequivalent",
+    "pair": [
+      [
+        3,
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          -1,
+          2
+        ]
+      ],
+      [
+        6,
+        [
+          -1,
+          -2,
+          3,
+          -4,
+          3,
+          5,
+          2,
+          1,
+          3,
+          -4,
+          3,
+          3,
+          3,
+          3,
+          -2,
+          3,
+          4,
+          -5,
+          4,
+          3,
+          2
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "hold-shift-9_4-9_5",
+    "names": [
+      "9_4",
+      "9_5"
+    ],
+    "family": "holdout_shift",
+    "expected": "inequivalent",
+    "pair": [
+      [
+        4,
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          -1,
+          2,
+          3,
+          -2,
+          3
+        ]
+      ],
+      [
+        8,
+        [
+          -1,
+          2,
+          -3,
+          4,
+          5,
+          -6,
+          5,
+          -7,
+          -6,
+          5,
+          4,
+          3,
+          -2,
+          1,
+          -3,
+          4,
+          -5,
+          4,
+          6,
+          3,
+          7,
+          -2,
+          4,
+          -5,
+          4,
+          6,
+          -3,
+          4,
+          -5,
+          4,
+          3,
+          2,
+          4
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "hold-shift-9_5-9_6",
+    "names": [
+      "9_5",
+      "9_6"
+    ],
+    "family": "holdout_shift",
+    "expected": "inequivalent",
+    "pair": [
+      [
+        5,
+        [
+          1,
+          1,
+          2,
+          -1,
+          2,
+          2,
+          3,
+          -2,
+          3,
+          4,
+          -3,
+          4
+        ]
+      ],
+      [
+        4,
+        [
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          -1,
+          2,
+          -3,
+          2
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "hold-shift-9_6-9_7",
+    "names": [
+      "9_6",
+      "9_7"
+    ],
+    "family": "holdout_shift",
+    "expected": "inequivalent",
+    "pair": [
+      [
+        3,
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          -1,
+          2,
+          2
+        ]
+      ],
+      [
+        6,
+        [
+          1,
+          2,
+          3,
+          4,
+          3,
+          -2,
+          -1,
+          3,
+          3,
+          -4,
+          5,
+          -4,
+          3,
+          3,
+          3,
+          2,
+          3,
+          4,
+          3,
+          -5,
+          -2
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "hold-shift-9_7-9_8",
+    "names": [
+      "9_7",
+      "9_8"
+    ],
+    "family": "holdout_shift",
+    "expected": "inequivalent",
+    "pair": [
+      [
+        4,
+        [
+          1,
+          1,
+          1,
+          1,
+          2,
+          -1,
+          2,
+          3,
+          -2,
+          3,
+          3
+        ]
+      ],
+      [
+        6,
+        [
+          1,
+          2,
+          3,
+          -4,
+          3,
+          5,
+          -2,
+          -1,
+          3,
+          3,
+          -2,
+          -4,
+          3,
+          -4,
+          -5,
+          -4,
+          -3,
+          2,
+          3
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "hold-shift-9_8-9_9",
+    "names": [
+      "9_8",
+      "9_9"
+    ],
+    "family": "holdout_shift",
+    "expected": "inequivalent",
+    "pair": [
+      [
+        5,
+        [
+          1,
+          1,
+          -2,
+          1,
+          -2,
+          -3,
+          2,
+          4,
+          -3,
+          4
+        ]
+      ],
+      [
+        4,
+        [
+          1,
+          2,
+          3,
+          2,
+          2,
+          2,
+          -1,
+          2,
+          2,
+          2,
+          2,
+          -3,
+          2
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "hold-shift-9_9-9_10",
+    "names": [
+      "9_9",
+      "9_10"
+    ],
+    "family": "holdout_shift",
+    "expected": "inequivalent",
+    "pair": [
+      [
+        3,
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          -1,
+          2,
+          2,
+          2
+        ]
+      ],
+      [
+        6,
+        [
+          -1,
+          -2,
+          3,
+          -4,
+          3,
+          2,
+          1,
+          3,
+          4,
+          3,
+          -5,
+          3,
+          3,
+          4,
+          3,
+          -2,
+          3,
+          -4,
+          3,
+          5,
+          2
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "hold-shift-9_10-9_11",
+    "names": [
+      "9_10",
+      "9_11"
+    ],
+    "family": "holdout_shift",
+    "expected": "inequivalent",
+    "pair": [
+      [
+        4,
+        [
+          1,
+          1,
+          2,
+          -1,
+          2,
+          2,
+          2,
+          2,
+          3,
+          -2,
+          3
+        ]
+      ],
+      [
+        4,
+        [
+          1,
+          -2,
+          3,
+          -2,
+          -1,
+          -2,
+          -2,
+          -2,
+          -2,
+          3,
+          -2
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "hold-shift-9_11-9_2",
+    "names": [
+      "9_11",
+      "9_2"
+    ],
+    "family": "holdout_shift",
+    "expected": "inequivalent",
+    "pair": [
+      [
+        4,
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          2,
+          -1,
+          -3,
+          2,
+          -3
+        ]
+      ],
+      [
+        8,
+        [
+          1,
+          -2,
+          3,
+          4,
+          5,
+          4,
+          -6,
+          -3,
+          -7,
+          2,
+          -1,
+          3,
+          4,
+          5,
+          4,
+          -6,
+          -3,
+          2,
+          3,
+          4,
+          5,
+          4,
+          -3,
+          -2,
+          4,
+          4,
+          -5,
+          6,
+          -5,
+          7,
+          6,
+          -5,
+          4
+        ]
+      ]
+    ]
+  }
+]

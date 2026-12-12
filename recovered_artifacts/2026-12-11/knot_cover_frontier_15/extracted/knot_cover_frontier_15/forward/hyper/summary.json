@@ -1,0 +1,230 @@
+{
+  "panel_cases": 55,
+  "runs": {
+    "thirty_seconds": {
+      "discovery": {
+        "overall": {
+          "n": 55,
+          "matches_expected": 55,
+          "decisions": {
+            "equivalent": 22,
+            "inequivalent": 33
+          },
+          "wall_seconds": {
+            "median": 0.215128882,
+            "max": 0.474938969,
+            "sum": 13.211025774
+          }
+        },
+        "alexander_jones_tie": {
+          "n": 33,
+          "matches_expected": 33,
+          "decisions": {
+            "inequivalent": 33
+          },
+          "wall_seconds": {
+            "median": 0.295702369,
+            "max": 0.474938969,
+            "sum": 9.186790542
+          }
+        },
+        "independent_positive": {
+          "n": 10,
+          "matches_expected": 10,
+          "decisions": {
+            "equivalent": 10
+          },
+          "wall_seconds": {
+            "median": 0.178800143,
+            "max": 0.27985661,
+            "sum": 1.902068688
+          }
+        },
+        "published_exchange": {
+          "n": 12,
+          "matches_expected": 12,
+          "decisions": {
+            "equivalent": 12
+          },
+          "wall_seconds": {
+            "median": 0.1632347045,
+            "max": 0.227054619,
+            "sum": 2.122166544
+          }
+        }
+      },
+      "replay": {
+        "overall": {
+          "n": 55,
+          "matches_expected": 55,
+          "decisions": {
+            "equivalent": 22,
+            "inequivalent": 33
+          },
+          "wall_seconds": {
+            "median": 0.187309852,
+            "max": 0.490982441,
+            "sum": 13.129667009
+          },
+          "replayed": 55
+        },
+        "alexander_jones_tie": {
+          "n": 33,
+          "matches_expected": 33,
+          "decisions": {
+            "inequivalent": 33
+          },
+          "wall_seconds": {
+            "median": 0.298945561,
+            "max": 0.490982441,
+            "sum": 9.364119477000001
+          },
+          "replayed": 33
+        },
+        "independent_positive": {
+          "n": 10,
+          "matches_expected": 10,
+          "decisions": {
+            "equivalent": 10
+          },
+          "wall_seconds": {
+            "median": 0.156796433,
+            "max": 0.225410754,
+            "sum": 1.628273868
+          },
+          "replayed": 10
+        },
+        "published_exchange": {
+          "n": 12,
+          "matches_expected": 12,
+          "decisions": {
+            "equivalent": 12
+          },
+          "wall_seconds": {
+            "median": 0.1671282825,
+            "max": 0.283854065,
+            "sum": 2.137273664
+          },
+          "replayed": 12
+        }
+      }
+    },
+    "one_second": {
+      "discovery": {
+        "overall": {
+          "n": 55,
+          "matches_expected": 55,
+          "decisions": {
+            "equivalent": 22,
+            "inequivalent": 33
+          },
+          "wall_seconds": {
+            "median": 0.189554569,
+            "max": 0.561531999,
+            "sum": 13.335070718999999
+          }
+        },
+        "alexander_jones_tie": {
+          "n": 33,
+          "matches_expected": 33,
+          "decisions": {
+            "inequivalent": 33
+          },
+          "wall_seconds": {
+            "median": 0.296144233,
+            "max": 0.561531999,
+            "sum": 9.444360681
+          }
+        },
+        "independent_positive": {
+          "n": 10,
+          "matches_expected": 10,
+          "decisions": {
+            "equivalent": 10
+          },
+          "wall_seconds": {
+            "median": 0.1586713435,
+            "max": 0.184848048,
+            "sum": 1.62710793
+          }
+        },
+        "published_exchange": {
+          "n": 12,
+          "matches_expected": 12,
+          "decisions": {
+            "equivalent": 12
+          },
+          "wall_seconds": {
+            "median": 0.167858279,
+            "max": 0.322073744,
+            "sum": 2.263602108
+          }
+        }
+      },
+      "replay": {
+        "overall": {
+          "n": 55,
+          "matches_expected": 55,
+          "decisions": {
+            "equivalent": 22,
+            "inequivalent": 33
+          },
+          "wall_seconds": {
+            "median": 0.204627505,
+            "max": 0.562143656,
+            "sum": 14.230298286
+          },
+          "replayed": 55
+        },
+        "alexander_jones_tie": {
+          "n": 33,
+          "matches_expected": 33,
+          "decisions": {
+            "inequivalent": 33
+          },
+          "wall_seconds": {
+            "median": 0.324633413,
+            "max": 0.562143656,
+            "sum": 10.268704612
+          },
+          "replayed": 33
+        },
+        "independent_positive": {
+          "n": 10,
+          "matches_expected": 10,
+          "decisions": {
+            "equivalent": 10
+          },
+          "wall_seconds": {
+            "median": 0.1727436435,
+            "max": 0.248165252,
+            "sum": 1.81025043
+          },
+          "replayed": 10
+        },
+        "published_exchange": {
+          "n": 12,
+          "matches_expected": 12,
+          "decisions": {
+            "equivalent": 12
+          },
+          "wall_seconds": {
+            "median": 0.1692781005,
+            "max": 0.257297736,
+            "sum": 2.151343244
+          },
+          "replayed": 12
+        }
+      }
+    }
+  },
+  "controls": {
+    "chiral-5_2-mirror": "inequivalent",
+    "noninvertible-8_17-reverse": "inequivalent",
+    "invertible-5_2-reverse": "equivalent",
+    "amphichiral-4_1-mirror": "equivalent",
+    "outside-domain-empty-unknot": "unknown",
+    "outside-domain-two-components": "unknown",
+    "outside-domain-trefoil": "unknown"
+  }
+}

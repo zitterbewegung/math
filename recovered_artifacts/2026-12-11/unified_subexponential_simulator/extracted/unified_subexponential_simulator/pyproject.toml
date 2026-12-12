@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unified-qsim-research"
+version = "0.3.0"
+description = "A PennyLane device for exact weighted phase-sum quantum simulation"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["PennyLane>=0.45.1,<0.46", "numpy>=2.0"]
+
+[project.entry-points."pennylane.plugins"]
+"unified.exact" = "pennylane_unified:UnifiedDevice"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pennylane_unified*", "unified_qsim*"]
+
+[tool.setuptools.package-data]
+unified_qsim = ["vendor/**/*.json", "vendor/**/*.md", "vendor/**/*.py"]

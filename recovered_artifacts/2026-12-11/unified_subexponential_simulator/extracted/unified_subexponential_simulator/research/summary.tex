@@ -1,0 +1,72 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,microtype,hyperref,xcolor}
+\definecolor{accent}{HTML}{14596B}
+\hypersetup{colorlinks=true,urlcolor=accent}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\newcommand{\head}[1]{\par\vspace{4pt}{\large\bfseries\color{accent}#1}\par}
+\begin{document}
+{\color{accent}\textsf{UNIFIED EXACT SIMULATOR \hfill RESEARCH RELEASE 0.3.0}}\par
+{\LARGE\bfseries Exact simulation after removing a global Hamming-weight phase}\par
+We obtain an end-to-end $2^{O(\sqrt r)}\operatorname{poly}(s)$ algorithm on an explicit family of dense cubic IQP circuits with $r=\Theta(n)$, where $r$ is the minimum codimension of a linear subspace on which the phase polynomial has Boolean degree at most two. It computes signed amplitudes and computational-basis event probabilities, and supports exact full-register sampling in expected time. A second detector recovers two hidden wire classes from a noisy cubic coefficient pattern and gives a polynomial-time subfamily. The unrestricted $2^{o(r)}\operatorname{poly}(s)$ target remains open.
+\head{What the simulator discovers}
+For an explicit phase polynomial $P$ modulo eight, count its coefficients degree by degree, including zeros for missing terms. A nonzero strict majority at degree $d$ proposes the layer $c_d\binom{|x|}{d}$. Subtract these layers and verify that the resulting background $g(h)$ depends only on $h\bmod 8$ for every attainable weight. This costs polynomial time in the input. Let $R(x)=P(x)-g(|x|)$, $\omega=e^{i\pi/4}$, and $S(P)=\sum_x\omega^{P(x)}$. An exact Fourier expansion gives
+\[
+S(P)=\frac18\sum_{j=0}^7 B_j S(R+j|x|),\qquad
+B_j=\sum_{a=0}^7\omega^{g(a)-ja}.
+\]
+Each surviving sum adds only unary phases to the residual. The implementation verifies an elimination order before constructing exact factor tables. A width-$w$ order costs $2^{O(w)}\operatorname{poly}(s)$ bit operations. For an output event, use a ket and bra copy, identify the variables on unmeasured wires and expand both backgrounds. This uses at most 64 contractions. Duplicating the vertices of each elimination bag gives width at most $2w+1$ for the lifted order. Prefix probabilities give a full sample.
+\head{Why the bound is subexponential in the project's parameter}
+On an $L\times L$ grid, where $3\mid L$ and $n=L^2$, take the Boolean cubic
+\[
+f=e_3+\sum_{j=0}^{n/3-1}x_{3j}x_{3j+1}x_{3j+2}+Q_{\rm grid}.
+\]
+Here $e_3$ contains every cubic monomial and $Q_{\rm grid}$ contributes one quadratic for each grid edge. The public gate list contains $\Theta(n^3)$ gates and its cubic interaction graph is complete. The detector recovers $e_3$. In row-major order the residual has bandwidth at most $L$, giving $w\le L$ without a supplied layout. The disjoint triples alone have degree-drop codimension $n/3$ [1]. Since $e_3=e_1e_2$ over the Boolean ring, restricting to the even-parity hyperplane kills $e_3$ and costs at most one codimension in either direction. Thus $n/3-1\le r(f)\le n/3+1$.
+\newpage
+{\color{accent}\textsf{UNIFIED EXACT SIMULATOR \hfill VALIDATION AND SCOPE}}\par
+{\LARGE\bfseries What the implementation achieved}\par
+Every successful grid result was checked as a signed amplitude against an independent integer dynamic program. Timings below include native gate compilation, detection and the selected query. Each successful time is the median of three fresh runs on one CPU host. Both configurations had a cooperative two-second active contraction budget. This excludes compilation and can be exceeded inside a legacy subroutine.
+\begin{center}
+\begin{tabular}{rrrrr}\toprule
+Qubits & Gates & Previous strategy & New strategy & Actual width\\\midrule
+9 & 111 & 17.7 ms & 6.7 ms & 3\\
+12 & 257 & 104.3 ms & 15.2 ms & 4\\
+18 & 873 & Budget exceeded & 77.1 ms & 4\\
+24 & 2,102 & Budget exceeded & 479 ms & 5\\
+36 & 7,260 & Budget exceeded & 92.2 ms & 7\\
+54 & 24,987 & Budget exceeded & 265 ms & 7\\
+81 & 85,599 & Budget exceeded & 1.80 s & 9\\\bottomrule
+\end{tabular}
+\end{center}
+For 81 qubits the signed amplitude was $468151435264/2^{81}$. The four Fourier terms required zero fallback branches. The independent solver, supplied the grid dimensions and generating formula, took about 0.10 s. The generic simulator receives gates only. The 24-qubit case spent most of its time in compilation; larger instances skipped a size-capped older recognizer.
+\head{Checks outside the timing family}
+The opt-in and previous strategies each reproduced all 11 archived circuit probabilities. A 12-qubit PennyLane draw was checked against an independent integer Walsh transform at every one of its 12 prefixes. On 24 unplanted random cubics, exact outputs matched brute force. With width capped at three, zero of these random inputs completed via Fourier reduction.
+\head{Scope and attribution}
+Even-index-sum triples on an even number of variables give an explicit failure: exactly half of the triples occur, every pair occurs in some triple, and the detector leaves a complete graph. This is a counterexample to universality of the single-weight criterion. It says nothing about the difficulty of simulating that particular family by other means.
+The Fourier identity for periodic symmetric functions and contraction at bounded width have strong precedents [2,3]. This release combines automatic detection from coefficients, exact residual contraction and doubled-wire events in the PennyLane backend. Publication priority for this combination remains undetermined. The source bundle includes the derivation, prior-art comparison, tests and reproducibility data.
+\vfill\footnotesize
+[1] Carlet, Feukoua and S\u{a}l\u{a}gean, \href{https://doi.org/10.1007/s10623-025-01702-z}{The stability of the algebraic degree of Boolean functions when restricted to affine spaces}, Theorem 9.\par
+[2] Cai, Green and Thierauf, \href{https://mathcs.clarku.edu/~fgreen/papers/correlation.pdf}{On the correlation of symmetric functions}, Theorem 3.1.\par
+[3] Markov and Shi, \href{https://doi.org/10.1137/050644756}{Simulating quantum computation by contracting tensor networks}.
+\newpage\normalsize
+{\color{accent}\textsf{UNIFIED EXACT SIMULATOR \hfill HIDDEN WIRE CLASSES}}\par
+{\LARGE\bfseries Recovering two hidden wire classes}\par
+The single-count failure on page two suggests a more informative statistic: count ones separately in two groups. The simulator can recover the groups even after a hidden permutation of the wires and a certified number of changes to cubic terms.
+\head{What is recoverable}
+Suppose the public cubic coefficients, as bits, satisfy
+\[
+a_{ijk}=b+c_i+c_j+c_k+e_{ijk}\quad (\bmod 2).
+\]
+The class labels $c_i$, the bit $b$, and the locations of the $t$ errors are unknown. Fix $c_0=0$. For each $i\ne0$ compare $a_{0uv}+a_{iuv}$ on every pair $u,v$ outside $\{0,i\}$. For a fixed $i$ each corrupted triple can spoil at most one vote. When $2t<\binom{n-2}{2}$, a strict majority gives the correct relative label. One more majority recovers $b$, after which the simulator checks every triple. This requires $O(n^3)$ coefficient probes.
+\head{Exact evaluation and scope}
+For class weights $p,q$ the recovered background is
+\[
+b\binom{p+q}{3}+q\binom{p}{2}+\binom{q}{3}\pmod 2.
+\]
+It only depends on $(p,q)\bmod 4$. Exactly six of the sixteen Fourier coefficients are nonzero. A selected amplitude therefore needs at most six residual contractions and a computational-basis event needs at most 36. All of them differ only by unary phases.
+For balanced hidden classes and $n/3$ disjoint triple changes, the residual has width at most two in any order. Write $E_2$ for the sum of the two within-class elementary quadratics and $L_j$ for class $j$ parity. The background is $L_1 E_2$ for $b=0$ and $L_0 E_2$ for $b=1$. One parity hyperplane kills it, so $n/3-1\le r\le n/3+1$. With increasing budgets the resulting family takes polynomial time end to end for exact amplitudes and events, and expected polynomial time for a full sample.
+\head{Measured result}
+On 96 wires the native gate-list route took \textbf{1.04 seconds} in one run, including 0.98 s of preparation. It recovered the hidden labels up to exchange, verified all 32 defects and evaluated a 71,632-gate circuit. The selected signed amplitude was $-115964116992/2^{96}$. An independently implemented counting recurrence, supplied the labels, agreed exactly. A separate 12-wire PennyLane test verified complex amplitudes, finite-shot execution and marginal probabilities. The 96-wire timing measures one amplitude.
+\head{Limits}
+The sparse-defect guarantee applies to approximate affine dependence of the triple coefficients on their three wire labels. It does not cover an arbitrary dense cubic. Majority-logic decoding and Fourier analysis are established techniques. The source bundle includes the recovery proof, exact coefficients and comparison to decoding on a weight-three slice.
+\end{document}

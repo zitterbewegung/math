@@ -1,0 +1,2 @@
+{"stage": "boot", "peak_mib": 93.14453125}
+{"stage": "prepared", "peak_mib": 93.14453125, "prep_s": 0.009511310999869238, "meta": {"mps_truncation_threshold": 0.0}}

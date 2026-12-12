@@ -1,0 +1,160 @@
+{
+  "hidden": {
+    "random75": {
+      "n": 75,
+      "terms": 33767,
+      "archive_member": "bench/cases/random75.json",
+      "sha256": "33a7b8da6f22a44a00e626683d591cfe44cfa854a663f0f92d7b7de72eed1d17",
+      "public_anf_fingerprint": "19c81dff6b1dec253bbb2c7f27e60cbe73f659312b7ab90b130eff7fba0157e9"
+    },
+    "random100": {
+      "n": 100,
+      "terms": 82019,
+      "archive_member": "bench/cases/random100.json",
+      "sha256": "8fbdf0d2b44db0e2c63823a6eb4541ba6313bfa53363cbc2d53fcf6a7947435b",
+      "public_anf_fingerprint": "ae853a0d3505ec5252973e1cf741d8a52601e8bd4fc395e835f8aa7e794c3804"
+    },
+    "random50": {
+      "n": 50,
+      "terms": 10331,
+      "archive_member": "bench/cases/random50.json",
+      "sha256": "8fd25bf2fcd8ce6c82dfe092d556d1efe3a2fe418354418ad35085f158934220",
+      "public_anf_fingerprint": "541ce6f13bac0a6c1b9f714b197a829b905c3cf11275ce23153b3b7b9172f324"
+    },
+    "hidden40": {
+      "n": 40,
+      "terms": 4977,
+      "archive_member": "bench/cases/hidden40.json",
+      "sha256": "c9f6a77f33ed2c5abafe4cda7401d0942a77dc6dac323decac76d1e5aba3b53a",
+      "public_anf_fingerprint": "941ac2472ff28f042894f6be9c1dde1e843c4c50f59a1e31118fdd4342f7dca3"
+    },
+    "random30": {
+      "n": 30,
+      "terms": 1942,
+      "archive_member": "bench/cases/random30.json",
+      "sha256": "0174aaf86b0996d122ed50b5a2fc24818ef2cc0c80bc7b54119892ef005efe85",
+      "public_anf_fingerprint": "cb91fdfa46711f8802fd4bf9382901830ef4620b695acc6fd0c952ebb1f29ff5"
+    },
+    "hidden50": {
+      "n": 50,
+      "terms": 10331,
+      "archive_member": "bench/cases/hidden50.json",
+      "sha256": "c4b08a43b2b78e5f5ab4b401519f2987ad32ec8d6c045338cc76ebd052da7adb",
+      "public_anf_fingerprint": "9c306e4845ead13992fba77aec9d8033375e1dbdb3496125d0f720a4afe50400"
+    },
+    "random20": {
+      "n": 20,
+      "terms": 642,
+      "archive_member": "bench/cases/random20.json",
+      "sha256": "e8afb3945371f83415bceddf7feabe252935ea8b7eeec13f8bcded959bb45d35",
+      "public_anf_fingerprint": "fa70d300de7005b1d62b5d60ed3012535b04594168289a291aebb11a822c07a1"
+    },
+    "hidden100": {
+      "n": 100,
+      "terms": 82019,
+      "archive_member": "bench/cases/hidden100.json",
+      "sha256": "88cd38040b2774e88cc609ce6c800c5e396e6d280d5923268068ddc4cd9acaa9",
+      "public_anf_fingerprint": "466748786ed87d05e503811c4c9dd5062b03875400e4366f72f1f215de339871"
+    },
+    "hidden75": {
+      "n": 75,
+      "terms": 33767,
+      "archive_member": "bench/cases/hidden75.json",
+      "sha256": "7b72ace6e304fb77e1cc4f8d2f073a504e4cbe41a9e67ac5d06c8712582a0943",
+      "public_anf_fingerprint": "e32609760b87c3a1158456c316d2141c8e95315a4414dfdb5be54cc8af5bb7c0"
+    },
+    "hidden20": {
+      "n": 20,
+      "terms": 642,
+      "archive_member": "bench/cases/hidden20.json",
+      "sha256": "787f331696427dd6a76a9d66e5a58be4dcfaf7247e6062915f25397957ed7b9d",
+      "public_anf_fingerprint": "e01d45748ad04bb39aa48e6496670ed425d548213e47b1597bb2e88102b44bf2"
+    },
+    "hidden30": {
+      "n": 30,
+      "terms": 1942,
+      "archive_member": "bench/cases/hidden30.json",
+      "sha256": "8a7944ca4b0b62555cd74245b747284d6a8d53879655375e9e41ce0c3bad11b0",
+      "public_anf_fingerprint": "3ea21a4f5bb42443423940768228459faa637b3a9617e96fc3f48a060beac2e7"
+    },
+    "random40": {
+      "n": 40,
+      "terms": 4977,
+      "archive_member": "bench/cases/random40.json",
+      "sha256": "da4e83c2905b6a35f869b6944bae25e8568fefe24032f1a3001f8bfcdd34280a",
+      "public_anf_fingerprint": "f637ece87b00b905cf33fe4f4a6e1f96f1db507503c6ad90f8b2367932184cd2"
+    }
+  },
+  "modules": {
+    "hidden82": {
+      "n": 82,
+      "terms": 45800,
+      "archive_member": "module/cases/hidden82.json",
+      "sha256": "383c390eb739704657c114cbb70b93946fc1196dab5cade567d05822a6b9f1d5",
+      "public_anf_fingerprint": "ee4321a802d25624ff0d2ea7e7b92a6f814f75d1c6a65e066f700a7ff30d996b"
+    },
+    "hidden37": {
+      "n": 37,
+      "terms": 4197,
+      "archive_member": "module/cases/hidden37.json",
+      "sha256": "5284dedcb86f944af55cec1bdc833582c0aafb8239915e717cc1ebbfaaffcfdd",
+      "public_anf_fingerprint": "954e915246530bd9256e7badd7fd1218c9fe2688eeb6cc5e418b11a6e6907466"
+    },
+    "hidden118": {
+      "n": 118,
+      "terms": 134917,
+      "archive_member": "module/cases/hidden118.json",
+      "sha256": "dee0eb638bc46adbfb91e9051d2bf33a91b475cef82cf488bdbdc162f3664195",
+      "public_anf_fingerprint": "42bb41b28c8fc5fd793a5b5be4939bf99566def8afccb21f0b7f6a2ef0b0a5c0"
+    },
+    "hidden10": {
+      "n": 10,
+      "terms": 89,
+      "archive_member": "module/cases/hidden10.json",
+      "sha256": "3fb2fc1bb7b1c7428cc27e3dbf24adbe12018ae7f6a90b8f51bed9c4d58913ba",
+      "public_anf_fingerprint": "bd9f8c7368a8f10f7d78ed7e5e6d585186d7e36be779c492d72a3a5ec379c8ae"
+    },
+    "hidden28": {
+      "n": 28,
+      "terms": 1812,
+      "archive_member": "module/cases/hidden28.json",
+      "sha256": "a5b7ab529134db630333365d83ae2ea62b3980eec22fa37d0526114fdf1e9eed",
+      "public_anf_fingerprint": "7776be09599abf2e4bf47f708e98e0bd67e0111aa82325878d0bc5cb87e8245e"
+    },
+    "random19": {
+      "n": 19,
+      "terms": 525,
+      "archive_member": "module/cases/random19.json",
+      "sha256": "153c2dce05aafb9b6b95954b90aaf3790ea5d9e26d8c631888bd2220b754cae9",
+      "public_anf_fingerprint": "801c3bd3a696e0005d74329137096987d968c775cfb598fec4991f60a6926d5a"
+    },
+    "hidden55": {
+      "n": 55,
+      "terms": 13887,
+      "archive_member": "module/cases/hidden55.json",
+      "sha256": "5933684edfd515568bd63a722a57d169987cd15029d8227b05341358ee0bbf7d",
+      "public_anf_fingerprint": "f595cdea2bb173dfe1805ca53f26f5e24856dab8e634ac8027e001986a198b7e"
+    },
+    "random37": {
+      "n": 37,
+      "terms": 4197,
+      "archive_member": "module/cases/random37.json",
+      "sha256": "5515f3ecb7d427375cbb2df2331093fd2ba7bc84b119a09446227059ad344eb9",
+      "public_anf_fingerprint": "912cdfebabd4bbcd11bc5fd48dd5938f8f952d774c5f725934f196b92e30bb38"
+    },
+    "hidden172": {
+      "n": 172,
+      "terms": 414629,
+      "archive_member": "module/cases/hidden172.json",
+      "sha256": "5127a7f5e2b566188200f8f9ce0644c1d42663adbe8b72df92d057df09ce5564",
+      "public_anf_fingerprint": "87f0ed81d019f011d1199bdea1819fe476a2eb0d202caa165790c2612779aa55"
+    },
+    "hidden19": {
+      "n": 19,
+      "terms": 525,
+      "archive_member": "module/cases/hidden19.json",
+      "sha256": "63a12b6341a368ba2ab6e076aaa10a9f1280b7c9d8ec846031bad231f8c29c9f",
+      "public_anf_fingerprint": "bc7d5f2d1833833700ede685e885111bfd1d2797b9c8f13f77ce2c3e2102b5f0"
+    }
+  }
+}

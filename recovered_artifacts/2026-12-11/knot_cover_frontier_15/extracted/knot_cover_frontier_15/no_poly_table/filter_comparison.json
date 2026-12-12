@@ -1,0 +1,1170 @@
+{
+  "method": "Exact candidate filters over the same 2977 representatives. Wall-clock timings after one uncounted warmup sweep. Each query median is taken over recorded passes.",
+  "schedule": {
+    "seed": 2701701,
+    "measured_passes": 5,
+    "query_order": "shuffled per sweep",
+    "arm_order": "alternated by sweep and query index"
+  },
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "packages": {
+      "numpy": "2.3.5",
+      "sympy": "1.14.0",
+      "regina": "7.4.1"
+    },
+    "database_knotinfo": "2026.11.2",
+    "source_csv_sha256": "ed4447ff81dc50e2561764760d631356186c34e2dd35f89cc84e0a4d8fedd3d0",
+    "query_sha256": "1eaabe9f06b95678d83a102bf37d2b2614aea4f6a97c7067af670ac928dbddf8",
+    "openblas_threads": "1",
+    "omp_threads": "1"
+  },
+  "index_setup_seconds": {
+    "quandles_and_covers": 0.035453886001050705,
+    "alexander_and_jones": 0.7748529470009089
+  },
+  "setup_scope": "Quandle arm loads the saved counts and covers and builds the adaptive query tree. Polynomial arm loads the tabulated coefficient pairs and builds a dictionary. Initial generation of those source data and imports are excluded.",
+  "table_reference": {
+    "names": 2977,
+    "polynomial_distinct_vectors": 2745,
+    "polynomial_unique_names": 2532,
+    "polynomial_largest_bucket": 4
+  },
+  "groups": {
+    "fresh_markov": {
+      "quandles_and_covers": {
+        "median_query_ms": 1.7252079996978864,
+        "max_query_median_ms": 5.205834000662435,
+        "max_observed_ms": 7.377160000032745,
+        "sum_query_medians_ms": 44.1375260015775,
+        "correct_name_present": 24,
+        "candidate_count_histogram": {
+          "1": 24
+        }
+      },
+      "alexander_and_jones": {
+        "median_query_ms": 3.3282715012319386,
+        "max_query_median_ms": 6.625886002439074,
+        "max_observed_ms": 9.338227999251103,
+        "sum_query_medians_ms": 85.16380099899834,
+        "correct_name_present": 24,
+        "candidate_count_histogram": {
+          "1": 23,
+          "2": 1
+        }
+      },
+      "queries": 24,
+      "identical_candidate_sets": 23,
+      "quandle_filter_faster_on_query_median": 21
+    },
+    "previous_vogel": {
+      "quandles_and_covers": {
+        "median_query_ms": 1.7475115000706865,
+        "max_query_median_ms": 213.01708900136873,
+        "max_observed_ms": 218.17009399819653,
+        "sum_query_medians_ms": 545.2307070008828,
+        "correct_name_present": 10,
+        "candidate_count_histogram": {
+          "1": 10
+        }
+      },
+      "alexander_and_jones": {
+        "median_query_ms": 6.561808999322238,
+        "max_query_median_ms": 127.08885699976236,
+        "max_observed_ms": 168.11062099804985,
+        "sum_query_medians_ms": 274.70234299835283,
+        "correct_name_present": 10,
+        "candidate_count_histogram": {
+          "1": 10
+        }
+      },
+      "queries": 10,
+      "identical_candidate_sets": 10,
+      "quandle_filter_faster_on_query_median": 7
+    }
+  },
+  "pooled": {
+    "quandles_and_covers": {
+      "median_query_ms": 1.7252079996978864,
+      "max_query_median_ms": 213.01708900136873,
+      "max_observed_ms": 218.17009399819653,
+      "sum_query_medians_ms": 589.3682330024603,
+      "correct_name_present": 34,
+      "candidate_count_histogram": {
+        "1": 34
+      }
+    },
+    "alexander_and_jones": {
+      "median_query_ms": 3.4319979986321414,
+      "max_query_median_ms": 127.08885699976236,
+      "max_observed_ms": 168.11062099804985,
+      "sum_query_medians_ms": 359.8661439973512,
+      "correct_name_present": 34,
+      "candidate_count_histogram": {
+        "1": 33,
+        "2": 1
+      }
+    },
+    "queries": 34,
+    "identical_candidate_sets": 33,
+    "quandle_filter_faster_on_query_median": 28
+  },
+  "records": [
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          0.5977119981253054,
+          0.5949970000074245,
+          0.914659998670686,
+          0.4792930012627039,
+          0.5449419986689463
+        ],
+        "candidates": [
+          "10_5"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          1.3167170000087935,
+          1.3922600010118913,
+          1.1828149981738534,
+          1.1419229995226488,
+          1.1343820006004535
+        ],
+        "candidates": [
+          "10_5"
+        ],
+        "expected_present": true
+      },
+      "id": "fresh-01",
+      "group": "fresh_markov",
+      "expected": "10_5"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          3.3681410022836644,
+          3.0210479999368545,
+          3.367700999660883,
+          3.1344390008598566,
+          2.9219579992059153
+        ],
+        "candidates": [
+          "10_93"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          2.3098450001270976,
+          2.519160996598657,
+          2.344337000977248,
+          2.1625430017593317,
+          2.2635950008407235
+        ],
+        "candidates": [
+          "10_93"
+        ],
+        "expected_present": true
+      },
+      "id": "fresh-02",
+      "group": "fresh_markov",
+      "expected": "10_93"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          1.499382000474725,
+          1.9010579999303445,
+          2.0955120016878936,
+          1.5420769996126182,
+          1.4415449986699969
+        ],
+        "candidates": [
+          "10_108"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          2.5744339982338715,
+          2.8037800002493896,
+          2.527933000237681,
+          2.212979001342319,
+          2.247931002784753
+        ],
+        "candidates": [
+          "10_108"
+        ],
+        "expected_present": true
+      },
+      "id": "fresh-03",
+      "group": "fresh_markov",
+      "expected": "10_108"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          1.2209220003569499,
+          1.5096480019565206,
+          1.4538640025421046,
+          1.2824749974242877,
+          1.5309699992940295
+        ],
+        "candidates": [
+          "10_42"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          3.2683610006642994,
+          3.400830002647126,
+          3.873654000926763,
+          3.574562000721926,
+          3.4286629997950513
+        ],
+        "candidates": [
+          "10_42"
+        ],
+        "expected_present": true
+      },
+      "id": "fresh-04",
+      "group": "fresh_markov",
+      "expected": "10_42"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          2.715456997975707,
+          2.1918670026934706,
+          2.394551996985683,
+          1.9448740022198763,
+          2.323134001926519
+        ],
+        "candidates": [
+          "10_127"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          1.205397999001434,
+          1.2691250012721866,
+          1.0339399996155407,
+          1.0992579991579987,
+          1.0679510014597327
+        ],
+        "candidates": [
+          "10_127"
+        ],
+        "expected_present": true
+      },
+      "id": "fresh-05",
+      "group": "fresh_markov",
+      "expected": "10_127"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          0.3352559979248326,
+          0.30514000172843225,
+          0.3179400009685196,
+          0.29609700141008943,
+          0.2978490010718815
+        ],
+        "candidates": [
+          "10_163"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          2.6909890002571046,
+          2.247491000161972,
+          2.321382002264727,
+          2.164935998735018,
+          2.199749000283191
+        ],
+        "candidates": [
+          "10_163"
+        ],
+        "expected_present": true
+      },
+      "id": "fresh-06",
+      "group": "fresh_markov",
+      "expected": "10_163"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          2.0572840003296733,
+          2.304576999449637,
+          2.387642001849599,
+          2.108119999320479,
+          1.975200000742916
+        ],
+        "candidates": [
+          "10_164"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          2.139307998731965,
+          2.3618129998794757,
+          2.328602997295093,
+          2.2372450002876576,
+          2.128210999217117
+        ],
+        "candidates": [
+          "10_164"
+        ],
+        "expected_present": true
+      },
+      "id": "fresh-07",
+      "group": "fresh_markov",
+      "expected": "10_164"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          2.5484550023975316,
+          3.511447001073975,
+          2.505248998204479,
+          2.6280750025762245,
+          2.637981000589207
+        ],
+        "candidates": [
+          "10_131"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          2.4159150016203057,
+          2.2883419987920206,
+          2.3310969991143793,
+          2.0429319993127137,
+          2.1692730006179772
+        ],
+        "candidates": [
+          "10_131"
+        ],
+        "expected_present": true
+      },
+      "id": "fresh-08",
+      "group": "fresh_markov",
+      "expected": "10_131"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          0.42441999903530814,
+          0.3710189994308166,
+          0.4686069987656083,
+          0.32401900170953013,
+          0.39601800017408095
+        ],
+        "candidates": [
+          "11a_273"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          4.708163000032073,
+          5.311943001288455,
+          5.437712999992073,
+          4.814382999029476,
+          4.8070519987959415
+        ],
+        "candidates": [
+          "11a_273"
+        ],
+        "expected_present": true
+      },
+      "id": "fresh-09",
+      "group": "fresh_markov",
+      "expected": "11a_273"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          1.7996450005739462,
+          2.3525990000052843,
+          1.9083389997831546,
+          1.9253150021540932,
+          1.7603650012461003
+        ],
+        "candidates": [
+          "11a_106"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          3.4151219988416415,
+          3.4507260024838615,
+          3.227880002668826,
+          2.7377600017644,
+          2.9751379988738336
+        ],
+        "candidates": [
+          "11a_106"
+        ],
+        "expected_present": true
+      },
+      "id": "fresh-10",
+      "group": "fresh_markov",
+      "expected": "11a_106"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          1.273770998523105,
+          1.0641160006343853,
+          1.2588889985636342,
+          1.3461599992297124,
+          1.0680619998311158
+        ],
+        "candidates": [
+          "11a_108"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          2.85345399970538,
+          4.064290998940123,
+          2.5469419997534715,
+          2.614835000713356,
+          2.9714830016018823
+        ],
+        "candidates": [
+          "11a_108"
+        ],
+        "expected_present": true
+      },
+      "id": "fresh-11",
+      "group": "fresh_markov",
+      "expected": "11a_108"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          2.7847210003528744,
+          3.6679939985333476,
+          2.295923997735372,
+          2.826113999617519,
+          2.5089250011660624
+        ],
+        "candidates": [
+          "11a_302"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          2.822719001414953,
+          4.448972002137452,
+          2.956329997687135,
+          2.7534440014278516,
+          2.6864629980991594
+        ],
+        "candidates": [
+          "11a_302"
+        ],
+        "expected_present": true
+      },
+      "id": "fresh-12",
+      "group": "fresh_markov",
+      "expected": "11a_302"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          2.2154319995024707,
+          2.387872002145741,
+          3.100518002611352,
+          2.3093839990906417,
+          2.1387270026025362
+        ],
+        "candidates": [
+          "11n_8"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          4.099945002963068,
+          4.344013999798335,
+          4.24243999805185,
+          4.229561000101967,
+          4.009358999610413
+        ],
+        "candidates": [
+          "11n_8"
+        ],
+        "expected_present": true
+      },
+      "id": "fresh-13",
+      "group": "fresh_markov",
+      "expected": "11n_8"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          2.075330998195568,
+          2.7552360006666277,
+          2.8181519992358517,
+          1.9525659990904387,
+          2.658109999174485
+        ],
+        "candidates": [
+          "11n_52"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          2.8458740016503725,
+          3.0971119995228946,
+          3.6160850031592418,
+          2.8663150005741045,
+          2.9981429979670793
+        ],
+        "candidates": [
+          "11n_52"
+        ],
+        "expected_present": true
+      },
+      "id": "fresh-14",
+      "group": "fresh_markov",
+      "expected": "11n_52"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          1.4976090023992583,
+          1.3546140035032295,
+          1.4369780001288746,
+          1.1524380024638958,
+          1.4439279984799214
+        ],
+        "candidates": [
+          "11n_140"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          4.612888998963172,
+          4.874504000326851,
+          4.995706000045175,
+          4.5444860006682575,
+          4.497795998759102
+        ],
+        "candidates": [
+          "11n_140"
+        ],
+        "expected_present": true
+      },
+      "id": "fresh-15",
+      "group": "fresh_markov",
+      "expected": "11n_140"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          1.1149319980177097,
+          1.1512659984873608,
+          1.0856070002773777,
+          1.087770997401094,
+          1.0126380002475344
+        ],
+        "candidates": [
+          "11n_133"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          2.542956000979757,
+          2.675076000741683,
+          2.9254939981910866,
+          2.8892990012536757,
+          2.660363999893889
+        ],
+        "candidates": [
+          "11n_133"
+        ],
+        "expected_present": true
+      },
+      "id": "fresh-16",
+      "group": "fresh_markov",
+      "expected": "11n_133"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          0.8391759984078817,
+          0.9842139988904819,
+          1.1318979995849077,
+          0.8350289972440805,
+          0.978296000539558
+        ],
+        "candidates": [
+          "12a_396"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          6.161584999063052,
+          8.304299000883475,
+          9.338227999251103,
+          6.2021770027058665,
+          6.176268001581775
+        ],
+        "candidates": [
+          "12a_396"
+        ],
+        "expected_present": true
+      },
+      "id": "fresh-17",
+      "group": "fresh_markov",
+      "expected": "12a_396"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          2.28866200268385,
+          2.700312998058507,
+          2.7704189997166395,
+          2.513592000468634,
+          2.636456996697234
+        ],
+        "candidates": [
+          "12a_1070"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          6.645846999163041,
+          6.625886002439074,
+          6.755049998901086,
+          6.3441419988521375,
+          6.297561001701979
+        ],
+        "candidates": [
+          "12a_1070"
+        ],
+        "expected_present": true
+      },
+      "id": "fresh-18",
+      "group": "fresh_markov",
+      "expected": "12a_1070"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          5.205834000662435,
+          5.509151000296697,
+          7.377160000032745,
+          4.622123000444844,
+          4.839170000195736
+        ],
+        "candidates": [
+          "12a_1049"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          5.07525600187364,
+          5.954503001703415,
+          5.55557199913892,
+          5.084981999971205,
+          5.3121540004212875
+        ],
+        "candidates": [
+          "12a_1049"
+        ],
+        "expected_present": true
+      },
+      "id": "fresh-19",
+      "group": "fresh_markov",
+      "expected": "12a_1049"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          0.3185599998687394,
+          0.303968001389876,
+          0.2877139995689504,
+          0.2803230017889291,
+          0.30934700043872
+        ],
+        "candidates": [
+          "12a_895"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          3.5029350001423154,
+          3.496704997814959,
+          3.4616329976415727,
+          3.1936279992805794,
+          3.275391001807293
+        ],
+        "candidates": [
+          "12a_895"
+        ],
+        "expected_present": true
+      },
+      "id": "fresh-20",
+      "group": "fresh_markov",
+      "expected": "12a_895"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          1.27109700042638,
+          1.3700769995921291,
+          1.2683529967034701,
+          1.3331010013644118,
+          1.175163000880275
+        ],
+        "candidates": [
+          "12n_202"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          6.5376030033803545,
+          6.427026000892511,
+          6.077358000766253,
+          5.938610000157496,
+          5.817287001264049
+        ],
+        "candidates": [
+          "12n_202"
+        ],
+        "expected_present": true
+      },
+      "id": "fresh-21",
+      "group": "fresh_markov",
+      "expected": "12n_202"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          2.0059870003024116,
+          1.8339970010856632,
+          2.301893000549171,
+          2.3620829997526016,
+          1.9412390029174276
+        ],
+        "candidates": [
+          "12n_438"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          4.039883999212179,
+          3.840853998553939,
+          3.935577999072848,
+          3.584938996937126,
+          3.8479750000988133
+        ],
+        "candidates": [
+          "10_141",
+          "12n_438"
+        ],
+        "expected_present": true
+      },
+      "id": "fresh-22",
+      "group": "fresh_markov",
+      "expected": "12n_438"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          2.5858709996100515,
+          2.6073029985127505,
+          2.9948080009489786,
+          2.6690359991334844,
+          2.552341000409797
+        ],
+        "candidates": [
+          "12n_168"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          3.4353329974692315,
+          3.4437160029483493,
+          3.735916001460282,
+          3.1998469967220444,
+          3.093205999903148
+        ],
+        "candidates": [
+          "12n_168"
+        ],
+        "expected_present": true
+      },
+      "id": "fresh-23",
+      "group": "fresh_markov",
+      "expected": "12n_168"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          1.2001499999314547,
+          1.3506879986380227,
+          1.0858380010176916,
+          1.1985279998043552,
+          0.8903829984774347
+        ],
+        "candidates": [
+          "12n_398"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          4.861294000875205,
+          4.6433150018856395,
+          5.911258002015529,
+          4.645588000130374,
+          4.640560997358989
+        ],
+        "candidates": [
+          "12n_398"
+        ],
+        "expected_present": true
+      },
+      "id": "fresh-24",
+      "group": "fresh_markov",
+      "expected": "12n_398"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          181.1823279967939,
+          170.51213700324297,
+          171.40667800049414,
+          159.3850270000985,
+          165.65814199930173
+        ],
+        "candidates": [
+          "9_2"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          113.38548499770695,
+          120.5464810009289,
+          168.11062099804985,
+          111.7028320004465,
+          114.65069799669436
+        ],
+        "candidates": [
+          "9_2"
+        ],
+        "expected_present": true
+      },
+      "id": "previous-01",
+      "group": "previous_vogel",
+      "expected": "9_2"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          0.4431990018929355,
+          0.5320830023265444,
+          0.5213669974182267,
+          0.4318309984228108,
+          0.475437002023682
+        ],
+        "candidates": [
+          "9_3"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          1.026909001666354,
+          1.1351719986123499,
+          1.3471530000970233,
+          0.9407090001332108,
+          0.9216800026479177
+        ],
+        "candidates": [
+          "9_3"
+        ],
+        "expected_present": true
+      },
+      "id": "previous-02",
+      "group": "previous_vogel",
+      "expected": "9_3"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          3.0780929992033634,
+          3.2425019999209326,
+          3.7234070005069952,
+          2.974207000079332,
+          2.9630499993800186
+        ],
+        "candidates": [
+          "9_4"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          8.211227999709081,
+          9.12280299962731,
+          9.042492998560192,
+          8.221283998864237,
+          7.992556998942746
+        ],
+        "candidates": [
+          "9_4"
+        ],
+        "expected_present": true
+      },
+      "id": "previous-03",
+      "group": "previous_vogel",
+      "expected": "9_4"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          210.90277999974205,
+          215.12872500170488,
+          213.01708900136873,
+          202.51798100071028,
+          218.17009399819653
+        ],
+        "candidates": [
+          "9_5"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          127.08885699976236,
+          134.37214500299888,
+          145.21109299676027,
+          124.09031900097034,
+          125.79509100032737
+        ],
+        "candidates": [
+          "9_5"
+        ],
+        "expected_present": true
+      },
+      "id": "previous-04",
+      "group": "previous_vogel",
+      "expected": "9_5"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          0.18659099805518053,
+          0.21013700097682886,
+          0.21277099949656986,
+          0.24189499890781008,
+          0.24765299895079806
+        ],
+        "candidates": [
+          "9_6"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          0.9352310007670894,
+          1.1491840014059562,
+          0.9842350009421352,
+          1.1667500002658926,
+          1.2733410003420431
+        ],
+        "candidates": [
+          "9_6"
+        ],
+        "expected_present": true
+      },
+      "id": "previous-05",
+      "group": "previous_vogel",
+      "expected": "9_6"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          142.66945300187217,
+          155.64082100172527,
+          159.87648800000898,
+          153.69893899696763,
+          140.69477100201766
+        ],
+        "candidates": [
+          "9_7"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          7.086630997946486,
+          7.078839000314474,
+          10.221971999271773,
+          8.191838001948781,
+          7.487666000088211
+        ],
+        "candidates": [
+          "9_7"
+        ],
+        "expected_present": true
+      },
+      "id": "previous-06",
+      "group": "previous_vogel",
+      "expected": "9_7"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          1.0090320029121358,
+          0.845875998493284,
+          1.5738849979243241,
+          0.7965819968376309,
+          0.7558910001534969
+        ],
+        "candidates": [
+          "9_8"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          6.671524999546818,
+          6.536220000270987,
+          7.9160429995681625,
+          6.061595002393005,
+          6.055816000298364
+        ],
+        "candidates": [
+          "9_8"
+        ],
+        "expected_present": true
+      },
+      "id": "previous-07",
+      "group": "previous_vogel",
+      "expected": "9_8"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          0.4655519987863954,
+          0.4789630002051126,
+          0.8676890029164497,
+          0.5103599978610873,
+          0.5341460018826183
+        ],
+        "candidates": [
+          "9_9"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          0.9440239991818089,
+          0.9421909999218769,
+          1.2162049970356748,
+          0.9294620031141676,
+          1.106910000089556
+        ],
+        "candidates": [
+          "9_9"
+        ],
+        "expected_present": true
+      },
+      "id": "previous-08",
+      "group": "previous_vogel",
+      "expected": "9_9"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          2.420832999632694,
+          2.649147001648089,
+          3.4112369976355694,
+          2.5207830003637355,
+          2.6633180023054592
+        ],
+        "candidates": [
+          "9_10"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          6.515959998068865,
+          6.842432998382719,
+          9.073784000065643,
+          6.519636001030449,
+          6.58739799837349
+        ],
+        "candidates": [
+          "9_10"
+        ],
+        "expected_present": true
+      },
+      "id": "previous-09",
+      "group": "previous_vogel",
+      "expected": "9_10"
+    },
+    {
+      "quandles_and_covers": {
+        "elapsed_ms": [
+          0.23085800057742745,
+          0.26127399905817583,
+          0.20491900068009272,
+          0.23232100284076296,
+          0.16501900245202705
+        ],
+        "candidates": [
+          "9_11"
+        ],
+        "expected_present": true
+      },
+      "alexander_and_jones": {
+        "elapsed_ms": [
+          1.0310559991921764,
+          1.1783680020016618,
+          1.0071789984067436,
+          0.9706040000310168,
+          1.0101030020450708
+        ],
+        "candidates": [
+          "9_11"
+        ],
+        "expected_present": true
+      },
+      "id": "previous-10",
+      "group": "previous_vogel",
+      "expected": "9_11"
+    }
+  ]
+}

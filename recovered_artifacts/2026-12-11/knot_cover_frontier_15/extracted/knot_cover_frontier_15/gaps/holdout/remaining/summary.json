@@ -1,0 +1,16 @@
+{
+  "eligible_pairs_at_12_crossings": 182,
+  "earlier_pairs": 20,
+  "remaining_pairs": 162,
+  "alternating_pairs": 86,
+  "nonalternating_pairs": 76,
+  "distinct_names": 281,
+  "distinct_literal_braids": 281,
+  "distinct_polynomial_vectors_in_extension": 134,
+  "shared_names_with_first_twenty_pairs": [],
+  "maximum_strand_count": 6,
+  "maximum_word_length": 17,
+  "direct_checks_of_endpoint_occurrences": 324,
+  "all_vectors_match": true,
+  "cases_sha256": "cc94a1bc2b1978fb231b1601aab7e6695454a7580dc4c42683058de96fec11ca"
+}

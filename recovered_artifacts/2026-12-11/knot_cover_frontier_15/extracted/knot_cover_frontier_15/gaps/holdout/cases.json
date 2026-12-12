@@ -1,0 +1,2798 @@
+[
+  {
+    "id": "fresh-tie-12a_5-12a_343",
+    "family": "fresh_twelve_crossing_tie",
+    "expected": "inequivalent",
+    "label": "12a_5 / 12a_343",
+    "names": [
+      "12a_5",
+      "12a_343"
+    ],
+    "pair": [
+      [
+        6,
+        [
+          -1,
+          2,
+          -1,
+          2,
+          3,
+          3,
+          4,
+          -5,
+          2,
+          2,
+          -3,
+          4,
+          -5
+        ]
+      ],
+      [
+        6,
+        [
+          1,
+          -2,
+          -3,
+          4,
+          1,
+          2,
+          4,
+          -3,
+          2,
+          4,
+          -5,
+          -3,
+          4,
+          3,
+          -5
+        ]
+      ]
+    ],
+    "dt_names": [
+      "12a_5",
+      "12a_343"
+    ],
+    "polynomials": {
+      "alexander": [
+        0,
+        6,
+        3,
+        -19,
+        47,
+        -61,
+        47,
+        -19,
+        3
+      ],
+      "jones": [
+        -3,
+        9,
+        1,
+        -3,
+        8,
+        -15,
+        23,
+        -29,
+        32,
+        -30,
+        25,
+        -18,
+        10,
+        -4,
+        1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/"
+    ]
+  },
+  {
+    "id": "fresh-tie-12a_7-12a_14",
+    "family": "fresh_twelve_crossing_tie",
+    "expected": "inequivalent",
+    "label": "12a_7 / 12a_14",
+    "names": [
+      "12a_7",
+      "12a_14"
+    ],
+    "pair": [
+      [
+        5,
+        [
+          -1,
+          2,
+          -1,
+          2,
+          3,
+          -4,
+          3,
+          -4,
+          3,
+          -2,
+          -2,
+          -3,
+          -4,
+          -4
+        ]
+      ],
+      [
+        5,
+        [
+          -1,
+          2,
+          -1,
+          2,
+          3,
+          -4,
+          3,
+          -4,
+          3,
+          -4,
+          -2,
+          -4,
+          -2,
+          -3
+        ]
+      ]
+    ],
+    "dt_names": [
+      "12a_7",
+      "12a_14"
+    ],
+    "polynomials": {
+      "alexander": [
+        0,
+        8,
+        -1,
+        8,
+        -28,
+        55,
+        -67,
+        55,
+        -28,
+        8,
+        -1
+      ],
+      "jones": [
+        -9,
+        3,
+        1,
+        -4,
+        10,
+        -19,
+        29,
+        -37,
+        40,
+        -38,
+        32,
+        -22,
+        13,
+        -5,
+        1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/"
+    ]
+  },
+  {
+    "id": "fresh-tie-12a_7-12a_417",
+    "family": "fresh_twelve_crossing_tie",
+    "expected": "inequivalent",
+    "label": "12a_7 / 12a_417",
+    "names": [
+      "12a_7",
+      "12a_417"
+    ],
+    "pair": [
+      [
+        5,
+        [
+          -1,
+          2,
+          -1,
+          2,
+          3,
+          -4,
+          3,
+          -4,
+          3,
+          -2,
+          -2,
+          -3,
+          -4,
+          -4
+        ]
+      ],
+      [
+        5,
+        [
+          -1,
+          3,
+          -4,
+          -2,
+          3,
+          -2,
+          3,
+          -2,
+          -4,
+          -3,
+          -3,
+          2,
+          -1,
+          2
+        ]
+      ]
+    ],
+    "dt_names": [
+      "12a_7",
+      "12a_417"
+    ],
+    "polynomials": {
+      "alexander": [
+        0,
+        8,
+        -1,
+        8,
+        -28,
+        55,
+        -67,
+        55,
+        -28,
+        8,
+        -1
+      ],
+      "jones": [
+        -9,
+        3,
+        1,
+        -4,
+        10,
+        -19,
+        29,
+        -37,
+        40,
+        -38,
+        32,
+        -22,
+        13,
+        -5,
+        1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/"
+    ]
+  },
+  {
+    "id": "fresh-tie-12a_13-12a_15",
+    "family": "fresh_twelve_crossing_tie",
+    "expected": "inequivalent",
+    "label": "12a_13 / 12a_15",
+    "names": [
+      "12a_13",
+      "12a_15"
+    ],
+    "pair": [
+      [
+        5,
+        [
+          -1,
+          2,
+          -1,
+          2,
+          3,
+          -4,
+          3,
+          3,
+          -4,
+          3,
+          -4,
+          -2,
+          -2,
+          -3
+        ]
+      ],
+      [
+        5,
+        [
+          -1,
+          2,
+          -1,
+          2,
+          3,
+          -4,
+          3,
+          3,
+          -4,
+          3,
+          -2,
+          -2,
+          -3,
+          -4
+        ]
+      ]
+    ],
+    "dt_names": [
+      "12a_13",
+      "12a_15"
+    ],
+    "polynomials": {
+      "alexander": [
+        0,
+        8,
+        1,
+        -8,
+        28,
+        -55,
+        69,
+        -55,
+        28,
+        -8,
+        1
+      ],
+      "jones": [
+        -7,
+        5,
+        -1,
+        4,
+        -10,
+        19,
+        -29,
+        37,
+        -40,
+        39,
+        -32,
+        23,
+        -13,
+        5,
+        -1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/"
+    ]
+  },
+  {
+    "id": "fresh-tie-12a_14-12a_417",
+    "family": "fresh_twelve_crossing_tie",
+    "expected": "inequivalent",
+    "label": "12a_14 / 12a_417",
+    "names": [
+      "12a_14",
+      "12a_417"
+    ],
+    "pair": [
+      [
+        5,
+        [
+          -1,
+          2,
+          -1,
+          2,
+          3,
+          -4,
+          3,
+          -4,
+          3,
+          -4,
+          -2,
+          -4,
+          -2,
+          -3
+        ]
+      ],
+      [
+        5,
+        [
+          -1,
+          3,
+          -4,
+          -2,
+          3,
+          -2,
+          3,
+          -2,
+          -4,
+          -3,
+          -3,
+          2,
+          -1,
+          2
+        ]
+      ]
+    ],
+    "dt_names": [
+      "12a_14",
+      "12a_417"
+    ],
+    "polynomials": {
+      "alexander": [
+        0,
+        8,
+        -1,
+        8,
+        -28,
+        55,
+        -67,
+        55,
+        -28,
+        8,
+        -1
+      ],
+      "jones": [
+        -9,
+        3,
+        1,
+        -4,
+        10,
+        -19,
+        29,
+        -37,
+        40,
+        -38,
+        32,
+        -22,
+        13,
+        -5,
+        1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/"
+    ]
+  },
+  {
+    "id": "fresh-tie-12a_24-12a_299",
+    "family": "fresh_twelve_crossing_tie",
+    "expected": "inequivalent",
+    "label": "12a_24 / 12a_299",
+    "names": [
+      "12a_24",
+      "12a_299"
+    ],
+    "pair": [
+      [
+        5,
+        [
+          -1,
+          2,
+          -1,
+          2,
+          -3,
+          4,
+          2,
+          2,
+          -3,
+          4,
+          4,
+          4
+        ]
+      ],
+      [
+        5,
+        [
+          1,
+          -2,
+          3,
+          -4,
+          1,
+          1,
+          -2,
+          3,
+          3,
+          3,
+          -4,
+          3
+        ]
+      ]
+    ],
+    "dt_names": [
+      "12a_24",
+      "12a_299"
+    ],
+    "polynomials": {
+      "alexander": [
+        0,
+        8,
+        1,
+        -7,
+        20,
+        -33,
+        39,
+        -33,
+        20,
+        -7,
+        1
+      ],
+      "jones": [
+        -2,
+        10,
+        1,
+        -3,
+        7,
+        -12,
+        18,
+        -22,
+        25,
+        -24,
+        20,
+        -15,
+        9,
+        -4,
+        1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/"
+    ]
+  },
+  {
+    "id": "fresh-tie-12a_28-12a_799",
+    "family": "fresh_twelve_crossing_tie",
+    "expected": "inequivalent",
+    "label": "12a_28 / 12a_799",
+    "names": [
+      "12a_28",
+      "12a_799"
+    ],
+    "pair": [
+      [
+        6,
+        [
+          -1,
+          2,
+          -1,
+          2,
+          3,
+          -4,
+          5,
+          3,
+          -4,
+          2,
+          5,
+          2,
+          -3
+        ]
+      ],
+      [
+        6,
+        [
+          1,
+          -2,
+          1,
+          2,
+          3,
+          -4,
+          -5,
+          3,
+          3,
+          4,
+          2,
+          -5,
+          2,
+          -3,
+          -4
+        ]
+      ]
+    ],
+    "dt_names": [
+      "12a_28",
+      "12a_799"
+    ],
+    "polynomials": {
+      "alexander": [
+        0,
+        6,
+        2,
+        -15,
+        42,
+        -57,
+        42,
+        -15,
+        2
+      ],
+      "jones": [
+        -3,
+        9,
+        1,
+        -3,
+        7,
+        -13,
+        20,
+        -25,
+        28,
+        -26,
+        22,
+        -16,
+        9,
+        -4,
+        1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/"
+    ]
+  },
+  {
+    "id": "fresh-tie-12a_30-12a_33",
+    "family": "fresh_twelve_crossing_tie",
+    "expected": "inequivalent",
+    "label": "12a_30 / 12a_33",
+    "names": [
+      "12a_30",
+      "12a_33"
+    ],
+    "pair": [
+      [
+        5,
+        [
+          -1,
+          2,
+          -1,
+          2,
+          3,
+          -4,
+          -4,
+          3,
+          3,
+          3,
+          -4,
+          -2,
+          -2,
+          -3
+        ]
+      ],
+      [
+        5,
+        [
+          -1,
+          2,
+          -1,
+          2,
+          3,
+          3,
+          3,
+          -4,
+          -4,
+          3,
+          -2,
+          -2,
+          -3,
+          -4
+        ]
+      ]
+    ],
+    "dt_names": [
+      "12a_30",
+      "12a_33"
+    ],
+    "polynomials": {
+      "alexander": [
+        0,
+        8,
+        1,
+        -7,
+        22,
+        -40,
+        49,
+        -40,
+        22,
+        -7,
+        1
+      ],
+      "jones": [
+        -7,
+        5,
+        -1,
+        3,
+        -7,
+        14,
+        -21,
+        27,
+        -30,
+        29,
+        -24,
+        18,
+        -10,
+        4,
+        -1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/"
+    ]
+  },
+  {
+    "id": "fresh-tie-12a_36-12a_694",
+    "family": "fresh_twelve_crossing_tie",
+    "expected": "inequivalent",
+    "label": "12a_36 / 12a_694",
+    "names": [
+      "12a_36",
+      "12a_694"
+    ],
+    "pair": [
+      [
+        5,
+        [
+          -1,
+          2,
+          -1,
+          2,
+          3,
+          4,
+          4,
+          3,
+          3,
+          3,
+          4,
+          2,
+          2,
+          -3
+        ]
+      ],
+      [
+        5,
+        [
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          3,
+          -4,
+          3,
+          -4,
+          -2,
+          3,
+          3,
+          3
+        ]
+      ]
+    ],
+    "dt_names": [
+      "12a_36",
+      "12a_694"
+    ],
+    "polynomials": {
+      "alexander": [
+        0,
+        8,
+        -2,
+        10,
+        -21,
+        30,
+        -33,
+        30,
+        -21,
+        10,
+        -2
+      ],
+      "jones": [
+        1,
+        13,
+        1,
+        -2,
+        6,
+        -11,
+        17,
+        -22,
+        25,
+        -24,
+        21,
+        -16,
+        9,
+        -4,
+        1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/"
+    ]
+  },
+  {
+    "id": "fresh-tie-12a_41-12a_1116",
+    "family": "fresh_twelve_crossing_tie",
+    "expected": "inequivalent",
+    "label": "12a_41 / 12a_1116",
+    "names": [
+      "12a_41",
+      "12a_1116"
+    ],
+    "pair": [
+      [
+        4,
+        [
+          -1,
+          -1,
+          -1,
+          -2,
+          -2,
+          1,
+          -2,
+          3,
+          -2,
+          -2,
+          -1,
+          3,
+          3
+        ]
+      ],
+      [
+        4,
+        [
+          1,
+          -2,
+          -2,
+          -3,
+          1,
+          -3,
+          -2,
+          -2,
+          -2,
+          3,
+          1,
+          -2,
+          -2
+        ]
+      ]
+    ],
+    "dt_names": [
+      "12a_41",
+      "12a_1116"
+    ],
+    "polynomials": {
+      "alexander": [
+        0,
+        8,
+        2,
+        -9,
+        23,
+        -37,
+        43,
+        -37,
+        23,
+        -9,
+        2
+      ],
+      "jones": [
+        -11,
+        1,
+        -1,
+        4,
+        -10,
+        17,
+        -24,
+        28,
+        -29,
+        27,
+        -20,
+        14,
+        -7,
+        3,
+        -1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/"
+    ]
+  },
+  {
+    "id": "fresh-tie-12a_44-12a_64",
+    "family": "fresh_twelve_crossing_tie",
+    "expected": "inequivalent",
+    "label": "12a_44 / 12a_64",
+    "names": [
+      "12a_44",
+      "12a_64"
+    ],
+    "pair": [
+      [
+        6,
+        [
+          1,
+          2,
+          2,
+          -3,
+          1,
+          -3,
+          4,
+          -2,
+          4,
+          5,
+          1,
+          3,
+          5,
+          -4,
+          5
+        ]
+      ],
+      [
+        6,
+        [
+          1,
+          1,
+          -2,
+          -3,
+          1,
+          -3,
+          4,
+          2,
+          4,
+          5,
+          2,
+          3,
+          5,
+          -4,
+          5
+        ]
+      ]
+    ],
+    "dt_names": [
+      "12a_44",
+      "12a_64"
+    ],
+    "polynomials": {
+      "alexander": [
+        0,
+        6,
+        -4,
+        22,
+        -50,
+        65,
+        -50,
+        22,
+        -4
+      ],
+      "jones": [
+        0,
+        12,
+        1,
+        -3,
+        9,
+        -17,
+        26,
+        -32,
+        35,
+        -33,
+        27,
+        -19,
+        10,
+        -4,
+        1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/"
+    ]
+  },
+  {
+    "id": "fresh-tie-12a_45-12a_65",
+    "family": "fresh_twelve_crossing_tie",
+    "expected": "inequivalent",
+    "label": "12a_45 / 12a_65",
+    "names": [
+      "12a_45",
+      "12a_65"
+    ],
+    "pair": [
+      [
+        5,
+        [
+          1,
+          2,
+          2,
+          3,
+          -4,
+          1,
+          -4,
+          1,
+          -2,
+          -3,
+          -3,
+          -4,
+          -4,
+          -4
+        ]
+      ],
+      [
+        5,
+        [
+          1,
+          2,
+          2,
+          3,
+          -4,
+          1,
+          -4,
+          1,
+          -2,
+          -4,
+          -3,
+          -3,
+          -4,
+          -4
+        ]
+      ]
+    ],
+    "dt_names": [
+      "12a_45",
+      "12a_65"
+    ],
+    "polynomials": {
+      "alexander": [
+        0,
+        8,
+        -1,
+        8,
+        -22,
+        37,
+        -43,
+        37,
+        -22,
+        8,
+        -1
+      ],
+      "jones": [
+        -8,
+        4,
+        -1,
+        3,
+        -8,
+        15,
+        -22,
+        27,
+        -28,
+        27,
+        -21,
+        15,
+        -8,
+        3,
+        -1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/"
+    ]
+  },
+  {
+    "id": "fresh-tie-12a_48-12a_60",
+    "family": "fresh_twelve_crossing_tie",
+    "expected": "inequivalent",
+    "label": "12a_48 / 12a_60",
+    "names": [
+      "12a_48",
+      "12a_60"
+    ],
+    "pair": [
+      [
+        5,
+        [
+          1,
+          -2,
+          -2,
+          3,
+          -4,
+          1,
+          1,
+          -2,
+          3,
+          -2,
+          3,
+          -4
+        ]
+      ],
+      [
+        5,
+        [
+          -1,
+          -3,
+          4,
+          -3,
+          -3,
+          -2,
+          4,
+          -2,
+          4,
+          3,
+          3,
+          2,
+          -1,
+          2
+        ]
+      ]
+    ],
+    "dt_names": [
+      "12a_48",
+      "12a_60"
+    ],
+    "polynomials": {
+      "alexander": [
+        0,
+        8,
+        1,
+        -8,
+        28,
+        -57,
+        73,
+        -57,
+        28,
+        -8,
+        1
+      ],
+      "jones": [
+        -6,
+        6,
+        1,
+        -4,
+        11,
+        -21,
+        31,
+        -39,
+        42,
+        -39,
+        33,
+        -22,
+        12,
+        -5,
+        1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/"
+    ]
+  },
+  {
+    "id": "fresh-tie-12a_59-12a_63",
+    "family": "fresh_twelve_crossing_tie",
+    "expected": "inequivalent",
+    "label": "12a_59 / 12a_63",
+    "names": [
+      "12a_59",
+      "12a_63"
+    ],
+    "pair": [
+      [
+        5,
+        [
+          1,
+          -2,
+          1,
+          -2,
+          3,
+          3,
+          2,
+          2,
+          -3,
+          4,
+          -3,
+          -3,
+          4,
+          4
+        ]
+      ],
+      [
+        5,
+        [
+          1,
+          -3,
+          4,
+          -3,
+          -3,
+          2,
+          4,
+          2,
+          4,
+          3,
+          3,
+          -2,
+          1,
+          -2
+        ]
+      ]
+    ],
+    "dt_names": [
+      "12a_59",
+      "12a_63"
+    ],
+    "polynomials": {
+      "alexander": [
+        0,
+        8,
+        -1,
+        8,
+        -28,
+        57,
+        -71,
+        57,
+        -28,
+        8,
+        -1
+      ],
+      "jones": [
+        -3,
+        9,
+        1,
+        -5,
+        13,
+        -23,
+        33,
+        -39,
+        42,
+        -38,
+        30,
+        -20,
+        10,
+        -4,
+        1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/"
+    ]
+  },
+  {
+    "id": "fresh-tie-12a_67-12a_136",
+    "family": "fresh_twelve_crossing_tie",
+    "expected": "inequivalent",
+    "label": "12a_67 / 12a_136",
+    "names": [
+      "12a_67",
+      "12a_136"
+    ],
+    "pair": [
+      [
+        5,
+        [
+          -1,
+          -3,
+          4,
+          -3,
+          -3,
+          -3,
+          -2,
+          -2,
+          4,
+          3,
+          3,
+          2,
+          -1,
+          2
+        ]
+      ],
+      [
+        5,
+        [
+          -1,
+          2,
+          -3,
+          -1,
+          2,
+          -3,
+          2,
+          4,
+          -3,
+          -3,
+          -3,
+          4
+        ]
+      ]
+    ],
+    "dt_names": [
+      "12a_67",
+      "12a_136"
+    ],
+    "polynomials": {
+      "alexander": [
+        0,
+        8,
+        -1,
+        8,
+        -26,
+        47,
+        -55,
+        47,
+        -26,
+        8,
+        -1
+      ],
+      "jones": [
+        -8,
+        4,
+        -1,
+        4,
+        -10,
+        19,
+        -27,
+        33,
+        -35,
+        32,
+        -26,
+        18,
+        -9,
+        4,
+        -1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/"
+    ]
+  },
+  {
+    "id": "fresh-tie-12a_71-12a_416",
+    "family": "fresh_twelve_crossing_tie",
+    "expected": "inequivalent",
+    "label": "12a_71 / 12a_416",
+    "names": [
+      "12a_71",
+      "12a_416"
+    ],
+    "pair": [
+      [
+        5,
+        [
+          -1,
+          4,
+          -3,
+          4,
+          2,
+          -3,
+          2,
+          2,
+          2,
+          -1,
+          -3,
+          2
+        ]
+      ],
+      [
+        5,
+        [
+          -1,
+          2,
+          -3,
+          4,
+          -1,
+          4,
+          -3,
+          4,
+          2,
+          -3,
+          4,
+          4
+        ]
+      ]
+    ],
+    "dt_names": [
+      "12a_71",
+      "12a_416"
+    ],
+    "polynomials": {
+      "alexander": [
+        0,
+        8,
+        -1,
+        8,
+        -25,
+        44,
+        -51,
+        44,
+        -25,
+        8,
+        -1
+      ],
+      "jones": [
+        -4,
+        8,
+        -1,
+        4,
+        -9,
+        17,
+        -24,
+        30,
+        -33,
+        31,
+        -25,
+        18,
+        -10,
+        4,
+        -1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/"
+    ]
+  },
+  {
+    "id": "fresh-tie-12a_81-12a_401",
+    "family": "fresh_twelve_crossing_tie",
+    "expected": "inequivalent",
+    "label": "12a_81 / 12a_401",
+    "names": [
+      "12a_81",
+      "12a_401"
+    ],
+    "pair": [
+      [
+        6,
+        [
+          1,
+          2,
+          -3,
+          4,
+          4,
+          5,
+          5,
+          -4,
+          -3,
+          4,
+          -2,
+          5,
+          1,
+          -2,
+          -3
+        ]
+      ],
+      [
+        6,
+        [
+          1,
+          2,
+          -3,
+          2,
+          -1,
+          2,
+          -3,
+          2,
+          -4,
+          5,
+          -4,
+          -3,
+          4,
+          5,
+          5
+        ]
+      ]
+    ],
+    "dt_names": [
+      "12a_81",
+      "12a_401"
+    ],
+    "polynomials": {
+      "alexander": [
+        0,
+        6,
+        2,
+        -14,
+        38,
+        -51,
+        38,
+        -14,
+        2
+      ],
+      "jones": [
+        -4,
+        8,
+        -1,
+        4,
+        -8,
+        14,
+        -19,
+        23,
+        -25,
+        23,
+        -18,
+        13,
+        -7,
+        3,
+        -1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/"
+    ]
+  },
+  {
+    "id": "fresh-tie-12a_83-12a_397",
+    "family": "fresh_twelve_crossing_tie",
+    "expected": "inequivalent",
+    "label": "12a_83 / 12a_397",
+    "names": [
+      "12a_83",
+      "12a_397"
+    ],
+    "pair": [
+      [
+        6,
+        [
+          1,
+          -2,
+          3,
+          4,
+          1,
+          4,
+          5,
+          3,
+          5,
+          -2,
+          -4,
+          5,
+          3
+        ]
+      ],
+      [
+        6,
+        [
+          1,
+          -2,
+          3,
+          -4,
+          5,
+          2,
+          5,
+          2,
+          3,
+          -4,
+          2,
+          5,
+          1,
+          -2,
+          3
+        ]
+      ]
+    ],
+    "dt_names": [
+      "12a_83",
+      "12a_397"
+    ],
+    "polynomials": {
+      "alexander": [
+        0,
+        6,
+        -3,
+        20,
+        -48,
+        63,
+        -48,
+        20,
+        -3
+      ],
+      "jones": [
+        0,
+        12,
+        1,
+        -4,
+        10,
+        -17,
+        25,
+        -30,
+        33,
+        -30,
+        24,
+        -17,
+        9,
+        -4,
+        1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/"
+    ]
+  },
+  {
+    "id": "fresh-tie-12a_91-12a_111",
+    "family": "fresh_twelve_crossing_tie",
+    "expected": "inequivalent",
+    "label": "12a_91 / 12a_111",
+    "names": [
+      "12a_91",
+      "12a_111"
+    ],
+    "pair": [
+      [
+        5,
+        [
+          1,
+          2,
+          2,
+          1,
+          1,
+          -2,
+          -3,
+          4,
+          -3,
+          4,
+          2,
+          -3,
+          4,
+          4
+        ]
+      ],
+      [
+        5,
+        [
+          1,
+          2,
+          2,
+          1,
+          1,
+          -2,
+          -3,
+          4,
+          2,
+          -3,
+          4,
+          -3,
+          4,
+          4
+        ]
+      ]
+    ],
+    "dt_names": [
+      "12a_91",
+      "12a_111"
+    ],
+    "polynomials": {
+      "alexander": [
+        0,
+        8,
+        1,
+        -8,
+        26,
+        -47,
+        57,
+        -47,
+        26,
+        -8,
+        1
+      ],
+      "jones": [
+        -1,
+        11,
+        -1,
+        5,
+        -11,
+        20,
+        -27,
+        33,
+        -35,
+        32,
+        -26,
+        17,
+        -9,
+        4,
+        -1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/"
+    ]
+  },
+  {
+    "id": "fresh-tie-12a_101-12a_115",
+    "family": "fresh_twelve_crossing_tie",
+    "expected": "inequivalent",
+    "label": "12a_101 / 12a_115",
+    "names": [
+      "12a_101",
+      "12a_115"
+    ],
+    "pair": [
+      [
+        5,
+        [
+          1,
+          2,
+          2,
+          1,
+          1,
+          -2,
+          -3,
+          4,
+          -3,
+          2,
+          -3,
+          -3,
+          4,
+          -3
+        ]
+      ],
+      [
+        5,
+        [
+          1,
+          2,
+          2,
+          1,
+          1,
+          -2,
+          -3,
+          4,
+          -3,
+          -3,
+          2,
+          -3,
+          4,
+          -3
+        ]
+      ]
+    ],
+    "dt_names": [
+      "12a_101",
+      "12a_115"
+    ],
+    "polynomials": {
+      "alexander": [
+        0,
+        8,
+        1,
+        -7,
+        25,
+        -50,
+        63,
+        -50,
+        25,
+        -7,
+        1
+      ],
+      "jones": [
+        -5,
+        7,
+        -1,
+        4,
+        -11,
+        20,
+        -28,
+        35,
+        -36,
+        34,
+        -27,
+        18,
+        -10,
+        4,
+        -1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/"
+    ]
+  },
+  {
+    "id": "fresh-positive-9_12",
+    "family": "fresh_independent_positive",
+    "expected": "equivalent",
+    "label": "9_12",
+    "names": [
+      "9_12",
+      "9_12"
+    ],
+    "pair": [
+      [
+        5,
+        [
+          1,
+          1,
+          -2,
+          1,
+          3,
+          -2,
+          3,
+          4,
+          -3,
+          4
+        ]
+      ],
+      [
+        6,
+        [
+          -1,
+          2,
+          3,
+          3,
+          -4,
+          3,
+          -2,
+          1,
+          3,
+          -4,
+          -5,
+          4,
+          3,
+          -2,
+          3,
+          -4,
+          3,
+          5,
+          2
+        ]
+      ]
+    ],
+    "vogel_as_printed": [
+      6,
+      [
+        -1,
+        2,
+        3,
+        3,
+        -4,
+        3,
+        -2,
+        1,
+        3,
+        -4,
+        -5,
+        4,
+        3,
+        -2,
+        3,
+        -4,
+        3,
+        5,
+        2
+      ]
+    ],
+    "mirror_alignment": "as_printed",
+    "symmetry_type": "reversible",
+    "dt_source": "iaigfdihbaec.000011101",
+    "polynomials": {
+      "alexander": [
+        0,
+        4,
+        -2,
+        9,
+        -13,
+        9,
+        -2
+      ],
+      "jones": [
+        -1,
+        8,
+        1,
+        -2,
+        4,
+        -5,
+        6,
+        -6,
+        5,
+        -3,
+        2,
+        -1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/",
+      "https://snappy.computop.org/spherogram.html"
+    ]
+  },
+  {
+    "id": "fresh-positive-9_13",
+    "family": "fresh_independent_positive",
+    "expected": "equivalent",
+    "label": "9_13",
+    "names": [
+      "9_13",
+      "9_13"
+    ],
+    "pair": [
+      [
+        4,
+        [
+          1,
+          1,
+          1,
+          1,
+          2,
+          -1,
+          2,
+          2,
+          3,
+          -2,
+          3
+        ]
+      ],
+      [
+        6,
+        [
+          -1,
+          -2,
+          3,
+          3,
+          3,
+          4,
+          3,
+          5,
+          -4,
+          3,
+          2,
+          1,
+          3,
+          -2,
+          3,
+          4,
+          3,
+          -5,
+          2,
+          -4,
+          3
+        ]
+      ]
+    ],
+    "vogel_as_printed": [
+      6,
+      [
+        -1,
+        -2,
+        3,
+        3,
+        3,
+        4,
+        3,
+        5,
+        -4,
+        3,
+        2,
+        1,
+        3,
+        -2,
+        3,
+        4,
+        3,
+        -5,
+        2,
+        -4,
+        3
+      ]
+    ],
+    "mirror_alignment": "as_printed",
+    "symmetry_type": "reversible",
+    "dt_source": "iaifehigabdc.000001111",
+    "polynomials": {
+      "alexander": [
+        0,
+        4,
+        4,
+        -9,
+        11,
+        -9,
+        4
+      ],
+      "jones": [
+        2,
+        11,
+        1,
+        -2,
+        4,
+        -5,
+        7,
+        -6,
+        5,
+        -4,
+        2,
+        -1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/",
+      "https://snappy.computop.org/spherogram.html"
+    ]
+  },
+  {
+    "id": "fresh-positive-9_14",
+    "family": "fresh_independent_positive",
+    "expected": "equivalent",
+    "label": "9_14",
+    "names": [
+      "9_14",
+      "9_14"
+    ],
+    "pair": [
+      [
+        5,
+        [
+          -1,
+          -1,
+          -2,
+          1,
+          3,
+          -2,
+          3,
+          -4,
+          3,
+          -4
+        ]
+      ],
+      [
+        6,
+        [
+          1,
+          -2,
+          -3,
+          4,
+          -3,
+          2,
+          4,
+          -1,
+          -3,
+          4,
+          5,
+          -4,
+          -3,
+          2,
+          -3,
+          4,
+          -3,
+          -5,
+          -2
+        ]
+      ]
+    ],
+    "vogel_as_printed": [
+      6,
+      [
+        -1,
+        2,
+        3,
+        -4,
+        3,
+        -2,
+        -4,
+        1,
+        3,
+        -4,
+        -5,
+        4,
+        3,
+        -2,
+        3,
+        -4,
+        3,
+        5,
+        2
+      ]
+    ],
+    "mirror_alignment": "reflected",
+    "symmetry_type": "reversible",
+    "dt_source": "iaigfhicbaed.001001101",
+    "polynomials": {
+      "alexander": [
+        0,
+        4,
+        2,
+        -9,
+        15,
+        -9,
+        2
+      ],
+      "jones": [
+        -6,
+        3,
+        1,
+        -2,
+        3,
+        -5,
+        6,
+        -6,
+        6,
+        -4,
+        3,
+        -1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/",
+      "https://snappy.computop.org/spherogram.html"
+    ]
+  },
+  {
+    "id": "fresh-positive-9_15",
+    "family": "fresh_independent_positive",
+    "expected": "equivalent",
+    "label": "9_15",
+    "names": [
+      "9_15",
+      "9_15"
+    ],
+    "pair": [
+      [
+        5,
+        [
+          -1,
+          -1,
+          -1,
+          -2,
+          1,
+          3,
+          -2,
+          -4,
+          3,
+          -4
+        ]
+      ],
+      [
+        6,
+        [
+          1,
+          -2,
+          3,
+          -4,
+          5,
+          4,
+          -3,
+          -2,
+          -1,
+          -2,
+          3,
+          -2,
+          -4,
+          -2,
+          -5,
+          3,
+          -4
+        ]
+      ]
+    ],
+    "vogel_as_printed": [
+      6,
+      [
+        -1,
+        2,
+        -3,
+        4,
+        -5,
+        -4,
+        3,
+        2,
+        1,
+        2,
+        -3,
+        2,
+        4,
+        2,
+        5,
+        -3,
+        4
+      ]
+    ],
+    "mirror_alignment": "reflected",
+    "symmetry_type": "reversible",
+    "dt_source": "iaigiehcbafd.010011101",
+    "polynomials": {
+      "alexander": [
+        0,
+        4,
+        -2,
+        10,
+        -15,
+        10,
+        -2
+      ],
+      "jones": [
+        -8,
+        1,
+        -1,
+        2,
+        -4,
+        6,
+        -6,
+        7,
+        -6,
+        4,
+        -2,
+        1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/",
+      "https://snappy.computop.org/spherogram.html"
+    ]
+  },
+  {
+    "id": "fresh-positive-9_16",
+    "family": "fresh_independent_positive",
+    "expected": "equivalent",
+    "label": "9_16",
+    "names": [
+      "9_16",
+      "9_16"
+    ],
+    "pair": [
+      [
+        3,
+        [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          -1,
+          2,
+          2,
+          2
+        ]
+      ],
+      [
+        4,
+        [
+          -1,
+          2,
+          3,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          -3,
+          2,
+          2,
+          2
+        ]
+      ]
+    ],
+    "vogel_as_printed": [
+      4,
+      [
+        -1,
+        2,
+        3,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        -3,
+        2,
+        2,
+        2
+      ]
+    ],
+    "mirror_alignment": "as_printed",
+    "symmetry_type": "reversible",
+    "dt_source": "iaiEHIFGADCB.111110000",
+    "polynomials": {
+      "alexander": [
+        0,
+        6,
+        2,
+        -5,
+        8,
+        -9,
+        8,
+        -5,
+        2
+      ],
+      "jones": [
+        3,
+        12,
+        1,
+        -1,
+        4,
+        -5,
+        6,
+        -7,
+        6,
+        -5,
+        3,
+        -1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/",
+      "https://snappy.computop.org/spherogram.html"
+    ]
+  },
+  {
+    "id": "fresh-positive-9_17",
+    "family": "fresh_independent_positive",
+    "expected": "equivalent",
+    "label": "9_17",
+    "names": [
+      "9_17",
+      "9_17"
+    ],
+    "pair": [
+      [
+        4,
+        [
+          -1,
+          2,
+          -1,
+          2,
+          2,
+          2,
+          -3,
+          2,
+          -3
+        ]
+      ],
+      [
+        4,
+        [
+          1,
+          -2,
+          3,
+          -2,
+          1,
+          -2,
+          1,
+          -3,
+          1,
+          1,
+          -2
+        ]
+      ]
+    ],
+    "vogel_as_printed": [
+      4,
+      [
+        -1,
+        2,
+        -3,
+        2,
+        -1,
+        2,
+        -1,
+        3,
+        -1,
+        -1,
+        2
+      ]
+    ],
+    "mirror_alignment": "reflected",
+    "symmetry_type": "reversible",
+    "dt_source": "iaiFGHICAEBD.100110110",
+    "polynomials": {
+      "alexander": [
+        0,
+        6,
+        1,
+        -5,
+        9,
+        -9,
+        9,
+        -5,
+        1
+      ],
+      "jones": [
+        -3,
+        6,
+        1,
+        -2,
+        4,
+        -5,
+        6,
+        -7,
+        6,
+        -4,
+        3,
+        -1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/",
+      "https://snappy.computop.org/spherogram.html"
+    ]
+  },
+  {
+    "id": "fresh-positive-9_18",
+    "family": "fresh_independent_positive",
+    "expected": "equivalent",
+    "label": "9_18",
+    "names": [
+      "9_18",
+      "9_18"
+    ],
+    "pair": [
+      [
+        4,
+        [
+          1,
+          1,
+          1,
+          2,
+          -1,
+          2,
+          2,
+          2,
+          3,
+          -2,
+          3
+        ]
+      ],
+      [
+        6,
+        [
+          1,
+          -2,
+          3,
+          -4,
+          3,
+          2,
+          -1,
+          3,
+          4,
+          3,
+          5,
+          3,
+          -4,
+          3,
+          2,
+          3,
+          4,
+          3,
+          -5,
+          3,
+          -2
+        ]
+      ]
+    ],
+    "vogel_as_printed": [
+      6,
+      [
+        -1,
+        2,
+        -3,
+        4,
+        -3,
+        -2,
+        1,
+        -3,
+        -4,
+        -3,
+        -5,
+        -3,
+        4,
+        -3,
+        -2,
+        -3,
+        -4,
+        -3,
+        5,
+        -3,
+        2
+      ]
+    ],
+    "mirror_alignment": "reflected",
+    "symmetry_type": "reversible",
+    "dt_source": "iaiCFAHGIBDE.001000111",
+    "polynomials": {
+      "alexander": [
+        0,
+        4,
+        4,
+        -10,
+        13,
+        -10,
+        4
+      ],
+      "jones": [
+        2,
+        11,
+        1,
+        -2,
+        5,
+        -6,
+        7,
+        -7,
+        6,
+        -4,
+        2,
+        -1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/",
+      "https://snappy.computop.org/spherogram.html"
+    ]
+  },
+  {
+    "id": "fresh-positive-9_19",
+    "family": "fresh_independent_positive",
+    "expected": "equivalent",
+    "label": "9_19",
+    "names": [
+      "9_19",
+      "9_19"
+    ],
+    "pair": [
+      [
+        5,
+        [
+          -1,
+          2,
+          -1,
+          2,
+          2,
+          3,
+          -2,
+          -4,
+          3,
+          -4
+        ]
+      ],
+      [
+        6,
+        [
+          1,
+          2,
+          3,
+          2,
+          -4,
+          -1,
+          -3,
+          5,
+          -4,
+          -3,
+          2,
+          -3,
+          2,
+          4,
+          -3,
+          -5,
+          4,
+          -3,
+          2
+        ]
+      ]
+    ],
+    "vogel_as_printed": [
+      6,
+      [
+        -1,
+        -2,
+        -3,
+        -2,
+        4,
+        1,
+        3,
+        -5,
+        4,
+        3,
+        -2,
+        3,
+        -2,
+        -4,
+        3,
+        5,
+        -4,
+        3,
+        -2
+      ]
+    ],
+    "mirror_alignment": "reflected",
+    "symmetry_type": "reversible",
+    "dt_source": "iaiHGFIBCEAD.001110110",
+    "polynomials": {
+      "alexander": [
+        0,
+        4,
+        2,
+        -10,
+        17,
+        -10,
+        2
+      ],
+      "jones": [
+        -4,
+        5,
+        1,
+        -2,
+        4,
+        -6,
+        7,
+        -7,
+        6,
+        -4,
+        3,
+        -1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/",
+      "https://snappy.computop.org/spherogram.html"
+    ]
+  },
+  {
+    "id": "fresh-positive-9_20",
+    "family": "fresh_independent_positive",
+    "expected": "equivalent",
+    "label": "9_20",
+    "names": [
+      "9_20",
+      "9_20"
+    ],
+    "pair": [
+      [
+        4,
+        [
+          1,
+          1,
+          1,
+          -2,
+          1,
+          3,
+          -2,
+          3,
+          3
+        ]
+      ],
+      [
+        4,
+        [
+          1,
+          2,
+          -3,
+          2,
+          2,
+          2,
+          -1,
+          2,
+          2,
+          -3,
+          2
+        ]
+      ]
+    ],
+    "vogel_as_printed": [
+      4,
+      [
+        -1,
+        -2,
+        3,
+        -2,
+        -2,
+        -2,
+        1,
+        -2,
+        -2,
+        3,
+        -2
+      ]
+    ],
+    "mirror_alignment": "reflected",
+    "symmetry_type": "reversible",
+    "dt_source": "iaidehgaicfb.110101001",
+    "polynomials": {
+      "alexander": [
+        0,
+        6,
+        -1,
+        5,
+        -9,
+        11,
+        -9,
+        5,
+        -1
+      ],
+      "jones": [
+        0,
+        9,
+        1,
+        -2,
+        4,
+        -5,
+        7,
+        -7,
+        6,
+        -5,
+        3,
+        -1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/",
+      "https://snappy.computop.org/spherogram.html"
+    ]
+  },
+  {
+    "id": "fresh-positive-9_21",
+    "family": "fresh_independent_positive",
+    "expected": "equivalent",
+    "label": "9_21",
+    "names": [
+      "9_21",
+      "9_21"
+    ],
+    "pair": [
+      [
+        5,
+        [
+          -1,
+          -1,
+          -2,
+          1,
+          -2,
+          3,
+          -2,
+          -4,
+          3,
+          -4
+        ]
+      ],
+      [
+        6,
+        [
+          1,
+          2,
+          -3,
+          4,
+          -3,
+          2,
+          -1,
+          -3,
+          -4,
+          5,
+          -4,
+          -3,
+          2,
+          -3,
+          4,
+          -3,
+          -5,
+          -2,
+          -3
+        ]
+      ]
+    ],
+    "vogel_as_printed": [
+      6,
+      [
+        -1,
+        -2,
+        3,
+        -4,
+        3,
+        -2,
+        1,
+        3,
+        4,
+        -5,
+        4,
+        3,
+        -2,
+        3,
+        -4,
+        3,
+        5,
+        2,
+        3
+      ]
+    ],
+    "mirror_alignment": "reflected",
+    "symmetry_type": "reversible",
+    "dt_source": "iaiGFEHCIADB.110111000",
+    "polynomials": {
+      "alexander": [
+        0,
+        4,
+        -2,
+        11,
+        -17,
+        11,
+        -2
+      ],
+      "jones": [
+        -8,
+        1,
+        -1,
+        2,
+        -4,
+        6,
+        -7,
+        8,
+        -6,
+        5,
+        -3,
+        1
+      ]
+    },
+    "sources": [
+      "https://knotinfo.org/",
+      "https://snappy.computop.org/spherogram.html"
+    ]
+  }
+]

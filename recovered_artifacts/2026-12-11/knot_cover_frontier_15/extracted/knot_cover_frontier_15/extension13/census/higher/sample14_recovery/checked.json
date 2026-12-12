@@ -1,0 +1,15 @@
+{
+  "native_matches": [
+    {
+      "name": "14n_4330",
+      "degree": 6,
+      "matches_native": true
+    },
+    {
+      "name": "14n_5377",
+      "degree": 6,
+      "matches_native": true
+    }
+  ],
+  "selection": "the two original timeout cases; exact alternate triangulation using low_index"
+}

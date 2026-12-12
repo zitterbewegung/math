@@ -1,0 +1,562 @@
+{
+  "max_strand_tuples": 6000000,
+  "wall_s": 1.5340236900010495,
+  "rows": [
+    {
+      "id": "fresh-tie-12a_5-12a_343",
+      "checked_endpoints": 0,
+      "direct_polynomials": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fresh-tie-12a_7-12a_14",
+      "checked_endpoints": 0,
+      "direct_polynomials": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fresh-tie-12a_7-12a_417",
+      "checked_endpoints": 2,
+      "direct_polynomials": [
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            1
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            1
+          ],
+          [
+            [
+              2,
+              3,
+              0,
+              1,
+              4
+            ],
+            4
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fresh-tie-12a_13-12a_15",
+      "checked_endpoints": 2,
+      "direct_polynomials": [
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            13
+          ],
+          [
+            [
+              2,
+              3,
+              0,
+              1,
+              4
+            ],
+            8
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            13
+          ],
+          [
+            [
+              2,
+              3,
+              0,
+              1,
+              4
+            ],
+            12
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fresh-tie-12a_14-12a_417",
+      "checked_endpoints": 2,
+      "direct_polynomials": [
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            1
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            1
+          ],
+          [
+            [
+              2,
+              3,
+              0,
+              1,
+              4
+            ],
+            4
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fresh-tie-12a_24-12a_299",
+      "checked_endpoints": 2,
+      "direct_polynomials": [
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            7
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fresh-tie-12a_28-12a_799",
+      "checked_endpoints": 2,
+      "direct_polynomials": [
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            13
+          ],
+          [
+            [
+              2,
+              0,
+              1,
+              3,
+              4
+            ],
+            12
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            1
+          ],
+          [
+            [
+              1,
+              2,
+              0,
+              3,
+              4
+            ],
+            6
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fresh-tie-12a_30-12a_33",
+      "checked_endpoints": 2,
+      "direct_polynomials": [
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            9
+          ],
+          [
+            [
+              2,
+              3,
+              0,
+              1,
+              4
+            ],
+            12
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            9
+          ],
+          [
+            [
+              2,
+              3,
+              0,
+              1,
+              4
+            ],
+            8
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fresh-tie-12a_36-12a_694",
+      "checked_endpoints": 0,
+      "direct_polynomials": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fresh-tie-12a_41-12a_1116",
+      "checked_endpoints": 2,
+      "direct_polynomials": [
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            1
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            7
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fresh-tie-12a_44-12a_64",
+      "checked_endpoints": 0,
+      "direct_polynomials": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fresh-tie-12a_48-12a_60",
+      "checked_endpoints": 2,
+      "direct_polynomials": [
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            17
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            13
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fresh-tie-12a_59-12a_63",
+      "checked_endpoints": 2,
+      "direct_polynomials": [
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            5
+          ],
+          [
+            [
+              2,
+              3,
+              0,
+              1,
+              4
+            ],
+            4
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            5
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fresh-tie-12a_67-12a_136",
+      "checked_endpoints": 2,
+      "direct_polynomials": [
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            21
+          ],
+          [
+            [
+              2,
+              3,
+              0,
+              1,
+              4
+            ],
+            8
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            21
+          ],
+          [
+            [
+              2,
+              3,
+              0,
+              1,
+              4
+            ],
+            4
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fresh-tie-12a_71-12a_416",
+      "checked_endpoints": 2,
+      "direct_polynomials": [
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            5
+          ],
+          [
+            [
+              2,
+              3,
+              0,
+              1,
+              4
+            ],
+            4
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            1
+          ],
+          [
+            [
+              2,
+              3,
+              0,
+              1,
+              4
+            ],
+            4
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fresh-tie-12a_81-12a_401",
+      "checked_endpoints": 0,
+      "direct_polynomials": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fresh-tie-12a_83-12a_397",
+      "checked_endpoints": 0,
+      "direct_polynomials": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fresh-tie-12a_91-12a_111",
+      "checked_endpoints": 2,
+      "direct_polynomials": [
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            5
+          ],
+          [
+            [
+              2,
+              3,
+              0,
+              1,
+              4
+            ],
+            4
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            5
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fresh-tie-12a_101-12a_115",
+      "checked_endpoints": 0,
+      "direct_polynomials": [
+        null,
+        null
+      ]
+    }
+  ]
+}

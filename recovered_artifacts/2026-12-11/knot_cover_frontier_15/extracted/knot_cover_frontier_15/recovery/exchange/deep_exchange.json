@@ -1,0 +1,56 @@
+{
+  "max_total_block_length": 13,
+  "candidate_block_pairs": 415298,
+  "input_to_decomposition_conjugators": 251,
+  "results": [
+    {
+      "id": "exchange-8_4",
+      "neighbors_by_fingerprint": [
+        4,
+        4
+      ],
+      "certificate": null
+    },
+    {
+      "id": "exchange-8_8",
+      "neighbors_by_fingerprint": [
+        4,
+        4
+      ],
+      "certificate": null
+    },
+    {
+      "id": "exchange-8_11",
+      "neighbors_by_fingerprint": [
+        4,
+        4
+      ],
+      "certificate": null
+    },
+    {
+      "id": "exchange-8_13",
+      "neighbors_by_fingerprint": [
+        4,
+        4
+      ],
+      "certificate": null
+    },
+    {
+      "id": "exchange-8_14",
+      "neighbors_by_fingerprint": [
+        4,
+        4
+      ],
+      "certificate": null
+    },
+    {
+      "id": "exchange-8_15",
+      "neighbors_by_fingerprint": [
+        7,
+        4
+      ],
+      "certificate": null
+    }
+  ],
+  "seconds": 1.9020052870000654
+}

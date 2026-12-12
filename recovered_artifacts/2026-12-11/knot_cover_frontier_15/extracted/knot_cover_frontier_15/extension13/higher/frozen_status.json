@@ -1,0 +1,29 @@
+{
+  "status": "frozen",
+  "full_independent_H1_records": 58,
+  "complete_equal_count_pairs": [
+    [
+      "15n_16653",
+      "15n_17815"
+    ],
+    [
+      "15a_10817",
+      "15a_10847"
+    ],
+    [
+      "15a_5364",
+      "15a_5425"
+    ],
+    [
+      "15a_8110",
+      "15a_8218"
+    ]
+  ],
+  "equal_count_pairs_pending_in_this_auditor": [
+    [
+      "15a_10810",
+      "15a_10813"
+    ]
+  ],
+  "stopped_after_combined_release_check": true
+}

@@ -1,0 +1,205 @@
+{
+  "cases_sha256": "d5a14aaab388ed1d816c8808d320818ab25d3612ab8175657f278f8268b446a1",
+  "python": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "packages": {
+    "numpy": "2.5.5",
+    "sympy": "1.14.0",
+    "sage": "10.10"
+  },
+  "sage_enabled": true,
+  "preparation_seconds": 1.1727181669994025,
+  "seconds": 1.0,
+  "legacy_iterations": 1000,
+  "case_order_seed": 61583,
+  "aggregate": {
+    "portfolio": {
+      "n": 55,
+      "verified": 43,
+      "unknown": 12,
+      "verdicts": {
+        "equivalent": 22,
+        "inequivalent": 21
+      },
+      "methods": {
+        "diagram-bridge": 12,
+        "projective-class": 19,
+        "garside-closure": 1,
+        "moves": 2,
+        "common-stabilization": 7,
+        "quandle": 2
+      },
+      "discovery_total_s": 11.642844873003924,
+      "discovery_median_all_s": 0.051506249998055864,
+      "discovery_median_verified_s": 0.04393350600003032,
+      "replay_total_s": 0.5944160969884251,
+      "replay_median_verified_s": 0.010656293998181354
+    },
+    "legacy": {
+      "n": 55,
+      "verified": 24,
+      "unknown": 31,
+      "verdicts": {
+        "inequivalent": 21,
+        "equivalent": 3
+      },
+      "methods": {
+        "projective-class": 19,
+        "garside-closure": 1,
+        "moves": 2,
+        "quandle": 2
+      },
+      "discovery_total_s": 22.998321704002592,
+      "discovery_median_all_s": 0.5427551940010744,
+      "discovery_median_verified_s": 0.039175152000098024,
+      "replay_total_s": 0.45327162600005977,
+      "replay_median_verified_s": 0.015309632501157466
+    }
+  },
+  "families": {
+    "portfolio": {
+      "alexander_jones_tie": {
+        "n": 33,
+        "verified": 21,
+        "unknown": 12,
+        "verdicts": {
+          "inequivalent": 21
+        },
+        "methods": {
+          "projective-class": 19,
+          "quandle": 2
+        },
+        "discovery_total_s": 10.345088465004665,
+        "discovery_median_all_s": 0.048132802003237884,
+        "discovery_median_verified_s": 0.0427236859977711,
+        "replay_total_s": 0.39671364699461265,
+        "replay_median_verified_s": 0.015307849000237184
+      },
+      "independent_positive": {
+        "n": 10,
+        "verified": 10,
+        "unknown": 0,
+        "verdicts": {
+          "equivalent": 10
+        },
+        "methods": {
+          "diagram-bridge": 5,
+          "moves": 2,
+          "common-stabilization": 3
+        },
+        "discovery_total_s": 0.6004455309957848,
+        "discovery_median_all_s": 0.051296688499860466,
+        "discovery_median_verified_s": 0.051296688499860466,
+        "replay_total_s": 0.10167171099965344,
+        "replay_median_verified_s": 0.009853096500592073
+      },
+      "published_exchange": {
+        "n": 12,
+        "verified": 12,
+        "unknown": 0,
+        "verdicts": {
+          "equivalent": 12
+        },
+        "methods": {
+          "diagram-bridge": 7,
+          "garside-closure": 1,
+          "common-stabilization": 4
+        },
+        "discovery_total_s": 0.6973108770034742,
+        "discovery_median_all_s": 0.055216253000253346,
+        "discovery_median_verified_s": 0.055216253000253346,
+        "replay_total_s": 0.09603073899415904,
+        "replay_median_verified_s": 0.006938345501112053
+      }
+    },
+    "legacy": {
+      "alexander_jones_tie": {
+        "n": 33,
+        "verified": 21,
+        "unknown": 12,
+        "verdicts": {
+          "inequivalent": 21
+        },
+        "methods": {
+          "projective-class": 19,
+          "quandle": 2
+        },
+        "discovery_total_s": 10.580938256000081,
+        "discovery_median_all_s": 0.06486912200125516,
+        "discovery_median_verified_s": 0.04147756900056265,
+        "replay_total_s": 0.42532392499924754,
+        "replay_median_verified_s": 0.016027857000153745
+      },
+      "independent_positive": {
+        "n": 10,
+        "verified": 2,
+        "unknown": 8,
+        "verdicts": {
+          "equivalent": 2
+        },
+        "methods": {
+          "moves": 2
+        },
+        "discovery_total_s": 5.591755527006171,
+        "discovery_median_all_s": 0.5322013690001768,
+        "discovery_median_verified_s": 0.009796239000934293,
+        "replay_total_s": 0.017916101001901552,
+        "replay_median_verified_s": 0.008958050500950776
+      },
+      "published_exchange": {
+        "n": 12,
+        "verified": 1,
+        "unknown": 11,
+        "verdicts": {
+          "equivalent": 1
+        },
+        "methods": {
+          "garside-closure": 1
+        },
+        "discovery_total_s": 6.8256279209963395,
+        "discovery_median_all_s": 0.6039938670000993,
+        "discovery_median_verified_s": 0.011768554999434855,
+        "replay_total_s": 0.010031599998910679,
+        "replay_median_verified_s": 0.010031599998910679
+      }
+    }
+  },
+  "frozen_local_verified": 24,
+  "new_vs_frozen_local": [
+    "exchange-6_1",
+    "exchange-7_2",
+    "exchange-7_4",
+    "exchange-7_6",
+    "exchange-8_11",
+    "exchange-8_13",
+    "exchange-8_14",
+    "exchange-8_15",
+    "exchange-8_4",
+    "exchange-8_6",
+    "exchange-8_8",
+    "pos-5_2",
+    "pos-6_1",
+    "pos-7_2",
+    "pos-7_3",
+    "pos-7_4",
+    "pos-7_5",
+    "pos-7_6",
+    "pos-7_7"
+  ],
+  "lost_vs_frozen_local": [],
+  "unknown": [
+    "tie-11a_19-11a_25",
+    "tie-11a_2-11a_116",
+    "tie-11a_24-11a_26",
+    "tie-11a_252-11a_254",
+    "tie-11a_44-11a_47",
+    "tie-11a_57-11a_231",
+    "tie-11n_151-11n_152",
+    "tie-11n_35-11n_43",
+    "tie-11n_39-11n_45",
+    "tie-11n_40-11n_46",
+    "tie-11n_41-11n_47",
+    "tie-11n_73-11n_74"
+  ],
+  "stage_errors": []
+}

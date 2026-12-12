@@ -1,0 +1,9 @@
+case,n,derivations,first_derived,second_derived,private,seconds
+six,8,16,15,9,6,0.003831
+eight,10,24,23,21,8,0.021588
+inseparable,10,24,23,21,8,0.019785
+shared,15,31,30,18,12,0.054602
+repeated,21,58,57,39,18,0.399044
+four-controls,28,66,62,44,24,0.870408
+Full matrix-identity audit on n=8: {'derivations': 16, 'max_support': 4, 'evaluations': 36912, 'private': 6}, 0.866991s.
+All 63 nonzero contractions have rank four; 21 distinct hidden four-spaces have three nonsingular private pencil members.

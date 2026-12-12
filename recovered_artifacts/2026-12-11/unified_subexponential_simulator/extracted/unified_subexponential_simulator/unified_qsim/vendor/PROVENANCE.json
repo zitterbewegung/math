@@ -1,0 +1,92 @@
+{
+  "origin_archive": "iqp_algebra_research.zip",
+  "library_file_id": "libfile_fde3_f-e63caf9588408191be1de55629c1098c_2ee6d50be8bc819199a0016a10fe3e91",
+  "byte_preserved": true,
+  "runtime_note": "bootstrap is replaced by an inert namespaced shim; other originals execute with namespaced dependency imports. Historical portfolio APIs are not exposed.",
+  "files": [
+    {
+      "module": "compiler",
+      "file": "originals/compiler.py",
+      "sha256": "16cf70543d2374d5903dc8453ed244549b446342413a3be45c1bdaec3daee02c",
+      "bytes": 7241,
+      "source_archive_member": "iqp_algebra/compiler.py"
+    },
+    {
+      "module": "backend",
+      "file": "originals/backend.py",
+      "sha256": "89dac06882f23a6748bd150eb515255b3fee2e981080cdea687c8b2e144243a3",
+      "bytes": 16309,
+      "source_archive_member": "iqp_algebra/backend.py"
+    },
+    {
+      "module": "lagrangian",
+      "file": "originals/lagrangian.py",
+      "sha256": "f8a7fbb5d081cc1042963deac5e00c23d0b8969d4685608b77b38fff93628d68",
+      "bytes": 4886,
+      "source_archive_member": "iqp_algebra/lagrangian.py"
+    },
+    {
+      "module": "bootstrap",
+      "file": "originals/bootstrap.py",
+      "sha256": "d89b47dd3486d4555b583f2a10239460bd0d44edb841dbc311b37ff442633ed9",
+      "bytes": 690,
+      "source_archive_member": "iqp_algebra/bootstrap.py"
+    },
+    {
+      "module": "families",
+      "file": "originals/families.py",
+      "sha256": "c17c8a42eee4982860191cdf39c0a288c0259e167fcd44769825e6068bd4a707",
+      "bytes": 3997,
+      "source_archive_member": "iqp_algebra/families.py"
+    },
+    {
+      "module": "algebra",
+      "file": "originals/algebra.py",
+      "sha256": "b3ce4bb5ff7b83023baf9546d6340bfc0e7a3be235b4d8e26de8c9a6d118ed2e",
+      "bytes": 7433,
+      "source_archive_member": "iqp_algebra/prior_iqp_overlap.zip!/iqp_overlap/prior_iqp_recursive.zip!/iqp_recursive/legacy/iqp_hidden_coherent/previous/algebra.py"
+    },
+    {
+      "module": "circuits",
+      "file": "originals/circuits.py",
+      "sha256": "c78c9523442aa41e93827c33b71f69355a24fa946a348188026a170ece7a228a",
+      "bytes": 3406,
+      "source_archive_member": "iqp_algebra/prior_iqp_overlap.zip!/iqp_overlap/prior_iqp_recursive.zip!/iqp_recursive/legacy/iqp_hidden_coherent/previous/circuits.py"
+    },
+    {
+      "module": "instruments",
+      "file": "originals/instruments.py",
+      "sha256": "e375ca972183426b40edc7c1bca4662f693094c74dcac97423839c52e69d1129",
+      "bytes": 13834,
+      "source_archive_member": "iqp_algebra/prior_iqp_overlap.zip!/iqp_overlap/prior_iqp_recursive.zip!/iqp_recursive/legacy/iqp_hidden_coherent/previous/instruments.py"
+    },
+    {
+      "module": "iqp",
+      "file": "originals/iqp.py",
+      "sha256": "159faf9df8f7b2399c0b5b459dc71df821a22b41ddb2db58bd07254860b0af61",
+      "bytes": 2260,
+      "source_archive_member": "iqp_algebra/prior_iqp_overlap.zip!/iqp_overlap/prior_iqp_recursive.zip!/iqp_recursive/legacy/iqp_hidden_coherent/previous/iqp.py"
+    },
+    {
+      "module": "hidden",
+      "file": "originals/hidden.py",
+      "sha256": "e92aab8ab65b9c4b77288b2fce1bc1207a08061045e2a11430b4b328011023b1",
+      "bytes": 7957,
+      "source_archive_member": "iqp_algebra/prior_iqp_overlap.zip!/iqp_overlap/prior_iqp_recursive.zip!/iqp_recursive/legacy/iqp_hidden_coherent/hidden.py"
+    },
+    {
+      "module": "shared",
+      "file": "originals/shared.py",
+      "sha256": "eb030b0a65a13dae98c29ddd90b264356735852ae9b322ba104de8c9823edd92",
+      "bytes": 7234,
+      "source_archive_member": "iqp_algebra/prior_iqp_overlap.zip!/iqp_overlap/prior_iqp_recursive.zip!/iqp_recursive/shared.py"
+    },
+    {
+      "module": "overlap",
+      "file": "originals/overlap.py",
+      "sha256": "175a86a3ce4f59d9e810a0b5c8c37b2d2ac263c55972654afea53711ce845baa",
+      "bytes": 6664,
+      "source_archive_member": "iqp_algebra/prior_iqp_overlap.zip!/iqp_overlap/overlap.py"
+    }
+  ]
+}

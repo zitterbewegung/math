@@ -1,0 +1,93 @@
+{
+  "suite": "test_complete_distribution_in_public_coordinates (test_integration.IntegrationChecks.test_complete_distribution_in_public_coordinates) ... ok\ntest_incomplete_contraction_never_produces_false_acceptance (test_integration.IntegrationChecks.test_incomplete_contraction_never_produces_false_acceptance) ... ok\ntest_invalid_inverse_and_public_phase_rejected (test_integration.IntegrationChecks.test_invalid_inverse_and_public_phase_rejected) ... ok\ntest_optional_unified_device (test_integration.IntegrationChecks.test_optional_unified_device) ... ok\ntest_prototype_compatibility_and_degree_four_with_ancilla (test_integration.IntegrationChecks.test_prototype_compatibility_and_degree_four_with_ancilla) ... ok\ntest_quadratic_obstruction_and_affine_success (test_integration.IntegrationChecks.test_quadratic_obstruction_and_affine_success) ... ok\ntest_zero_controls (test_integration.IntegrationChecks.test_zero_controls) ... ok\ntest_10_wire_1024_exact_laws_and_gauss_sign (test_latest.LatestChecks.test_10_wire_1024_exact_laws_and_gauss_sign) ... ok\ntest_connected_19_wire_independent_full_walsh (test_latest.LatestChecks.test_connected_19_wire_independent_full_walsh) ... ok\ntest_connected_28_wire_independent_local_walsh (test_latest.LatestChecks.test_connected_28_wire_independent_local_walsh) ... ok\ntest_fallback_budget_and_supported_only_mode (test_latest.LatestChecks.test_fallback_budget_and_supported_only_mode) ... ok\ntest_forced_pfaffian_and_quadratic_degree_guard (test_latest.LatestChecks.test_forced_pfaffian_and_quadratic_degree_guard) ... ok\ntest_isolated_loader (test_latest.LatestChecks.test_isolated_loader) ... ok\ntest_quadratic_and_empty (test_latest.LatestChecks.test_quadratic_and_empty) ... ok\ntest_supplied_route_preserved (test_latest.LatestChecks.test_supplied_route_preserved) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 1.438s\n\nOK\n",
+  "run_28": {
+    "original_wires": 28,
+    "source_terms": 1812,
+    "methods": [
+      "rank",
+      "sparse"
+    ],
+    "possible_six_pfaffians": 376740,
+    "sparse_vectors": 3682,
+    "pfaffian_prepass": 0,
+    "residual_controls": 4,
+    "eliminated_private": 24,
+    "fibre_metadata": {
+      "modules": [
+        {
+          "local_controls": 2,
+          "sign_truth_table": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gauss_anf": [],
+          "private_dimension": 8
+        },
+        {
+          "local_controls": 2,
+          "sign_truth_table": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gauss_anf": [],
+          "private_dimension": 8
+        },
+        {
+          "local_controls": 2,
+          "sign_truth_table": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gauss_anf": [],
+          "private_dimension": 8
+        }
+      ],
+      "conditional_degree": 2,
+      "dual_terms": 381,
+      "method": "rank-filter",
+      "draws": 540,
+      "threshold": 8,
+      "preparation_seconds": 0.10882412099999783,
+      "failed_candidates": []
+    },
+    "route": "full-fibre",
+    "compilation_seconds": 0.1092204279998441,
+    "fixture": "path3",
+    "sampling_seconds": 0.012733210000078543,
+    "shots": 200,
+    "classical_shots": 200,
+    "pennylane_shots": 0,
+    "peak_sampling_wires": 0,
+    "first_outputs": [
+      73325123,
+      243532245,
+      113773588,
+      56278079,
+      108561417,
+      19281671,
+      176379594,
+      22513643
+    ],
+    "probability_zero": "0",
+    "signed_amplitude_zero": [
+      0,
+      16
+    ]
+  },
+  "checks": {
+    "tests_passed": 15,
+    "signed_and_probability_outcomes_10": 1024,
+    "selected_19": 512,
+    "selected_28": 128
+  },
+  "environment": {
+    "pennylane": "0.45.1",
+    "unified_port": "0.2.0"
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "baseline": {
+    "name": "quantum_simulator_aggregation_2026-12-10.zip",
+    "library_file_id": "libfile_fde3_f-c549a8ea922c8191a99ef882a40a062c_2ee6d50be8bc819199a0016a10fe3e91",
+    "backing_file_id": "file_0000000058e48212bae6fa943a17a21d",
+    "version": "0",
+    "modified_at": "2026-12-10T22:15:56.355796Z",
+    "path": "/quantum_simulator_aggregation_2026-12-10.zip",
+    "archive_sha256": "ec3c300c90cc0dd8c98fb4b2aa847d35a55ff90417fe9273f1e87b5b7782791f",
+    "included_members": {
+      "README.md": "d47bb818aff30a715ecbc355ac6d05865f2bab9ea8f1657e6b7c7fb576202a61",
+      "quantum_simulator_benchmarks_2026-12-10.csv": "464722010c713b2b41a4346cc1203cf0f3d842d5e66daf79528cb1c39a50a6b8",
+      "benchmark_records.json": "af72a68aae679b8f0e2c742ad18f774330d4d953e59468b60555fe43f6d45264",
+      "claims_ledger.csv": "4b1f2609f481810614d4af1953c5faed390238ca830b44080f7d3cbf27e24057",
+      "source_index.md": "bfa290c7df2cdfe74fc2542bd0bacfbe5b6cd2cc788f179bd95e78f0bbf316de",
+      "sources.json": "bc9a82e985471f375439169de343d62fffac50064c841fd5275e05289b8613f3",
+      "quantum_simulator_aggregation_2026-12-10.md": "8cb066ed34446392b470af3b54d685246b7e6a12f3a05756aaafd1219d7e9f5b"
+    }
+  },
+  "modules": {
+    "name": "iqp_benchmark_matrix_modules.zip",
+    "library_file_id": "libfile_fde3_f-5111dc8fb5888191bac0ca6c0f8e88eb_2ee6d50be8bc819199a0016a10fe3e91",
+    "backing_file_id": "file_000000008bc08212bdcdab6ea90b8a83",
+    "version": "0",
+    "modified_at": "2026-12-11T16:09:49.456733Z",
+    "path": "/iqp_benchmark_matrix_modules.zip",
+    "archive_sha256": "8f9d2ceb29c8149cbcf9b19f84a9ca76ab4e8a8057d79916e962f1968f9cf6c9",
+    "included_members": {
+      "REPORT.md": "aefe158545b0fe326d2aabc8b517ec533572d8e255164e9319443c6b989a3296",
+      "module/RESULTS.md": "7d250edcc74d01f9f3538ccf3724364f93396e38927e639f1bcf5a6834a3d128",
+      "module/archived_matrix_timings.csv": "dea5ddd7529508e237f8c3cf8f7b07f20130a6382fce15dbb60f76b331038eda",
+      "module/environment_packages.txt": "cba4af65a0bb4dddb31095989f05ddc05f2e69d90528c80d93ca56123792c76d",
+      "module/results/comparison.csv": "662019f4bbf495c1850fc2830452cd170a2be867d8fb8ed124ac91129943bcc3",
+      "module/results/warm_support.json": "044cc1cc388856349068516be8d6232e2b4e8af04b9df4a0f5f7ccdbddec92ce"
+    }
+  },
+  "geometry": {
+    "name": "iqp_geometry_research.zip",
+    "library_file_id": "libfile_fde3_f-c2810abfbb8081919f1dac69ade489e8_2ee6d50be8bc819199a0016a10fe3e91",
+    "backing_file_id": "file_000000003d348212865af6964f6c536d",
+    "version": "0",
+    "modified_at": "2026-12-11T06:16:58.936497Z",
+    "path": "/iqp_geometry_research.zip",
+    "archive_sha256": "f038fcdd0bc4f2986bc8d91ec9d6004fc6486277f3d53cc13f109248d32b9ea6",
+    "included_members": {
+      "iqp_geometry/REPORT.md": "8533d55028936b604449205b23798011c3bddaa7c49350de024beaa1ae42632b",
+      "iqp_geometry/benchmark.csv": "dea5ddd7529508e237f8c3cf8f7b07f20130a6382fce15dbb60f76b331038eda",
+      "iqp_geometry/verify.log": "b94e1b04b5b679b1005024462edf33274b7b91772712237b38027ae5c5f2c2ac",
+      "iqp_geometry/large_audit.log": "963bbf35778abba2ed3b66d16f2becfe72ebae76527873d32b7b3683cbfd5adb"
+    }
+  },
+  "hidden": {
+    "name": "iqp_hidden_coordinate_benchmark.zip",
+    "library_file_id": "libfile_fde3_f-99eee0aefd50819193ed433064cdf32b_2ee6d50be8bc819199a0016a10fe3e91",
+    "backing_file_id": "file_000000004c288212ab78bf5998beb012",
+    "version": "0",
+    "modified_at": "2026-12-11T06:04:06.438391Z",
+    "path": "/iqp_hidden_coordinate_benchmark.zip",
+    "archive_sha256": "14cf82c588f74735468bea2b2e53d3674b9bd55c59e7243ea529f8a7f769018e",
+    "included_members": {
+      "bench/METHOD.md": "e78551d7230991075f3abfd955e49853694ba87e185ab36991ba0eb1244da714",
+      "bench/RESULTS.md": "62e06ae5afbbc4c008a4cfbbe6be16d094a43862ce7b73e38e874e5493bb8433",
+      "bench/results/comparison.csv": "63ef635e0699934709efb3ce1b8ab19701cdd8fb38e6e40800f8bd896ed56cb9",
+      "bench/results/environment.json": "7e5dababe197dbd1939da1c71386809cd9ff0b978bb965307b27ab24fe77eb45",
+      "bench/results/support_checks.json": "25fafa51b570d29a6514d44a0297520d9e6a027e1e4b6fa76ac327db76589e69",
+      "bench/results/repeat20_a/summary.jsonl": "38c265b7f39fe53cb2bbb5a17988da87c5c539b274554660e3bba052988c049d",
+      "bench/results/repeat20_b/summary.jsonl": "985f9b73e375fc9541dc4b7da41ff1fbf60ddab9aca9e0396d19c9abf4b89339"
+    }
+  },
+  "fibre": {
+    "name": "pennylane_iqp_signed_fibre_update.zip",
+    "library_file_id": "libfile_fde3_f-82bea52122e08191bc1d1d2028e3d749_2ee6d50be8bc819199a0016a10fe3e91",
+    "backing_file_id": "file_00000000d5348212883f33588aa9b01f",
+    "version": "0",
+    "modified_at": "2026-12-11T05:16:03.414675Z",
+    "path": "/pennylane_iqp_signed_fibre_update.zip",
+    "archive_sha256": "e74bfe00f218eba21dc7bddafa09b58cfd3cf4bda495a5ca716ec2803731d11d",
+    "included_members": {
+      "pennylane_iqp_fibre_integration/README.md": "a27c2b124e5005b7d73ca7881c2c75d67ed1845e2549c6408c9ae9987381ad54",
+      "pennylane_iqp_fibre_integration/verification_results.json": "f1b94ce80d3ca9adece75dffcc6a5eec274920d24fbdbe56b027c052110618b8"
+    }
+  },
+  "practical": {
+    "name": "quantum_simulator_practical_benchmark.zip",
+    "library_file_id": "libfile_fde3_f-7cb5d4b55a748191b1e51c6e9658cf64_2ee6d50be8bc819199a0016a10fe3e91",
+    "backing_file_id": "file_00000000ddb48212902009334505e483",
+    "version": "0",
+    "modified_at": "2026-12-11T00:24:15.340621Z",
+    "path": "/quantum_simulator_practical_benchmark.zip",
+    "archive_sha256": "c23b3550a1b723159dc351f5d9ae69c291a5675a1371dee65a850d605c6a7aec",
+    "included_members": {
+      "REPORT.md": "d5039a1313d55baa70b8460c89f273df5091a8617a9c5b3d3bb6f3a672220893",
+      "archived_subset.csv": "3e08f2d60f47cf6539fdb38aa875638c4cd213c6f83fa5256260ffbe75b8f394",
+      "results/summary.csv": "b0049766b945bcb10823ef816ca21b70cef10f9fb6ed2143944fd5e517a1fa8e",
+      "results/trials.csv": "49e69af334d3606a6738e58bc942969e5eeca572836b2fdc1d7aae68a088955c",
+      "results/environment.json": "915b605e15b6507aa740cfd7272414dfdce0fe7a9adca2812c3cbbe7f7824d38",
+      "order_check/summary.csv": "a7914dbcf467491b85770975e9ce748e667976641a10b75035939bf51c74183c",
+      "order_check/trials.csv": "ecb7508d4e73825786fa25c6d50df84beb3c1fcd21ae01a08869b2b9f2ba3915",
+      "order_check/environment.json": "915b605e15b6507aa740cfd7272414dfdce0fe7a9adca2812c3cbbe7f7824d38",
+      "stim_check/summary.csv": "65b49bebf403c8f192a19d4aa9b79ceefd6438877937ecd4d0beaeb9990d7bf3",
+      "stim_check/trials.csv": "4ef84f45ccb3391d2237f2df1654fd6943945793b9a3e129abe9f7faac72c5d2",
+      "stim_check/environment.json": "915b605e15b6507aa740cfd7272414dfdce0fe7a9adca2812c3cbbe7f7824d38"
+    }
+  },
+  "width": {
+    "name": "unified_subexponential_simulator.zip",
+    "library_file_id": "libfile_fde3_f-dfe75fb4f82c8191b0c7eb0b4861c29f_2ee6d50be8bc819199a0016a10fe3e91",
+    "backing_file_id": "file_00000000c57082129613dd35124dd393",
+    "version": "0",
+    "modified_at": "2026-12-11T05:29:09.952069Z",
+    "path": "/unified_subexponential_simulator.zip",
+    "archive_sha256": "32318d52cac7f6c0de7e1cbc93da70d666bb29882c008d468c87fb6cec298a87",
+    "included_members": {
+      "unified_subexponential_simulator/README.md": "00524d6533be90823904bb985eaf97ef7782d49ebd4fcf130d7864ef3e96c1ff",
+      "unified_subexponential_simulator/RESEARCH.md": "4fadacd757398edaf60437db4aa2d426e0c69584fab3bce51914044d7cccd73d",
+      "unified_subexponential_simulator/research/PRIOR_ART.md": "96563b86fe1e5a0b3530fb0cd8a73ab4ff4d4f5d42920522f2fb2033b10f4f2b",
+      "unified_subexponential_simulator/results/environment.json": "ae32b777d5c4a473198a012a8ceddb219e03340b30c885244b6c3c0aa32bc874",
+      "unified_subexponential_simulator/results/hidden_colours.csv": "e7face8357d2000c00b8b9c574e46cc070d8ade8a29b18843f6d0cefa5531286",
+      "unified_subexponential_simulator/results/grid_benchmarks.csv": "1abbb01d1532a77cacb88bb583179d24381214508cad002d3ef58868de420e1a",
+      "unified_subexponential_simulator/results/historical_controls.csv": "e8b09a865beacff7b75f747e33e25ef6c119374054096cbe451dd6b8e85d4958",
+      "unified_subexponential_simulator/results/supplied_grid_reference.csv": "c1b49a20f90a7ba7021c376cf76d2f6013110cf982931e2617853f66b13d7afd",
+      "unified_subexponential_simulator/results/width_ablation.csv": "b1e8db71de3347a2ddfcc21b40fad5039dcfd4035c582436ea7b0b35a021b8d3",
+      "unified_subexponential_simulator/results/random_controls.json": "a91259b8f6b5fe2568b042bf66f26d5507f460b2a5356f8300b76c20e69de218",
+      "unified_subexponential_simulator/results/sample_prefix_check.json": "e3cca99ad8aaa9055a3766ff1357bc076148747cf41c06986ddefe352a39528c",
+      "unified_subexponential_simulator/results/hidden_events_check.log": "c09deea5d37197c9543d414a885502f1fe4866b3e430024c49cf383ccd7f0577",
+      "unified_subexponential_simulator/results/installed_wheel_tests.log": "8ee6009e419e07e2b2c51760ea2b4b3068d709690221a707d21f5156e7a690c4"
+    }
+  },
+  "structural": {
+    "name": "structural_simulability_proofs.zip",
+    "library_file_id": "libfile_fde3_f-e1208e50bce081918eea9c43abd2405f_2ee6d50be8bc819199a0016a10fe3e91",
+    "backing_file_id": "file_00000000eb2c821285f77952b47f8af7",
+    "version": "0",
+    "modified_at": "2026-12-11T05:42:48.536585Z",
+    "path": "/structural_simulability_proofs.zip",
+    "archive_sha256": "0cb5c152290af4b4ddf7983f7bb289f97fe25816ee9549428b48f990f94e6978",
+    "included_members": {
+      "README.md": "07ff1d7906ca66026c52674a6707f84d677cfdfc560765a1282107f0606a4143",
+      "structural_simulability.tex": "60f19342c0319d3180cc6ad89aaeb053363d2cf6186b8db545a7370a7e79f0de",
+      "verification.txt": "2c74e6f5c04f05e5d6c715ef7501e41d1ada712b48a4e5e04943cb2e8da3427e",
+      "query_verification.txt": "29749b11e2cd1e7f8681f1b781309305c8005001a0f61ea18c8ea23b1556682f",
+      "verify.py": "981ba7634bae987fc522512d285ad0ed02ff9c5ded124f970ce1a3a4ce9dad97",
+      "verify_queries.py": "17c166ffaccd772c66c2d8e81d4780e2ba5e6d762ac87fcdd92fd488962a8a73"
+    }
+  },
+  "port": {
+    "name": "pennylane_unified_port.zip",
+    "library_file_id": "libfile_fde3_f-02e60b20a8e08191b6f20f55a6f78bf3_2ee6d50be8bc819199a0016a10fe3e91",
+    "backing_file_id": "file_00000000ba5c8212a12a8a9d5eb85a42",
+    "version": "0",
+    "modified_at": "2026-12-11T04:59:36.098806Z",
+    "path": "/pennylane_unified_port.zip",
+    "archive_sha256": "c998511feda18e991d44d2e28e042b1d2a698f4ae5ba2fa238ee52648cf3c77d",
+    "included_members": {
+      "pennylane_unified_port/README.md": "21c7934c0b8e2dc69f3de64b8c7fe5e8aa1a82f411dc5139afaa6da33c428a56",
+      "pennylane_unified_port/port_results/benchmark_report.md": "61973bbab253e045262ff6449f9325edab13542096feba09d360b1793f3d5523",
+      "pennylane_unified_port/port_results/benchmark_summary.csv": "06fc94845f4c1aa544efe346a943ec42ae5a98b5bd0f2125f8c8fe421d022a21",
+      "pennylane_unified_port/port_results/benchmark_environment.json": "9f47f409e91e4ba9f7a51c7c633d486e31988c82c2ecfd25b57c82f0a7de8d17",
+      "pennylane_unified_port/port_results/installed_wheel_tests.log": "aabcf870ae2af8fed63cda47c923bad13d322b29dc5edc4de3ef8d7226b23eb2",
+      "pennylane_unified_port/port_results/release_replay.csv": "e25e5a57885ac8988f257e7b2950542bf7af902ac4711f9b0b06f4d3b98dcda5"
+    }
+  },
+  "unified": {
+    "name": "unified_quantum_simulator.zip",
+    "library_file_id": "libfile_fde3_f-611622c1f5508191a9a419e8e24a8de6_2ee6d50be8bc819199a0016a10fe3e91",
+    "backing_file_id": "file_000000000c0c8212aabfdba4611df158",
+    "version": "0",
+    "modified_at": "2026-12-10T23:14:42.841210Z",
+    "path": "/unified_quantum_simulator.zip",
+    "archive_sha256": "da66ad3a4c225a04f0738434e29a828a9f2c8187bcebd95dc55660b278c5cc48",
+    "included_members": {
+      "unified_quantum/REPORT.md": "67a557bbebb3ece362fa99a8dcd2208d68c8bf019f0b1dae2c79b3c2220b2ced",
+      "unified_quantum/benchmarks/results/medians.csv": "68c971a965c000fc30f6ae2edf548f5ed4a2b41273a4fc0ea3c3a650d9385ed7",
+      "unified_quantum/benchmarks/results/environment.json": "033a3b0b5902782acc5a73982963d8e6c82703dda6ff4857c46ebf39d0eebfdc",
+      "unified_quantum/benchmarks/results/validation.json": "8a43d7508c2e4f2a63e253fbe9c8ab1d2c432d6fca600ec844f41342f11606a1",
+      "unified_quantum/results/verification_summary.json": "4018eec9793988f7098bbbab1b70a2dd75785d84ed55fb096d3884038d2dd65d"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+n,mode,terms,plan_found,width,reason,planning_s
+9,raw,93,True,8,,0.0009013300000333402
+9,after_weight_removal,15,True,3,,0.0003042889998141618
+12,raw,233,True,11,,0.0019773929998336826
+12,after_weight_removal,21,True,4,,0.0009810599999582337
+18,raw,837,False,,induced_width,0.005488839999998163
+18,after_weight_removal,33,True,4,,0.0013400210000327206
+24,raw,2054,False,,induced_width,0.008606694000263815
+24,after_weight_removal,46,True,5,,0.0012790089999725751
+36,raw,7188,False,,induced_width,0.034030779999739025
+36,after_weight_removal,72,True,7,,0.002742496999871946
+54,raw,24879,False,,induced_width,0.13313245900008042
+54,after_weight_removal,111,True,7,,0.0060714289998031745
+81,raw,85437,False,,induced_width,0.4403230090001671
+81,after_weight_removal,171,True,9,,0.012938428999859752

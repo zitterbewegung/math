@@ -1,0 +1,6 @@
+numpy==2.3.5
+sympy==1.14.0
+snappy==3.3.2
+spherogram==2.4.1
+low-index==1.3
+regina==7.4.1

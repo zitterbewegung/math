@@ -1,0 +1,3381 @@
+{
+  "status": "passed",
+  "seed": 20261210,
+  "delta": 0.0001,
+  "python_version": "3.12.16",
+  "experiment_type": "Exact classical Walsh-state simulation and independent finite-field checks",
+  "scope": "Correctness and logical oracle-query accounting; no quantum hardware or runtime-speedup claim",
+  "cases": [
+    {
+      "name": "zero_n0",
+      "n": 0,
+      "true_active_dimension": 0,
+      "radical_dimension": 0,
+      "coefficient_support_size": 0,
+      "metadata": {
+        "construction": "zero"
+      },
+      "delta": 0.0001,
+      "algorithms": {
+        "exact_k_correct_or_fail": {
+          "status": "passed",
+          "stopping_rule": "exact_dimension",
+          "coordinate_rows": [],
+          "pivot_right_inverse_columns": [],
+          "radical_basis": [],
+          "core_nonzero_triples": [],
+          "all_ambient_coefficient_checks": 0,
+          "sampling_queries": 0,
+          "sampling_budget_bound": 0,
+          "core_queries": 0,
+          "counts": {
+            "quantum_queries": 0,
+            "scalar_queries": 0,
+            "simulator_evaluations": 0
+          }
+        },
+        "unknown_k_cumulative": {
+          "status": "passed",
+          "stopping_rule": "cumulative",
+          "coordinate_rows": [],
+          "pivot_right_inverse_columns": [],
+          "radical_basis": [],
+          "core_nonzero_triples": [],
+          "all_ambient_coefficient_checks": 0,
+          "sampling_queries": 0,
+          "sampling_budget_bound": 128,
+          "core_queries": 0,
+          "counts": {
+            "quantum_queries": 0,
+            "scalar_queries": 0,
+            "simulator_evaluations": 0
+          }
+        }
+      },
+      "standalone_isotropic": {
+        "dimension": 0,
+        "basis": [],
+        "counts": {
+          "quantum_queries": 0,
+          "scalar_queries": 0,
+          "simulator_evaluations": 0
+        }
+      },
+      "radical_quotient_isotropic": {
+        "dimension": 0,
+        "guaranteed_dimension": 0,
+        "basis": [],
+        "sampling_queries": 0,
+        "extension_queries": 0,
+        "counts": {
+          "quantum_queries": 0,
+          "scalar_queries": 0,
+          "simulator_evaluations": 0
+        }
+      }
+    },
+    {
+      "name": "zero_n1",
+      "n": 1,
+      "true_active_dimension": 0,
+      "radical_dimension": 1,
+      "coefficient_support_size": 0,
+      "metadata": {
+        "construction": "zero"
+      },
+      "delta": 0.0001,
+      "algorithms": {
+        "exact_k_correct_or_fail": {
+          "status": "passed",
+          "stopping_rule": "exact_dimension",
+          "coordinate_rows": [],
+          "pivot_right_inverse_columns": [],
+          "radical_basis": [
+            1
+          ],
+          "core_nonzero_triples": [],
+          "all_ambient_coefficient_checks": 0,
+          "sampling_queries": 0,
+          "sampling_budget_bound": 0,
+          "core_queries": 0,
+          "counts": {
+            "quantum_queries": 0,
+            "scalar_queries": 0,
+            "simulator_evaluations": 0
+          }
+        },
+        "unknown_k_cumulative": {
+          "status": "passed",
+          "stopping_rule": "cumulative",
+          "coordinate_rows": [],
+          "pivot_right_inverse_columns": [],
+          "radical_basis": [
+            1
+          ],
+          "core_nonzero_triples": [],
+          "all_ambient_coefficient_checks": 0,
+          "sampling_queries": 128,
+          "sampling_budget_bound": 128,
+          "core_queries": 0,
+          "counts": {
+            "quantum_queries": 128,
+            "scalar_queries": 0,
+            "simulator_evaluations": 256
+          }
+        }
+      },
+      "standalone_isotropic": {
+        "dimension": 1,
+        "basis": [
+          1
+        ],
+        "counts": {
+          "quantum_queries": 0,
+          "scalar_queries": 0,
+          "simulator_evaluations": 0
+        }
+      },
+      "radical_quotient_isotropic": {
+        "dimension": 1,
+        "guaranteed_dimension": 1,
+        "basis": [
+          1
+        ],
+        "sampling_queries": 0,
+        "extension_queries": 0,
+        "counts": {
+          "quantum_queries": 0,
+          "scalar_queries": 0,
+          "simulator_evaluations": 0
+        }
+      }
+    },
+    {
+      "name": "zero_n4",
+      "n": 4,
+      "true_active_dimension": 0,
+      "radical_dimension": 4,
+      "coefficient_support_size": 0,
+      "metadata": {
+        "construction": "zero"
+      },
+      "delta": 0.0001,
+      "algorithms": {
+        "exact_k_correct_or_fail": {
+          "status": "passed",
+          "stopping_rule": "exact_dimension",
+          "coordinate_rows": [],
+          "pivot_right_inverse_columns": [],
+          "radical_basis": [
+            1,
+            2,
+            4,
+            8
+          ],
+          "core_nonzero_triples": [],
+          "all_ambient_coefficient_checks": 4,
+          "sampling_queries": 0,
+          "sampling_budget_bound": 0,
+          "core_queries": 0,
+          "counts": {
+            "quantum_queries": 0,
+            "scalar_queries": 0,
+            "simulator_evaluations": 0
+          }
+        },
+        "unknown_k_cumulative": {
+          "status": "passed",
+          "stopping_rule": "cumulative",
+          "coordinate_rows": [],
+          "pivot_right_inverse_columns": [],
+          "radical_basis": [
+            1,
+            2,
+            4,
+            8
+          ],
+          "core_nonzero_triples": [],
+          "all_ambient_coefficient_checks": 4,
+          "sampling_queries": 128,
+          "sampling_budget_bound": 128,
+          "core_queries": 0,
+          "counts": {
+            "quantum_queries": 128,
+            "scalar_queries": 0,
+            "simulator_evaluations": 2048
+          }
+        }
+      },
+      "standalone_isotropic": {
+        "dimension": 3,
+        "basis": [
+          1,
+          2,
+          4
+        ],
+        "counts": {
+          "quantum_queries": 1,
+          "scalar_queries": 0,
+          "simulator_evaluations": 16
+        }
+      },
+      "radical_quotient_isotropic": {
+        "dimension": 4,
+        "guaranteed_dimension": 4,
+        "basis": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "sampling_queries": 0,
+        "extension_queries": 0,
+        "counts": {
+          "quantum_queries": 0,
+          "scalar_queries": 0,
+          "simulator_evaluations": 0
+        }
+      }
+    },
+    {
+      "name": "zero_n7",
+      "n": 7,
+      "true_active_dimension": 0,
+      "radical_dimension": 7,
+      "coefficient_support_size": 0,
+      "metadata": {
+        "construction": "zero"
+      },
+      "delta": 0.0001,
+      "algorithms": {
+        "exact_k_correct_or_fail": {
+          "status": "passed",
+          "stopping_rule": "exact_dimension",
+          "coordinate_rows": [],
+          "pivot_right_inverse_columns": [],
+          "radical_basis": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "core_nonzero_triples": [],
+          "all_ambient_coefficient_checks": 35,
+          "sampling_queries": 0,
+          "sampling_budget_bound": 0,
+          "core_queries": 0,
+          "counts": {
+            "quantum_queries": 0,
+            "scalar_queries": 0,
+            "simulator_evaluations": 0
+          }
+        },
+        "unknown_k_cumulative": {
+          "status": "passed",
+          "stopping_rule": "cumulative",
+          "coordinate_rows": [],
+          "pivot_right_inverse_columns": [],
+          "radical_basis": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "core_nonzero_triples": [],
+          "all_ambient_coefficient_checks": 35,
+          "sampling_queries": 128,
+          "sampling_budget_bound": 128,
+          "core_queries": 0,
+          "counts": {
+            "quantum_queries": 128,
+            "scalar_queries": 0,
+            "simulator_evaluations": 16384
+          }
+        }
+      },
+      "standalone_isotropic": {
+        "dimension": 4,
+        "basis": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "counts": {
+          "quantum_queries": 3,
+          "scalar_queries": 0,
+          "simulator_evaluations": 384
+        }
+      },
+      "radical_quotient_isotropic": {
+        "dimension": 7,
+        "guaranteed_dimension": 7,
+        "basis": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "sampling_queries": 0,
+        "extension_queries": 0,
+        "counts": {
+          "quantum_queries": 0,
+          "scalar_queries": 0,
+          "simulator_evaluations": 0
+        }
+      }
+    },
+    {
+      "name": "nondegenerate_core_k3",
+      "n": 3,
+      "true_active_dimension": 3,
+      "radical_dimension": 0,
+      "coefficient_support_size": 1,
+      "metadata": {
+        "construction": "named core"
+      },
+      "delta": 0.0001,
+      "algorithms": {
+        "exact_k_correct_or_fail": {
+          "status": "passed",
+          "stopping_rule": "exact_dimension",
+          "coordinate_rows": [
+            1,
+            2,
+            4
+          ],
+          "pivot_right_inverse_columns": [
+            1,
+            2,
+            4
+          ],
+          "radical_basis": [],
+          "core_nonzero_triples": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "all_ambient_coefficient_checks": 1,
+          "sampling_queries": 3,
+          "sampling_budget_bound": 25,
+          "core_queries": 3,
+          "counts": {
+            "quantum_queries": 6,
+            "scalar_queries": 0,
+            "simulator_evaluations": 48
+          }
+        },
+        "unknown_k_cumulative": {
+          "status": "passed",
+          "stopping_rule": "cumulative",
+          "coordinate_rows": [
+            1,
+            2,
+            4
+          ],
+          "pivot_right_inverse_columns": [
+            1,
+            2,
+            4
+          ],
+          "radical_basis": [],
+          "core_nonzero_triples": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "all_ambient_coefficient_checks": 1,
+          "sampling_queries": 5,
+          "sampling_budget_bound": 152,
+          "core_queries": 3,
+          "counts": {
+            "quantum_queries": 8,
+            "scalar_queries": 0,
+            "simulator_evaluations": 64
+          }
+        }
+      },
+      "standalone_isotropic": {
+        "dimension": 2,
+        "basis": [
+          1,
+          2
+        ],
+        "counts": {
+          "quantum_queries": 0,
+          "scalar_queries": 0,
+          "simulator_evaluations": 0
+        }
+      },
+      "radical_quotient_isotropic": {
+        "dimension": 2,
+        "guaranteed_dimension": 2,
+        "basis": [
+          1,
+          2
+        ],
+        "sampling_queries": 4,
+        "extension_queries": 0,
+        "counts": {
+          "quantum_queries": 4,
+          "scalar_queries": 0,
+          "simulator_evaluations": 32
+        }
+      }
+    },
+    {
+      "name": "nondegenerate_core_k5",
+      "n": 5,
+      "true_active_dimension": 5,
+      "radical_dimension": 0,
+      "coefficient_support_size": 2,
+      "metadata": {
+        "construction": "named core"
+      },
+      "delta": 0.0001,
+      "algorithms": {
+        "exact_k_correct_or_fail": {
+          "status": "passed",
+          "stopping_rule": "exact_dimension",
+          "coordinate_rows": [
+            1,
+            2,
+            4,
+            8,
+            16
+          ],
+          "pivot_right_inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16
+          ],
+          "radical_basis": [],
+          "core_nonzero_triples": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              3,
+              4
+            ]
+          ],
+          "all_ambient_coefficient_checks": 10,
+          "sampling_queries": 6,
+          "sampling_budget_bound": 27,
+          "core_queries": 10,
+          "counts": {
+            "quantum_queries": 16,
+            "scalar_queries": 0,
+            "simulator_evaluations": 512
+          }
+        },
+        "unknown_k_cumulative": {
+          "status": "passed",
+          "stopping_rule": "cumulative",
+          "coordinate_rows": [
+            1,
+            2,
+            4,
+            8,
+            16
+          ],
+          "pivot_right_inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16
+          ],
+          "radical_basis": [],
+          "core_nonzero_triples": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              3,
+              4
+            ]
+          ],
+          "all_ambient_coefficient_checks": 10,
+          "sampling_queries": 8,
+          "sampling_budget_bound": 168,
+          "core_queries": 10,
+          "counts": {
+            "quantum_queries": 18,
+            "scalar_queries": 0,
+            "simulator_evaluations": 576
+          }
+        }
+      },
+      "standalone_isotropic": {
+        "dimension": 3,
+        "basis": [
+          1,
+          2,
+          8
+        ],
+        "counts": {
+          "quantum_queries": 1,
+          "scalar_queries": 0,
+          "simulator_evaluations": 32
+        }
+      },
+      "radical_quotient_isotropic": {
+        "dimension": 3,
+        "guaranteed_dimension": 3,
+        "basis": [
+          1,
+          2,
+          8
+        ],
+        "sampling_queries": 6,
+        "extension_queries": 1,
+        "counts": {
+          "quantum_queries": 7,
+          "scalar_queries": 0,
+          "simulator_evaluations": 224
+        }
+      }
+    },
+    {
+      "name": "nondegenerate_core_k6",
+      "n": 6,
+      "true_active_dimension": 6,
+      "radical_dimension": 0,
+      "coefficient_support_size": 2,
+      "metadata": {
+        "construction": "named core"
+      },
+      "delta": 0.0001,
+      "algorithms": {
+        "exact_k_correct_or_fail": {
+          "status": "passed",
+          "stopping_rule": "exact_dimension",
+          "coordinate_rows": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32
+          ],
+          "pivot_right_inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32
+          ],
+          "radical_basis": [],
+          "core_nonzero_triples": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "all_ambient_coefficient_checks": 20,
+          "sampling_queries": 6,
+          "sampling_budget_bound": 29,
+          "core_queries": 15,
+          "counts": {
+            "quantum_queries": 21,
+            "scalar_queries": 0,
+            "simulator_evaluations": 1344
+          }
+        },
+        "unknown_k_cumulative": {
+          "status": "passed",
+          "stopping_rule": "cumulative",
+          "coordinate_rows": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32
+          ],
+          "pivot_right_inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32
+          ],
+          "radical_basis": [],
+          "core_nonzero_triples": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "all_ambient_coefficient_checks": 20,
+          "sampling_queries": 8,
+          "sampling_budget_bound": 176,
+          "core_queries": 15,
+          "counts": {
+            "quantum_queries": 23,
+            "scalar_queries": 0,
+            "simulator_evaluations": 1472
+          }
+        }
+      },
+      "standalone_isotropic": {
+        "dimension": 3,
+        "basis": [
+          1,
+          2,
+          8
+        ],
+        "counts": {
+          "quantum_queries": 1,
+          "scalar_queries": 0,
+          "simulator_evaluations": 64
+        }
+      },
+      "radical_quotient_isotropic": {
+        "dimension": 3,
+        "guaranteed_dimension": 3,
+        "basis": [
+          1,
+          2,
+          8
+        ],
+        "sampling_queries": 10,
+        "extension_queries": 1,
+        "counts": {
+          "quantum_queries": 11,
+          "scalar_queries": 0,
+          "simulator_evaluations": 704
+        }
+      }
+    },
+    {
+      "name": "hidden_gl_n8_k3",
+      "n": 8,
+      "true_active_dimension": 3,
+      "radical_dimension": 5,
+      "coefficient_support_size": 12,
+      "metadata": {
+        "construction": "zero extension followed by hidden random GL(n,2)",
+        "original_core_terms": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "hidden_invertible_rows": [
+          27,
+          129,
+          156,
+          206,
+          17,
+          43,
+          167,
+          163
+        ]
+      },
+      "delta": 0.0001,
+      "algorithms": {
+        "exact_k_correct_or_fail": {
+          "status": "passed",
+          "stopping_rule": "exact_dimension",
+          "coordinate_rows": [
+            129,
+            154,
+            156
+          ],
+          "pivot_right_inverse_columns": [
+            1,
+            2,
+            4
+          ],
+          "radical_basis": [
+            14,
+            22,
+            32,
+            64,
+            135
+          ],
+          "core_nonzero_triples": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "all_ambient_coefficient_checks": 56,
+          "sampling_queries": 4,
+          "sampling_budget_bound": 25,
+          "core_queries": 3,
+          "counts": {
+            "quantum_queries": 7,
+            "scalar_queries": 0,
+            "simulator_evaluations": 1048
+          }
+        },
+        "unknown_k_cumulative": {
+          "status": "passed",
+          "stopping_rule": "cumulative",
+          "coordinate_rows": [
+            129,
+            154,
+            156
+          ],
+          "pivot_right_inverse_columns": [
+            1,
+            2,
+            4
+          ],
+          "radical_basis": [
+            14,
+            22,
+            32,
+            64,
+            135
+          ],
+          "core_nonzero_triples": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "all_ambient_coefficient_checks": 56,
+          "sampling_queries": 152,
+          "sampling_budget_bound": 152,
+          "core_queries": 3,
+          "counts": {
+            "quantum_queries": 155,
+            "scalar_queries": 0,
+            "simulator_evaluations": 38936
+          }
+        }
+      },
+      "standalone_isotropic": {
+        "dimension": 4,
+        "basis": [
+          1,
+          2,
+          12,
+          20
+        ],
+        "counts": {
+          "quantum_queries": 3,
+          "scalar_queries": 0,
+          "simulator_evaluations": 768
+        }
+      },
+      "radical_quotient_isotropic": {
+        "dimension": 7,
+        "guaranteed_dimension": 7,
+        "basis": [
+          14,
+          22,
+          32,
+          64,
+          135,
+          1,
+          2
+        ],
+        "sampling_queries": 3,
+        "extension_queries": 0,
+        "counts": {
+          "quantum_queries": 3,
+          "scalar_queries": 0,
+          "simulator_evaluations": 768
+        }
+      }
+    },
+    {
+      "name": "hidden_gl_n8_k5",
+      "n": 8,
+      "true_active_dimension": 5,
+      "radical_dimension": 3,
+      "coefficient_support_size": 28,
+      "metadata": {
+        "construction": "zero extension followed by hidden random GL(n,2)",
+        "original_core_terms": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            3,
+            4
+          ]
+        ],
+        "hidden_invertible_rows": [
+          201,
+          56,
+          221,
+          72,
+          247,
+          95,
+          236,
+          140
+        ]
+      },
+      "delta": 0.0001,
+      "algorithms": {
+        "exact_k_correct_or_fail": {
+          "status": "passed",
+          "stopping_rule": "exact_dimension",
+          "coordinate_rows": [
+            129,
+            98,
+            100,
+            72,
+            112
+          ],
+          "pivot_right_inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16
+          ],
+          "radical_basis": [
+            54,
+            94,
+            129
+          ],
+          "core_nonzero_triples": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "all_ambient_coefficient_checks": 56,
+          "sampling_queries": 8,
+          "sampling_budget_bound": 27,
+          "core_queries": 10,
+          "counts": {
+            "quantum_queries": 18,
+            "scalar_queries": 0,
+            "simulator_evaluations": 2368
+          }
+        },
+        "unknown_k_cumulative": {
+          "status": "passed",
+          "stopping_rule": "cumulative",
+          "coordinate_rows": [
+            129,
+            98,
+            100,
+            72,
+            112
+          ],
+          "pivot_right_inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16
+          ],
+          "radical_basis": [
+            54,
+            94,
+            129
+          ],
+          "core_nonzero_triples": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "all_ambient_coefficient_checks": 56,
+          "sampling_queries": 168,
+          "sampling_budget_bound": 168,
+          "core_queries": 10,
+          "counts": {
+            "quantum_queries": 178,
+            "scalar_queries": 0,
+            "simulator_evaluations": 43328
+          }
+        }
+      },
+      "standalone_isotropic": {
+        "dimension": 4,
+        "basis": [
+          1,
+          2,
+          4,
+          48
+        ],
+        "counts": {
+          "quantum_queries": 3,
+          "scalar_queries": 0,
+          "simulator_evaluations": 768
+        }
+      },
+      "radical_quotient_isotropic": {
+        "dimension": 6,
+        "guaranteed_dimension": 6,
+        "basis": [
+          54,
+          94,
+          129,
+          1,
+          2,
+          4
+        ],
+        "sampling_queries": 6,
+        "extension_queries": 1,
+        "counts": {
+          "quantum_queries": 7,
+          "scalar_queries": 0,
+          "simulator_evaluations": 1568
+        }
+      }
+    },
+    {
+      "name": "hidden_gl_n9_k6",
+      "n": 9,
+      "true_active_dimension": 6,
+      "radical_dimension": 3,
+      "coefficient_support_size": 32,
+      "metadata": {
+        "construction": "zero extension followed by hidden random GL(n,2)",
+        "original_core_terms": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        "hidden_invertible_rows": [
+          197,
+          224,
+          31,
+          57,
+          14,
+          163,
+          467,
+          253,
+          470
+        ]
+      },
+      "delta": 0.0001,
+      "algorithms": {
+        "exact_k_correct_or_fail": {
+          "status": "passed",
+          "stopping_rule": "exact_dimension",
+          "coordinate_rows": [
+            17,
+            18,
+            148,
+            136,
+            160,
+            64
+          ],
+          "pivot_right_inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            32,
+            64
+          ],
+          "radical_basis": [
+            23,
+            172,
+            256
+          ],
+          "core_nonzero_triples": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              0,
+              3,
+              5
+            ],
+            [
+              0,
+              4,
+              5
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              1,
+              4,
+              5
+            ],
+            [
+              2,
+              3,
+              5
+            ],
+            [
+              2,
+              4,
+              5
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "all_ambient_coefficient_checks": 84,
+          "sampling_queries": 6,
+          "sampling_budget_bound": 29,
+          "core_queries": 15,
+          "counts": {
+            "quantum_queries": 21,
+            "scalar_queries": 0,
+            "simulator_evaluations": 4032
+          }
+        },
+        "unknown_k_cumulative": {
+          "status": "passed",
+          "stopping_rule": "cumulative",
+          "coordinate_rows": [
+            17,
+            18,
+            148,
+            136,
+            160,
+            64
+          ],
+          "pivot_right_inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            32,
+            64
+          ],
+          "radical_basis": [
+            23,
+            172,
+            256
+          ],
+          "core_nonzero_triples": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              0,
+              3,
+              5
+            ],
+            [
+              0,
+              4,
+              5
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              1,
+              4,
+              5
+            ],
+            [
+              2,
+              3,
+              5
+            ],
+            [
+              2,
+              4,
+              5
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "all_ambient_coefficient_checks": 84,
+          "sampling_queries": 176,
+          "sampling_budget_bound": 176,
+          "core_queries": 15,
+          "counts": {
+            "quantum_queries": 191,
+            "scalar_queries": 0,
+            "simulator_evaluations": 91072
+          }
+        }
+      },
+      "standalone_isotropic": {
+        "dimension": 4,
+        "basis": [
+          1,
+          2,
+          8,
+          20
+        ],
+        "counts": {
+          "quantum_queries": 3,
+          "scalar_queries": 0,
+          "simulator_evaluations": 1536
+        }
+      },
+      "radical_quotient_isotropic": {
+        "dimension": 6,
+        "guaranteed_dimension": 6,
+        "basis": [
+          23,
+          172,
+          256,
+          1,
+          2,
+          8
+        ],
+        "sampling_queries": 7,
+        "extension_queries": 1,
+        "counts": {
+          "quantum_queries": 8,
+          "scalar_queries": 0,
+          "simulator_evaluations": 3648
+        }
+      }
+    },
+    {
+      "name": "hidden_gl_n9_k7",
+      "n": 9,
+      "true_active_dimension": 7,
+      "radical_dimension": 2,
+      "coefficient_support_size": 45,
+      "metadata": {
+        "construction": "zero extension followed by hidden random GL(n,2)",
+        "original_core_terms": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            6
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            0,
+            4,
+            6
+          ],
+          [
+            0,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            3,
+            6
+          ],
+          [
+            1,
+            5,
+            6
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            6
+          ],
+          [
+            2,
+            4,
+            5
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            3,
+            5,
+            6
+          ]
+        ],
+        "hidden_invertible_rows": [
+          131,
+          213,
+          152,
+          255,
+          298,
+          280,
+          267,
+          53,
+          83
+        ]
+      },
+      "delta": 0.0001,
+      "algorithms": {
+        "exact_k_correct_or_fail": {
+          "status": "passed",
+          "stopping_rule": "exact_dimension",
+          "coordinate_rows": [
+            33,
+            34,
+            100,
+            8,
+            16,
+            128,
+            256
+          ],
+          "pivot_right_inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            128,
+            256
+          ],
+          "radical_basis": [
+            39,
+            68
+          ],
+          "core_nonzero_triples": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              6
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              0,
+              3,
+              5
+            ],
+            [
+              0,
+              3,
+              6
+            ],
+            [
+              0,
+              4,
+              5
+            ],
+            [
+              0,
+              5,
+              6
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              1,
+              3,
+              5
+            ],
+            [
+              1,
+              3,
+              6
+            ],
+            [
+              1,
+              4,
+              5
+            ],
+            [
+              1,
+              4,
+              6
+            ],
+            [
+              1,
+              5,
+              6
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              5,
+              6
+            ],
+            [
+              3,
+              4,
+              6
+            ]
+          ],
+          "all_ambient_coefficient_checks": 84,
+          "sampling_queries": 7,
+          "sampling_budget_bound": 30,
+          "core_queries": 21,
+          "counts": {
+            "quantum_queries": 28,
+            "scalar_queries": 0,
+            "simulator_evaluations": 6272
+          }
+        },
+        "unknown_k_cumulative": {
+          "status": "passed",
+          "stopping_rule": "cumulative",
+          "coordinate_rows": [
+            33,
+            34,
+            100,
+            8,
+            16,
+            128,
+            256
+          ],
+          "pivot_right_inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            128,
+            256
+          ],
+          "radical_basis": [
+            39,
+            68
+          ],
+          "core_nonzero_triples": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              6
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              0,
+              3,
+              5
+            ],
+            [
+              0,
+              3,
+              6
+            ],
+            [
+              0,
+              4,
+              5
+            ],
+            [
+              0,
+              5,
+              6
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              1,
+              3,
+              5
+            ],
+            [
+              1,
+              3,
+              6
+            ],
+            [
+              1,
+              4,
+              5
+            ],
+            [
+              1,
+              4,
+              6
+            ],
+            [
+              1,
+              5,
+              6
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              5,
+              6
+            ],
+            [
+              3,
+              4,
+              6
+            ]
+          ],
+          "all_ambient_coefficient_checks": 84,
+          "sampling_queries": 184,
+          "sampling_budget_bound": 184,
+          "core_queries": 21,
+          "counts": {
+            "quantum_queries": 205,
+            "scalar_queries": 0,
+            "simulator_evaluations": 96896
+          }
+        }
+      },
+      "standalone_isotropic": {
+        "dimension": 4,
+        "basis": [
+          1,
+          2,
+          8,
+          36
+        ],
+        "counts": {
+          "quantum_queries": 3,
+          "scalar_queries": 0,
+          "simulator_evaluations": 1536
+        }
+      },
+      "radical_quotient_isotropic": {
+        "dimension": 6,
+        "guaranteed_dimension": 6,
+        "basis": [
+          39,
+          68,
+          1,
+          2,
+          8,
+          144
+        ],
+        "sampling_queries": 14,
+        "extension_queries": 3,
+        "counts": {
+          "quantum_queries": 17,
+          "scalar_queries": 0,
+          "simulator_evaluations": 7552
+        }
+      }
+    },
+    {
+      "name": "hidden_gl_n10_k8",
+      "n": 10,
+      "true_active_dimension": 8,
+      "radical_dimension": 2,
+      "coefficient_support_size": 55,
+      "metadata": {
+        "construction": "zero extension followed by hidden random GL(n,2)",
+        "original_core_terms": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            6
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            6
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            0,
+            4,
+            6
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            6
+          ],
+          [
+            0,
+            5,
+            7
+          ],
+          [
+            1,
+            2,
+            6
+          ],
+          [
+            1,
+            2,
+            7
+          ],
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            1,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            1,
+            4,
+            6
+          ],
+          [
+            1,
+            4,
+            7
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            5,
+            7
+          ],
+          [
+            2,
+            6,
+            7
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            3,
+            4,
+            6
+          ],
+          [
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            3,
+            6,
+            7
+          ],
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            4,
+            5,
+            7
+          ],
+          [
+            4,
+            6,
+            7
+          ],
+          [
+            5,
+            6,
+            7
+          ]
+        ],
+        "hidden_invertible_rows": [
+          653,
+          888,
+          416,
+          60,
+          864,
+          541,
+          372,
+          966,
+          920,
+          947
+        ]
+      },
+      "delta": 0.0001,
+      "algorithms": {
+        "exact_k_correct_or_fail": {
+          "status": "passed",
+          "stopping_rule": "exact_dimension",
+          "coordinate_rows": [
+            129,
+            130,
+            644,
+            136,
+            144,
+            672,
+            704,
+            768
+          ],
+          "pivot_right_inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            256
+          ],
+          "radical_basis": [
+            255,
+            868
+          ],
+          "core_nonzero_triples": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              6
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              2,
+              7
+            ],
+            [
+              0,
+              3,
+              5
+            ],
+            [
+              0,
+              3,
+              6
+            ],
+            [
+              0,
+              3,
+              7
+            ],
+            [
+              0,
+              4,
+              7
+            ],
+            [
+              0,
+              5,
+              6
+            ],
+            [
+              0,
+              6,
+              7
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              1,
+              3,
+              5
+            ],
+            [
+              1,
+              4,
+              7
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              5
+            ],
+            [
+              2,
+              3,
+              7
+            ],
+            [
+              2,
+              4,
+              5
+            ],
+            [
+              2,
+              4,
+              7
+            ],
+            [
+              2,
+              5,
+              6
+            ],
+            [
+              3,
+              5,
+              7
+            ],
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              5,
+              6,
+              7
+            ]
+          ],
+          "all_ambient_coefficient_checks": 120,
+          "sampling_queries": 11,
+          "sampling_budget_bound": 32,
+          "core_queries": 28,
+          "counts": {
+            "quantum_queries": 39,
+            "scalar_queries": 0,
+            "simulator_evaluations": 18432
+          }
+        },
+        "unknown_k_cumulative": {
+          "status": "passed",
+          "stopping_rule": "cumulative",
+          "coordinate_rows": [
+            129,
+            130,
+            644,
+            136,
+            144,
+            672,
+            704,
+            768
+          ],
+          "pivot_right_inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            256
+          ],
+          "radical_basis": [
+            255,
+            868
+          ],
+          "core_nonzero_triples": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              6
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              2,
+              7
+            ],
+            [
+              0,
+              3,
+              5
+            ],
+            [
+              0,
+              3,
+              6
+            ],
+            [
+              0,
+              3,
+              7
+            ],
+            [
+              0,
+              4,
+              7
+            ],
+            [
+              0,
+              5,
+              6
+            ],
+            [
+              0,
+              6,
+              7
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              1,
+              3,
+              5
+            ],
+            [
+              1,
+              4,
+              7
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              5
+            ],
+            [
+              2,
+              3,
+              7
+            ],
+            [
+              2,
+              4,
+              5
+            ],
+            [
+              2,
+              4,
+              7
+            ],
+            [
+              2,
+              5,
+              6
+            ],
+            [
+              3,
+              5,
+              7
+            ],
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              5,
+              6,
+              7
+            ]
+          ],
+          "all_ambient_coefficient_checks": 120,
+          "sampling_queries": 192,
+          "sampling_budget_bound": 192,
+          "core_queries": 28,
+          "counts": {
+            "quantum_queries": 220,
+            "scalar_queries": 0,
+            "simulator_evaluations": 203776
+          }
+        }
+      },
+      "standalone_isotropic": {
+        "dimension": 4,
+        "basis": [
+          1,
+          2,
+          8,
+          16
+        ],
+        "counts": {
+          "quantum_queries": 3,
+          "scalar_queries": 0,
+          "simulator_evaluations": 3072
+        }
+      },
+      "radical_quotient_isotropic": {
+        "dimension": 6,
+        "guaranteed_dimension": 6,
+        "basis": [
+          255,
+          868,
+          1,
+          2,
+          8,
+          16
+        ],
+        "sampling_queries": 9,
+        "extension_queries": 3,
+        "counts": {
+          "quantum_queries": 12,
+          "scalar_queries": 0,
+          "simulator_evaluations": 9984
+        }
+      }
+    },
+    {
+      "name": "unrestricted_random_n5",
+      "n": 5,
+      "true_active_dimension": 5,
+      "radical_dimension": 0,
+      "coefficient_support_size": 8,
+      "metadata": {
+        "construction": "independent uniform alternating coefficients"
+      },
+      "delta": 0.0001,
+      "algorithms": {
+        "exact_k_correct_or_fail": {
+          "status": "passed",
+          "stopping_rule": "exact_dimension",
+          "coordinate_rows": [
+            1,
+            2,
+            4,
+            8,
+            16
+          ],
+          "pivot_right_inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16
+          ],
+          "radical_basis": [],
+          "core_nonzero_triples": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "all_ambient_coefficient_checks": 10,
+          "sampling_queries": 7,
+          "sampling_budget_bound": 27,
+          "core_queries": 10,
+          "counts": {
+            "quantum_queries": 17,
+            "scalar_queries": 0,
+            "simulator_evaluations": 544
+          }
+        },
+        "unknown_k_cumulative": {
+          "status": "passed",
+          "stopping_rule": "cumulative",
+          "coordinate_rows": [
+            1,
+            2,
+            4,
+            8,
+            16
+          ],
+          "pivot_right_inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16
+          ],
+          "radical_basis": [],
+          "core_nonzero_triples": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "all_ambient_coefficient_checks": 10,
+          "sampling_queries": 5,
+          "sampling_budget_bound": 168,
+          "core_queries": 10,
+          "counts": {
+            "quantum_queries": 15,
+            "scalar_queries": 0,
+            "simulator_evaluations": 480
+          }
+        }
+      },
+      "standalone_isotropic": {
+        "dimension": 3,
+        "basis": [
+          1,
+          2,
+          8
+        ],
+        "counts": {
+          "quantum_queries": 1,
+          "scalar_queries": 0,
+          "simulator_evaluations": 32
+        }
+      },
+      "radical_quotient_isotropic": {
+        "dimension": 3,
+        "guaranteed_dimension": 3,
+        "basis": [
+          1,
+          2,
+          8
+        ],
+        "sampling_queries": 5,
+        "extension_queries": 1,
+        "counts": {
+          "quantum_queries": 6,
+          "scalar_queries": 0,
+          "simulator_evaluations": 192
+        }
+      }
+    },
+    {
+      "name": "unrestricted_random_n6",
+      "n": 6,
+      "true_active_dimension": 6,
+      "radical_dimension": 0,
+      "coefficient_support_size": 9,
+      "metadata": {
+        "construction": "independent uniform alternating coefficients"
+      },
+      "delta": 0.0001,
+      "algorithms": {
+        "exact_k_correct_or_fail": {
+          "status": "passed",
+          "stopping_rule": "exact_dimension",
+          "coordinate_rows": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32
+          ],
+          "pivot_right_inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32
+          ],
+          "radical_basis": [],
+          "core_nonzero_triples": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              0,
+              3,
+              5
+            ],
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              1,
+              4,
+              5
+            ],
+            [
+              2,
+              3,
+              5
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "all_ambient_coefficient_checks": 20,
+          "sampling_queries": 7,
+          "sampling_budget_bound": 29,
+          "core_queries": 15,
+          "counts": {
+            "quantum_queries": 22,
+            "scalar_queries": 0,
+            "simulator_evaluations": 1408
+          }
+        },
+        "unknown_k_cumulative": {
+          "status": "passed",
+          "stopping_rule": "cumulative",
+          "coordinate_rows": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32
+          ],
+          "pivot_right_inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32
+          ],
+          "radical_basis": [],
+          "core_nonzero_triples": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              0,
+              3,
+              5
+            ],
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              1,
+              4,
+              5
+            ],
+            [
+              2,
+              3,
+              5
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "all_ambient_coefficient_checks": 20,
+          "sampling_queries": 6,
+          "sampling_budget_bound": 176,
+          "core_queries": 15,
+          "counts": {
+            "quantum_queries": 21,
+            "scalar_queries": 0,
+            "simulator_evaluations": 1344
+          }
+        }
+      },
+      "standalone_isotropic": {
+        "dimension": 3,
+        "basis": [
+          1,
+          2,
+          8
+        ],
+        "counts": {
+          "quantum_queries": 1,
+          "scalar_queries": 0,
+          "simulator_evaluations": 64
+        }
+      },
+      "radical_quotient_isotropic": {
+        "dimension": 3,
+        "guaranteed_dimension": 3,
+        "basis": [
+          1,
+          2,
+          8
+        ],
+        "sampling_queries": 8,
+        "extension_queries": 1,
+        "counts": {
+          "quantum_queries": 9,
+          "scalar_queries": 0,
+          "simulator_evaluations": 576
+        }
+      }
+    },
+    {
+      "name": "unrestricted_random_n7",
+      "n": 7,
+      "true_active_dimension": 7,
+      "radical_dimension": 0,
+      "coefficient_support_size": 16,
+      "metadata": {
+        "construction": "independent uniform alternating coefficients"
+      },
+      "delta": 0.0001,
+      "algorithms": {
+        "exact_k_correct_or_fail": {
+          "status": "passed",
+          "stopping_rule": "exact_dimension",
+          "coordinate_rows": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "pivot_right_inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "radical_basis": [],
+          "core_nonzero_triples": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              2,
+              6
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              0,
+              3,
+              6
+            ],
+            [
+              0,
+              4,
+              6
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              6
+            ],
+            [
+              1,
+              3,
+              5
+            ],
+            [
+              1,
+              5,
+              6
+            ],
+            [
+              2,
+              4,
+              6
+            ],
+            [
+              2,
+              5,
+              6
+            ],
+            [
+              3,
+              4,
+              6
+            ],
+            [
+              3,
+              5,
+              6
+            ]
+          ],
+          "all_ambient_coefficient_checks": 35,
+          "sampling_queries": 11,
+          "sampling_budget_bound": 30,
+          "core_queries": 21,
+          "counts": {
+            "quantum_queries": 32,
+            "scalar_queries": 0,
+            "simulator_evaluations": 4096
+          }
+        },
+        "unknown_k_cumulative": {
+          "status": "passed",
+          "stopping_rule": "cumulative",
+          "coordinate_rows": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "pivot_right_inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "radical_basis": [],
+          "core_nonzero_triples": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              2,
+              6
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              0,
+              3,
+              6
+            ],
+            [
+              0,
+              4,
+              6
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              6
+            ],
+            [
+              1,
+              3,
+              5
+            ],
+            [
+              1,
+              5,
+              6
+            ],
+            [
+              2,
+              4,
+              6
+            ],
+            [
+              2,
+              5,
+              6
+            ],
+            [
+              3,
+              4,
+              6
+            ],
+            [
+              3,
+              5,
+              6
+            ]
+          ],
+          "all_ambient_coefficient_checks": 35,
+          "sampling_queries": 9,
+          "sampling_budget_bound": 184,
+          "core_queries": 21,
+          "counts": {
+            "quantum_queries": 30,
+            "scalar_queries": 0,
+            "simulator_evaluations": 3840
+          }
+        }
+      },
+      "standalone_isotropic": {
+        "dimension": 4,
+        "basis": [
+          1,
+          2,
+          12,
+          52
+        ],
+        "counts": {
+          "quantum_queries": 3,
+          "scalar_queries": 0,
+          "simulator_evaluations": 384
+        }
+      },
+      "radical_quotient_isotropic": {
+        "dimension": 4,
+        "guaranteed_dimension": 4,
+        "basis": [
+          1,
+          2,
+          12,
+          52
+        ],
+        "sampling_queries": 9,
+        "extension_queries": 3,
+        "counts": {
+          "quantum_queries": 12,
+          "scalar_queries": 0,
+          "simulator_evaluations": 1536
+        }
+      }
+    },
+    {
+      "name": "unrestricted_random_n8",
+      "n": 8,
+      "true_active_dimension": 8,
+      "radical_dimension": 0,
+      "coefficient_support_size": 28,
+      "metadata": {
+        "construction": "independent uniform alternating coefficients"
+      },
+      "delta": 0.0001,
+      "algorithms": {
+        "exact_k_correct_or_fail": {
+          "status": "passed",
+          "stopping_rule": "exact_dimension",
+          "coordinate_rows": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128
+          ],
+          "pivot_right_inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128
+          ],
+          "radical_basis": [],
+          "core_nonzero_triples": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              2,
+              7
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              0,
+              4,
+              5
+            ],
+            [
+              0,
+              4,
+              6
+            ],
+            [
+              0,
+              5,
+              6
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              2,
+              6
+            ],
+            [
+              1,
+              2,
+              7
+            ],
+            [
+              1,
+              4,
+              7
+            ],
+            [
+              1,
+              5,
+              7
+            ],
+            [
+              1,
+              6,
+              7
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              5
+            ],
+            [
+              2,
+              3,
+              6
+            ],
+            [
+              2,
+              3,
+              7
+            ],
+            [
+              2,
+              4,
+              6
+            ],
+            [
+              2,
+              6,
+              7
+            ],
+            [
+              3,
+              4,
+              6
+            ],
+            [
+              3,
+              4,
+              7
+            ],
+            [
+              3,
+              5,
+              6
+            ],
+            [
+              3,
+              5,
+              7
+            ],
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              4,
+              5,
+              7
+            ],
+            [
+              5,
+              6,
+              7
+            ]
+          ],
+          "all_ambient_coefficient_checks": 56,
+          "sampling_queries": 11,
+          "sampling_budget_bound": 32,
+          "core_queries": 28,
+          "counts": {
+            "quantum_queries": 39,
+            "scalar_queries": 0,
+            "simulator_evaluations": 9984
+          }
+        },
+        "unknown_k_cumulative": {
+          "status": "passed",
+          "stopping_rule": "cumulative",
+          "coordinate_rows": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128
+          ],
+          "pivot_right_inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128
+          ],
+          "radical_basis": [],
+          "core_nonzero_triples": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              2,
+              7
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              0,
+              4,
+              5
+            ],
+            [
+              0,
+              4,
+              6
+            ],
+            [
+              0,
+              5,
+              6
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              2,
+              6
+            ],
+            [
+              1,
+              2,
+              7
+            ],
+            [
+              1,
+              4,
+              7
+            ],
+            [
+              1,
+              5,
+              7
+            ],
+            [
+              1,
+              6,
+              7
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              5
+            ],
+            [
+              2,
+              3,
+              6
+            ],
+            [
+              2,
+              3,
+              7
+            ],
+            [
+              2,
+              4,
+              6
+            ],
+            [
+              2,
+              6,
+              7
+            ],
+            [
+              3,
+              4,
+              6
+            ],
+            [
+              3,
+              4,
+              7
+            ],
+            [
+              3,
+              5,
+              6
+            ],
+            [
+              3,
+              5,
+              7
+            ],
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              4,
+              5,
+              7
+            ],
+            [
+              5,
+              6,
+              7
+            ]
+          ],
+          "all_ambient_coefficient_checks": 56,
+          "sampling_queries": 8,
+          "sampling_budget_bound": 192,
+          "core_queries": 28,
+          "counts": {
+            "quantum_queries": 36,
+            "scalar_queries": 0,
+            "simulator_evaluations": 9216
+          }
+        }
+      },
+      "standalone_isotropic": {
+        "dimension": 4,
+        "basis": [
+          1,
+          2,
+          4,
+          80
+        ],
+        "counts": {
+          "quantum_queries": 3,
+          "scalar_queries": 0,
+          "simulator_evaluations": 768
+        }
+      },
+      "radical_quotient_isotropic": {
+        "dimension": 4,
+        "guaranteed_dimension": 4,
+        "basis": [
+          1,
+          2,
+          4,
+          80
+        ],
+        "sampling_queries": 9,
+        "extension_queries": 3,
+        "counts": {
+          "quantum_queries": 12,
+          "scalar_queries": 0,
+          "simulator_evaluations": 3072
+        }
+      }
+    }
+  ],
+  "linear_algebra": {
+    "random_matrix_cases": 160,
+    "method": "Exhaustive span and kernel enumeration for n<=7"
+  },
+  "primitives": {
+    "tensors_checked": 21,
+    "independent_value_comparisons": 1257,
+    "successful_actual_walsh_calls": 309,
+    "ordinary_simulator_evaluations": 2377,
+    "nonlinear_slice_rejection": "passed"
+  },
+  "alternating_contraction_gap": {
+    "sharp_probability": "3/8",
+    "directions": {
+      "1": {
+        "bilinear_rank": 2,
+        "ones": 24,
+        "total": 64
+      },
+      "2": {
+        "bilinear_rank": 2,
+        "ones": 24,
+        "total": 64
+      },
+      "3": {
+        "bilinear_rank": 2,
+        "ones": 24,
+        "total": 64
+      },
+      "4": {
+        "bilinear_rank": 2,
+        "ones": 24,
+        "total": 64
+      },
+      "5": {
+        "bilinear_rank": 2,
+        "ones": 24,
+        "total": 64
+      },
+      "6": {
+        "bilinear_rank": 2,
+        "ones": 24,
+        "total": 64
+      },
+      "7": {
+        "bilinear_rank": 2,
+        "ones": 24,
+        "total": 64
+      }
+    }
+  },
+  "timeouts_and_other_modes": {
+    "correct_or_fail_timeouts": [
+      {
+        "budget": 0,
+        "status": "failure",
+        "counts": {
+          "quantum_queries": 0,
+          "scalar_queries": 0,
+          "simulator_evaluations": 0
+        }
+      },
+      {
+        "budget": 4,
+        "status": "failure",
+        "counts": {
+          "quantum_queries": 4,
+          "scalar_queries": 0,
+          "simulator_evaluations": 128
+        }
+      }
+    ],
+    "fixed_budget_radical_counts": {
+      "quantum_queries": 27,
+      "scalar_queries": 0,
+      "simulator_evaluations": 864
+    },
+    "optional_consecutive_rule_counts": {
+      "quantum_queries": 16,
+      "scalar_queries": 0,
+      "simulator_evaluations": 512
+    },
+    "unknown_dimension_isotropic_counts": {
+      "quantum_queries": 152,
+      "scalar_queries": 0,
+      "simulator_evaluations": 38912
+    },
+    "unknown_dimension_isotropic_dimension": 7,
+    "cumulative_offset_L": 16,
+    "analytic_cumulative_error_bound": 4.79036605163639e-05
+  },
+  "summary": {
+    "tensor_recovery_cases": 16,
+    "complete_core_recoveries": 32,
+    "standalone_isotropic_constructions": 16,
+    "radical_quotient_isotropic_constructions": 17,
+    "all_ambient_coefficient_checks": 1182,
+    "logical_queries_in_core_recovery_tests": 1750,
+    "ordinary_simulator_evaluations_in_core_recovery_tests": 559776
+  },
+  "elapsed_classical_simulation_seconds": 12.028558522999447
+}

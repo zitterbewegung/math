@@ -1,0 +1,20 @@
+{
+  "phase": "replay",
+  "python": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+  "packages": {
+    "snappy": "3.3.2",
+    "spherogram": "2.4.1",
+    "sage.version": "10.10"
+  },
+  "system": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "import_seconds": 1.169146058,
+  "timeout_seconds": 1.0,
+  "n": 55,
+  "decisions": {
+    "equivalent": 22,
+    "inequivalent": 33
+  },
+  "mismatches_to_labels": [],
+  "sum_wall_seconds": 14.230298286,
+  "median_decisive_compute_seconds": 0.189940959
+}

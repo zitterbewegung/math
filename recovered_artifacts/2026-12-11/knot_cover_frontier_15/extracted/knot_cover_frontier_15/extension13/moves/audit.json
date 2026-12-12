@@ -1,0 +1,23 @@
+{
+  "spherogram": "2.4.1",
+  "proofs": [
+    {
+      "file": "11a_230-direct.json",
+      "moves": 12,
+      "seconds": 0.006247236000490375,
+      "verified": true
+    },
+    {
+      "file": "11a_311-direct.json",
+      "moves": 13,
+      "seconds": 0.006042898003215669,
+      "verified": true
+    },
+    {
+      "file": "12a_279-direct.json",
+      "moves": 15,
+      "seconds": 0.006838465000328142,
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "panel": "earlier",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "cover_available": true,
+  "regina_available": true,
+  "prep_s": 0.6785918019995734,
+  "seconds": 1,
+  "workers": 2,
+  "extended": true,
+  "summary": {
+    "all": {
+      "after": {
+        "cases": 20,
+        "certified": 20,
+        "verdicts": {
+          "inequivalent": 10,
+          "equivalent": 10
+        },
+        "methods": {
+          "finite-group-longitude": 8,
+          "diagram-bridge": 10,
+          "cover-homology": 2
+        },
+        "seconds": 1.6370871030194394,
+        "median_s": 0.018955781000840943,
+        "median_verified_replay_s": 0.005107134500576649,
+        "unknown": [],
+        "errors": []
+      }
+    },
+    "holdout_positive": {
+      "after": {
+        "cases": 10,
+        "certified": 10,
+        "verdicts": {
+          "equivalent": 10
+        },
+        "methods": {
+          "diagram-bridge": 10
+        },
+        "seconds": 0.9436468970088754,
+        "median_s": 0.03759356300179206,
+        "median_verified_replay_s": 0.0038081945003796136,
+        "unknown": [],
+        "errors": []
+      }
+    },
+    "holdout_shift": {
+      "after": {
+        "cases": 10,
+        "certified": 10,
+        "verdicts": {
+          "inequivalent": 10
+        },
+        "methods": {
+          "finite-group-longitude": 8,
+          "cover-homology": 2
+        },
+        "seconds": 0.693440206010564,
+        "median_s": 0.009866766500636004,
+        "median_verified_replay_s": 0.006670730501355138,
+        "unknown": [],
+        "errors": []
+      }
+    }
+  }
+}

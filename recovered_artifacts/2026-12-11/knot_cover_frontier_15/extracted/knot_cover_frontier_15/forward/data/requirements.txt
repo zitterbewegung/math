@@ -1,0 +1,5 @@
+database-knotinfo==2026.11.2
+spherogram==2.4.1
+snappy-manifolds==1.4
+knot-floer-homology==1.2.2
+sympy==1.14.0

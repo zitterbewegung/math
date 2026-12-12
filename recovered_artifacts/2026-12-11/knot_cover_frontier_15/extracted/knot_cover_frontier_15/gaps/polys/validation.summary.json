@@ -1,0 +1,11 @@
+{
+  "cases_sha256": "a8a81b2979e6a8b1c8232a5b36d03575c0bf715bdbe63e2712db2a69f6e2cee3",
+  "pairs": 20,
+  "distinguished": 10,
+  "ties": 10,
+  "import_warmup_s": 0.9973693650026689,
+  "median_discovery_s": 0.008331187998919631,
+  "total_discovery_s": 0.18473619799988228,
+  "median_replay_s": 0.007507426500524161,
+  "replay_timing": "same process, fresh Link constructed on every call"
+}

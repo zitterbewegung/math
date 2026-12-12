@@ -1,0 +1,16 @@
+exhaustive signature tensors, optimum and rank one: 138
+random signature optimum checks: 80
+average-rank greedy matrix spaces: 300
+weighted witness explicit averages: 30
+nonvacuous planted 9r certificates: 9
+weighted sums / radical elimination / complex derivatives: 160
+complex squared bias uniform checks: 20
+nonuniform complex PRG samples: 64
+random Clifford+T+CCZ comparisons, two engines vs statevector: 200
+complex acceptance-gap decisions: 2
+diagonal exact optimum: 20
+radical family: 1 blocks {'original_variables': 4, 'remaining_variables': 2, 'removed_radicals': 1, 'certificate': 0, 'budget': 0, 'original_radical_codim': 3}
+radical family: 4 blocks {'original_variables': 16, 'remaining_variables': 2, 'removed_radicals': 10, 'certificate': 0, 'budget': 0, 'original_radical_codim': 12}
+radical family: 8 blocks {'original_variables': 32, 'remaining_variables': 2, 'removed_radicals': 22, 'certificate': 0, 'budget': 0, 'original_radical_codim': 24}
+radical family: 12 blocks {'original_variables': 48, 'remaining_variables': 2, 'removed_radicals': 34, 'certificate': 0, 'budget': 0, 'original_radical_codim': 36}
+higher dyadic / controlled phase exact circuit checks: 80

@@ -1,0 +1,12 @@
+{"id": "tie-11a_2-11a_116", "table": "rig-24-9", "counts": [528, 360], "propagation_seconds": 0.0007836660006432794, "braid_seconds": 0.0426786110001558}
+{"id": "tie-11a_19-11a_25", "table": "rig-30-3", "counts": [630, 510], "propagation_seconds": 0.0006460969998443034, "braid_seconds": 0.003323237000586232}
+{"id": "tie-11a_24-11a_26", "table": "rig-30-3", "counts": [270, 150], "propagation_seconds": 0.0007075300018186681, "braid_seconds": 0.003114221999567235}
+{"id": "tie-11a_44-11a_47", "table": "rigclass-288-1025-48-1", "counts": [1728, 2592], "propagation_seconds": 0.013314624997292412, "braid_seconds": 0.012131744999351213}
+{"id": "tie-11a_57-11a_231", "table": "rigclass-288-1025-48-1", "counts": [1728, 2592], "propagation_seconds": 0.013435095999739133, "braid_seconds": 0.012017781999020372}
+{"id": "tie-11a_252-11a_254", "table": "rig-30-3", "counts": [150, 270], "propagation_seconds": 0.0005790860013803467, "braid_seconds": 0.003408276999834925}
+{"id": "tie-11n_35-11n_43", "table": "rig-30-3", "counts": [870, 630], "propagation_seconds": 0.0004744380021293182, "braid_seconds": 0.0032116900001710746}
+{"id": "tie-11n_39-11n_45", "table": "rig-30-3", "counts": [630, 870], "propagation_seconds": 0.0006565229996340349, "braid_seconds": 0.0032371970009990036}
+{"id": "tie-11n_40-11n_46", "table": "rigclass-1512-779-84-1", "counts": [84, 3108], "propagation_seconds": 0.0012649439995584544, "braid_seconds": 0.055358284000249114}
+{"id": "tie-11n_41-11n_47", "table": "rig-30-3", "counts": [510, 630], "propagation_seconds": 0.0006995980002102442, "braid_seconds": 0.003170918000250822}
+{"id": "tie-11n_73-11n_74", "table": "rigclass-288-1025-48-1", "counts": [2016, 1152], "propagation_seconds": 0.014328878998639993, "braid_seconds": 0.011754364000807982}
+{"id": "tie-11n_151-11n_152", "table": "rig-30-3", "counts": [510, 390], "propagation_seconds": 0.0005741390014009085, "braid_seconds": 0.0036570129996107426}

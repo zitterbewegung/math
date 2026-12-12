@@ -1,0 +1,180 @@
+{
+  "post_hoc": true,
+  "tables_examined": 811,
+  "endpoint_counts": 18062,
+  "wall_seconds": 4.46675951999714,
+  "missing": [],
+  "hits": {
+    "fresh-tie-12a_1052-12a_1182": {
+      "table": "rig-12-3",
+      "counts": [
+        12,
+        72
+      ],
+      "count_seconds": 5.329999839887023e-05,
+      "tables_through_hit": 37
+    },
+    "fresh-tie-12n_320-12n_534": {
+      "table": "rig-12-3",
+      "counts": [
+        72,
+        132
+      ],
+      "count_seconds": 5.253900235402398e-05,
+      "tables_through_hit": 37
+    },
+    "fresh-tie-12a_1047-12a_1203": {
+      "table": "rig-15-2",
+      "counts": [
+        135,
+        15
+      ],
+      "count_seconds": 5.8278001233702525e-05,
+      "tables_through_hit": 57
+    },
+    "fresh-tie-12a_131-12a_933": {
+      "table": "rig-20-1",
+      "counts": [
+        140,
+        20
+      ],
+      "count_seconds": 8.62400011101272e-05,
+      "tables_through_hit": 116
+    },
+    "fresh-tie-12a_133-12a_324": {
+      "table": "rig-20-1",
+      "counts": [
+        140,
+        20
+      ],
+      "count_seconds": 8.927499948185869e-05,
+      "tables_through_hit": 116
+    },
+    "fresh-tie-12a_338-12a_783": {
+      "table": "rig-20-2",
+      "counts": [
+        140,
+        20
+      ],
+      "count_seconds": 9.592399874236435e-05,
+      "tables_through_hit": 117
+    },
+    "fresh-tie-12a_829-12a_832": {
+      "table": "rigclass-320-1635-40-1",
+      "counts": [
+        680,
+        360
+      ],
+      "count_seconds": 0.00022453900237451307,
+      "tables_through_hit": 555
+    },
+    "fresh-tie-12n_256-12n_264": {
+      "table": "rigclass-320-1635-40-1",
+      "counts": [
+        680,
+        360
+      ],
+      "count_seconds": 0.00019211000108043663,
+      "tables_through_hit": 555
+    },
+    "fresh-tie-12n_693-12n_696": {
+      "table": "rigclass-320-1635-40-1",
+      "counts": [
+        360,
+        680
+      ],
+      "count_seconds": 0.00021443299920065328,
+      "tables_through_hit": 555
+    },
+    "fresh-tie-12a_154-12a_162": {
+      "table": "rigclass-320-1635-40-2",
+      "counts": [
+        1320,
+        360
+      ],
+      "count_seconds": 0.0002286750022904016,
+      "tables_through_hit": 557
+    },
+    "fresh-tie-12a_844-12a_846": {
+      "table": "rigclass-320-1635-40-2",
+      "counts": [
+        360,
+        680
+      ],
+      "count_seconds": 0.00021528499928535894,
+      "tables_through_hit": 557
+    },
+    "fresh-tie-12n_210-12n_214": {
+      "table": "rigclass-320-1635-40-2",
+      "counts": [
+        680,
+        360
+      ],
+      "count_seconds": 0.00021242000002530403,
+      "tables_through_hit": 557
+    },
+    "fresh-tie-12n_252-12n_262": {
+      "table": "rigclass-320-1635-40-2",
+      "counts": [
+        360,
+        1320
+      ],
+      "count_seconds": 0.00019878000239259563,
+      "tables_through_hit": 557
+    },
+    "fresh-tie-12a_606-12a_715": {
+      "table": "rigclass-168-42-42-1",
+      "counts": [
+        378,
+        42
+      ],
+      "count_seconds": 0.0001356049979222007,
+      "tables_through_hit": 631
+    },
+    "fresh-tie-12n_93-12n_138": {
+      "table": "rigclass-504-156-72-1",
+      "counts": [
+        1584,
+        1080
+      ],
+      "count_seconds": 0.0005230290007602889,
+      "tables_through_hit": 801
+    },
+    "fresh-tie-12n_207-12n_228": {
+      "table": "rigclass-576-8652-72-2",
+      "counts": [
+        2952,
+        1224
+      ],
+      "count_seconds": 0.0005431489989859983,
+      "tables_through_hit": 803
+    },
+    "fresh-tie-12n_691-12n_692": {
+      "table": "rigclass-576-8652-72-2",
+      "counts": [
+        1800,
+        1224
+      ],
+      "count_seconds": 0.000502437000250211,
+      "tables_through_hit": 803
+    },
+    "fresh-tie-12n_123-12n_128": {
+      "table": "rigclass-1512-779-84-2",
+      "counts": [
+        84,
+        1596
+      ],
+      "count_seconds": 0.0008031930010474753,
+      "tables_through_hit": 809
+    },
+    "fresh-tie-12a_44-12a_64": {
+      "table": "rigclass-720-765-90-2",
+      "counts": [
+        5130,
+        1530
+      ],
+      "count_seconds": 0.04205904100308544,
+      "tables_through_hit": 811
+    }
+  }
+}

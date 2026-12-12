@@ -1,0 +1,3 @@
+# Only rank_gap_recovery.py and its verification runner require NumPy.
+# tensor_algorithms.py and verify_algorithms.py use the standard library only.
+numpy==2.3.5

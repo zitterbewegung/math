@@ -1,0 +1,89 @@
+{
+  "title": "Alternating trilinear tensor quantum algorithms: validation summary",
+  "date": "2026-12-10",
+  "status": "PASS",
+  "experiment_type": "Classical simulation of specified quantum operations; no quantum hardware or runtime speedup measured",
+  "reconstruction": {
+    "seed": 20261210,
+    "delta": 0.0001,
+    "cases": 16,
+    "complete_core_recoveries_passed": 32,
+    "all_ambient_coefficient_checks_passed": 1182,
+    "unknown_dimension_method": "cumulative rank-growth stopping, no supplied k",
+    "known_dimension_method": "correct-or-fail under exact k promise",
+    "hidden_coordinate_cases": [
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        10,
+        8
+      ]
+    ],
+    "independent_matrix_checks_passed": 160,
+    "actual_Walsh_primitive_checks_passed": 309,
+    "independent_tensor_evaluation_checks_passed": 1257,
+    "standalone_isotropic_outputs_passed": 16,
+    "radical_quotient_isotropic_outputs_passed": 17,
+    "logical_quantum_queries_in_recovery_tests": 1750,
+    "ordinary_classical_evaluations_to_simulate_recovery": 559776
+  },
+  "rank_gap_recovery": {
+    "fixtures": [
+      {
+        "n": 5,
+        "h": 4,
+        "r": 1,
+        "recovery_runs_passed": 12,
+        "directions_checked": 32,
+        "maximum_inside_rank": 2,
+        "minimum_outside_rank": 4
+      },
+      {
+        "n": 8,
+        "h": 6,
+        "r": 2,
+        "recovery_runs_passed": 12,
+        "directions_checked": 256,
+        "maximum_inside_rank": 4,
+        "minimum_outside_rank": 6
+      },
+      {
+        "n": 11,
+        "h": 8,
+        "r": 3,
+        "recovery_runs_passed": 12,
+        "directions_checked": 2048,
+        "maximum_inside_rank": 6,
+        "minimum_outside_rank": 8
+      }
+    ],
+    "total_recovery_runs_passed": 36,
+    "total_direction_ranks_independently_checked": 2336,
+    "maximum_state_amplitude_discrepancy": 1.1102230246251565e-16,
+    "fixture_distribution": "Constructed finite-field pencils with invertible hidden coordinate changes; not random planted draws",
+    "promise_failure_counterexample": "PASS: nonzero volume form in dimension4 accepts every direction at r=1 and exhausts its budget",
+    "maximal_not_maximum_counterexample": "PASS: an inclusion-maximal dimension3 space coexists with a dimension4 isotropic space in ambient dimension5"
+  },
+  "mathematical_scope": {
+    "reconstruction_quantum_bound": "Theta(k^2) coherent scalar evaluation queries, constant error, n>=k>=6",
+    "reconstruction_classical_bound": "Theta(nk+k^3) scalar evaluation queries, constant error, n>=k>=6",
+    "rank_gap_bound": "Expected O(2^(r/2)) rank-predicate calls under exact global rank-gap promise",
+    "novelty": "No equivalent full reconstruction theorem found in the inspected primary sources; primitives and architecture are established; priority not certified",
+    "formal_verification": false,
+    "physical_quantum_execution": false
+  }
+}

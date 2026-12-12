@@ -1,0 +1,88 @@
+{
+  "cases_sha256": "d5a14aaab388ed1d816c8808d320818ab25d3612ab8175657f278f8268b446a1",
+  "rounds": 1,
+  "local_seconds": 0.1,
+  "geometry_seconds": 1.0,
+  "replay_seconds": 1.0,
+  "import_s_excluded": 1.7666238140009227,
+  "python": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "packages": {
+    "sage": "10.10",
+    "snappy": "3.3.2",
+    "numpy": "2.5.5",
+    "sympy": "1.14.0",
+    "spherogram": "2.4.1"
+  },
+  "geometry_algorithm": "snappy-verified-signed-canonical-v1",
+  "case_order_shuffle_seed": 99521,
+  "cpu_count": 9,
+  "strategies": {
+    "local_first": {
+      "n": 55,
+      "replayed_decisions": {
+        "inequivalent": 33,
+        "equivalent": 22
+      },
+      "chosen_stages": {
+        "local": 22,
+        "geometry": 33
+      },
+      "mismatch_ids": [],
+      "local_attempts": {
+        "success": 22,
+        "timeout": 33
+      },
+      "errors": [],
+      "discovery_s": {
+        "n": 55,
+        "sum": 11.321015884001099,
+        "median": 0.28296402500018303
+      },
+      "replay_s": {
+        "n": 55,
+        "sum": 7.022947997003939,
+        "median": 0.16900590099976398
+      },
+      "discovery_plus_replay_s": {
+        "n": 55,
+        "sum": 18.34688981400177,
+        "median": 0.45134538499951304
+      }
+    },
+    "geometry_only": {
+      "n": 55,
+      "replayed_decisions": {
+        "inequivalent": 33,
+        "equivalent": 22
+      },
+      "chosen_stages": {
+        "geometry": 55
+      },
+      "mismatch_ids": [],
+      "local_attempts": {},
+      "errors": [],
+      "discovery_s": {
+        "n": 55,
+        "sum": 11.495729251002558,
+        "median": 0.20203696899989154
+      },
+      "replay_s": {
+        "n": 55,
+        "sum": 11.795185523002147,
+        "median": 0.2066597949997231
+      },
+      "discovery_plus_replay_s": {
+        "n": 55,
+        "sum": 23.29419232500186,
+        "median": 0.41331897100099013
+      }
+    },
+    "paired": {
+      "n": 55,
+      "local_first_faster_discovery": 23,
+      "median_local_first_minus_geometry_discovery_s": 0.08725060799952189,
+      "disagreeing_replayed_verdict_ids": []
+    }
+  }
+}

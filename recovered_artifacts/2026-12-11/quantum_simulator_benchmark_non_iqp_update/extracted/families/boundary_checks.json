@@ -1,0 +1,13 @@
+{
+  "simon_nonlinear_oracle_periods": 501,
+  "maximum_queries": 31,
+  "max_problem_size_n": 8,
+  "dense_qaoa_vertices": 9,
+  "depth": 1,
+  "active_light_cone": 9,
+  "qft_inverse_return_after_dephasing": 0.001953125,
+  "coherent_qft_inverse_return": 1,
+  "transverse_term_weight_zero_leakage": 0.4999999999999999,
+  "half_filling_dimension_100": 100891344545564193334812497256,
+  "conclusion": "passing examples check discovery; refusal examples only concern this certificate"
+}

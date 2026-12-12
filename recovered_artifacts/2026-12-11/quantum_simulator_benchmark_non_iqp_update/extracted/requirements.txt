@@ -1,0 +1,6 @@
+numpy==2.3.5
+scipy==1.17.0
+cirq-core==1.7.0
+qsimcirq==0.22.1
+qiskit==2.6.3
+qiskit-aer==0.18.4

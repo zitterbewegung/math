@@ -1,0 +1,6 @@
+{
+  "selection": "Greedy set cover by differential counts on the twelve unresolved development pairs. Candidate tables were examined in order of increasing size until all twelve had a witness. Equal-coverage choices prefer smaller order.",
+  "table_file_sha256": "ed8a6e14581ce59cee2f4d150cafe7f361477658ef73f47e81bbd4d3741433fe",
+  "order": ["rig-24-9", "rig-30-3", "rigclass-288-1025-48-1", "rigclass-1512-779-84-1"],
+  "holdout": "Evaluate all four frozen tables on thirty new pairs. Report the first difference in the frozen order and record the complete count vectors. No labels are used to compute counts."
+}

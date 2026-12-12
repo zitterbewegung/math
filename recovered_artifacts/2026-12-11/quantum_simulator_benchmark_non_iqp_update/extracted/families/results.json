@@ -1,0 +1,186 @@
+{
+  "repeats": 3,
+  "statistic": "median fresh computation, seconds, imports excluded",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "rows": [
+    {
+      "family": "Grover",
+      "logical_wires": 10,
+      "query": "one output probability",
+      "specialized_s": 2.2220001483219676e-06,
+      "dense_reference_s": 0.00010403500004940724,
+      "value_real": 0.9994612447444079,
+      "value_imag": 0.0,
+      "absolute_error": 2.220446049250313e-16,
+      "structural_detail": "explicit singleton predicate; iterations=25"
+    },
+    {
+      "family": "Grover",
+      "logical_wires": 16,
+      "query": "one output probability",
+      "specialized_s": 6.960001428524265e-07,
+      "dense_reference_s": 0.007832499999949505,
+      "value_real": 0.9999882596461666,
+      "value_imag": 0.0,
+      "absolute_error": 0.0,
+      "structural_detail": "explicit singleton predicate; iterations=201"
+    },
+    {
+      "family": "Simon",
+      "logical_wires": 12,
+      "query": "one input-register output probability",
+      "specialized_s": 2.612000116641866e-06,
+      "dense_reference_s": 0.0001293599998462014,
+      "value_real": 0.03125,
+      "value_imag": 0.0,
+      "absolute_error": 2.7755575615628914e-17,
+      "structural_detail": "public GF(2) evaluation rows; rank found, period absent"
+    },
+    {
+      "family": "Simon",
+      "logical_wires": 16,
+      "query": "one input-register output probability",
+      "specialized_s": 2.0960001165803988e-06,
+      "dense_reference_s": 0.0014834349999546248,
+      "value_real": 0.0078125,
+      "value_imag": 0.0,
+      "absolute_error": 1.0408340855860843e-17,
+      "structural_detail": "public GF(2) evaluation rows; rank found, period absent"
+    },
+    {
+      "family": "QFT",
+      "logical_wires": 10,
+      "query": "one output probability",
+      "specialized_s": 1.3465999927575467e-05,
+      "dense_reference_s": 0.00015923099999781698,
+      "value_real": 0.8725509631463807,
+      "value_imag": 0.0,
+      "absolute_error": 1.887379141862766e-15,
+      "structural_detail": "public independent product inputs; positive-sign QFT"
+    },
+    {
+      "family": "QFT",
+      "logical_wires": 16,
+      "query": "one output probability",
+      "specialized_s": 1.7716000002110377e-05,
+      "dense_reference_s": 0.005036056000108147,
+      "value_real": 0.8193886240001554,
+      "value_imag": 0.0,
+      "absolute_error": 2.55351295663786e-15,
+      "structural_detail": "public independent product inputs; positive-sign QFT"
+    },
+    {
+      "family": "Phase estimation",
+      "logical_wires": 11,
+      "query": "one control-register probability",
+      "specialized_s": 5.865000048288493e-06,
+      "dense_reference_s": 0.0002141099998880236,
+      "value_real": 0.8549320141374651,
+      "value_imag": 0.0,
+      "absolute_error": 2.220446049250313e-16,
+      "structural_detail": "public local diagonal terms, basis input, eigenphase derived; m=7"
+    },
+    {
+      "family": "Phase estimation",
+      "logical_wires": 16,
+      "query": "one control-register probability",
+      "specialized_s": 3.4950001008837717e-06,
+      "dense_reference_s": 0.0026196850001269922,
+      "value_real": 0.821531081920056,
+      "value_imag": 0.0,
+      "absolute_error": 2.220446049250313e-16,
+      "structural_detail": "public local diagonal terms, basis input, eigenphase derived; m=10"
+    },
+    {
+      "family": "Shor order finding",
+      "logical_wires": 15,
+      "query": "one control-register probability",
+      "specialized_s": 7.308000022021588e-06,
+      "dense_reference_s": 0.00042303999998694053,
+      "value_real": 0.1139871278332317,
+      "value_imag": 0.0,
+      "absolute_error": 2.7755575615628914e-17,
+      "structural_detail": "N=21, a=2; r discovered by BSGS, m=10; ideal arithmetic oracle semantics"
+    },
+    {
+      "family": "Shor order finding",
+      "logical_wires": 18,
+      "query": "one control-register probability",
+      "specialized_s": 3.572999958123546e-06,
+      "dense_reference_s": 0.005637055999841323,
+      "value_real": 1.1828739773502533e-06,
+      "value_imag": 0.0,
+      "absolute_error": 8.470329472543003e-22,
+      "structural_detail": "N=55, a=2; r discovered by BSGS, m=12; ideal arithmetic oracle semantics"
+    },
+    {
+      "family": "QAOA",
+      "logical_wires": 12,
+      "query": "mean cut indicator of edge (0,1)",
+      "specialized_s": 0.00011094900014541054,
+      "dense_reference_s": 0.001855576000025394,
+      "value_real": 0.6421717410254965,
+      "value_imag": 0.0,
+      "absolute_error": 6.661338147750939e-16,
+      "structural_detail": "weighted cycle from explicit edges; depth=2, causal width=6"
+    },
+    {
+      "family": "QAOA",
+      "logical_wires": 18,
+      "query": "mean cut indicator of edge (0,1)",
+      "specialized_s": 0.00022401299997909518,
+      "dense_reference_s": 0.45364409499984504,
+      "value_real": 0.588908506527174,
+      "value_imag": 0.0,
+      "absolute_error": 8.881784197001252e-16,
+      "structural_detail": "weighted cycle from explicit edges; depth=3, causal width=8"
+    },
+    {
+      "family": "QAOA range-two",
+      "logical_wires": 16,
+      "query": "mean cut indicator of edge (0,1)",
+      "specialized_s": 0.00035144999992553494,
+      "dense_reference_s": 0.031936113000028854,
+      "value_real": 0.5067443847120423,
+      "value_imag": 0.0,
+      "absolute_error": 3.3306690738754696e-16,
+      "structural_detail": "weighted range-two ring; depth=2, causal width=10"
+    },
+    {
+      "family": "QAOA range-two",
+      "logical_wires": 18,
+      "query": "mean cut indicator of edge (0,1)",
+      "specialized_s": 0.0049200620001101925,
+      "dense_reference_s": 0.30385146200001145,
+      "value_real": 0.5647152221974834,
+      "value_imag": 0.0,
+      "absolute_error": 6.661338147750939e-16,
+      "structural_detail": "weighted range-two ring; depth=3, causal width=14"
+    },
+    {
+      "family": "Hamiltonian dynamics",
+      "logical_wires": 11,
+      "query": "signed complex transition amplitude",
+      "specialized_s": 0.0006287820001489308,
+      "dense_reference_s": 0.0045231229998989875,
+      "value_real": 0.1705467676618439,
+      "value_imag": -0.48478241631226027,
+      "absolute_error": 1.1443916996305594e-16,
+      "structural_detail": "inhomogeneous interacting XXZ-type chain; k=2, dimension=55, Taylor tail <=1e-13"
+    },
+    {
+      "family": "Hamiltonian dynamics",
+      "logical_wires": 16,
+      "query": "signed complex transition amplitude",
+      "specialized_s": 0.001389822999954049,
+      "dense_reference_s": 0.1046373289998428,
+      "value_real": 0.15055703450875849,
+      "value_imag": -0.30865922349468305,
+      "absolute_error": 6.206335383118183e-17,
+      "structural_detail": "inhomogeneous interacting XXZ-type chain; k=3, dimension=560, Taylor tail <=1e-13"
+    }
+  ]
+}

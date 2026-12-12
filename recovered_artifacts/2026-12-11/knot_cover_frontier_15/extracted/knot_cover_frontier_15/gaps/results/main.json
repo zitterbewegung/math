@@ -1,0 +1,177 @@
+{
+  "panel": "main",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "cover_available": true,
+  "prep_s": 0.818876306002494,
+  "seconds": 1,
+  "workers": 2,
+  "summary": {
+    "all": {
+      "after": {
+        "cases": 55,
+        "certified": 55,
+        "verdicts": {
+          "equivalent": 22,
+          "inequivalent": 33
+        },
+        "methods": {
+          "diagram-bridge": 22,
+          "finite-group-longitude": 32,
+          "cover-homology": 1
+        },
+        "seconds": 1.0847238720016321,
+        "median_s": 0.011229719999391818,
+        "median_verified_replay_s": 0.005138112999702571,
+        "unknown": [],
+        "errors": []
+      },
+      "before": {
+        "cases": 55,
+        "certified": 43,
+        "verdicts": {
+          "equivalent": 22,
+          "inequivalent": 21
+        },
+        "methods": {
+          "diagram-bridge": 19,
+          "moves": 2,
+          "projective-class": 19,
+          "quandle": 2,
+          "garside-closure": 1
+        },
+        "seconds": 12.076912312997592,
+        "median_s": 0.040799845999572426,
+        "median_verified_replay_s": 0.005720508997910656,
+        "unknown": [
+          "tie-11a_57-11a_231",
+          "tie-11a_19-11a_25",
+          "tie-11n_35-11n_43",
+          "tie-11a_24-11a_26",
+          "tie-11n_39-11n_45",
+          "tie-11a_44-11a_47",
+          "tie-11a_252-11a_254",
+          "tie-11n_40-11n_46",
+          "tie-11n_41-11n_47",
+          "tie-11a_2-11a_116",
+          "tie-11n_151-11n_152",
+          "tie-11n_73-11n_74"
+        ],
+        "errors": []
+      }
+    },
+    "alexander_jones_tie": {
+      "after": {
+        "cases": 33,
+        "certified": 33,
+        "verdicts": {
+          "inequivalent": 33
+        },
+        "methods": {
+          "finite-group-longitude": 32,
+          "cover-homology": 1
+        },
+        "seconds": 0.4208852410047257,
+        "median_s": 0.009415488999366062,
+        "median_verified_replay_s": 0.005913833003432956,
+        "unknown": [],
+        "errors": []
+      },
+      "before": {
+        "cases": 33,
+        "certified": 21,
+        "verdicts": {
+          "inequivalent": 21
+        },
+        "methods": {
+          "projective-class": 19,
+          "quandle": 2
+        },
+        "seconds": 11.047218825999153,
+        "median_s": 0.04990978299974813,
+        "median_verified_replay_s": 0.009101940999244107,
+        "unknown": [
+          "tie-11a_57-11a_231",
+          "tie-11a_19-11a_25",
+          "tie-11n_35-11n_43",
+          "tie-11a_24-11a_26",
+          "tie-11n_39-11n_45",
+          "tie-11a_44-11a_47",
+          "tie-11a_252-11a_254",
+          "tie-11n_40-11n_46",
+          "tie-11n_41-11n_47",
+          "tie-11a_2-11a_116",
+          "tie-11n_151-11n_152",
+          "tie-11n_73-11n_74"
+        ],
+        "errors": []
+      }
+    },
+    "independent_positive": {
+      "after": {
+        "cases": 10,
+        "certified": 10,
+        "verdicts": {
+          "equivalent": 10
+        },
+        "methods": {
+          "diagram-bridge": 10
+        },
+        "seconds": 0.23829892700450728,
+        "median_s": 0.013394599000093876,
+        "median_verified_replay_s": 0.0036155100005998975,
+        "unknown": [],
+        "errors": []
+      },
+      "before": {
+        "cases": 10,
+        "certified": 10,
+        "verdicts": {
+          "equivalent": 10
+        },
+        "methods": {
+          "diagram-bridge": 8,
+          "moves": 2
+        },
+        "seconds": 0.42080140699181356,
+        "median_s": 0.03205797899863683,
+        "median_verified_replay_s": 0.0034340014990448253,
+        "unknown": [],
+        "errors": []
+      }
+    },
+    "published_exchange": {
+      "after": {
+        "cases": 12,
+        "certified": 12,
+        "verdicts": {
+          "equivalent": 12
+        },
+        "methods": {
+          "diagram-bridge": 12
+        },
+        "seconds": 0.42553970399239915,
+        "median_s": 0.026544906499111676,
+        "median_verified_replay_s": 0.003570360500816605,
+        "unknown": [],
+        "errors": []
+      },
+      "before": {
+        "cases": 12,
+        "certified": 12,
+        "verdicts": {
+          "equivalent": 12
+        },
+        "methods": {
+          "diagram-bridge": 11,
+          "garside-closure": 1
+        },
+        "seconds": 0.6088920800066262,
+        "median_s": 0.03596190200005367,
+        "median_verified_replay_s": 0.0037304574998415774,
+        "unknown": [],
+        "errors": []
+      }
+    }
+  }
+}

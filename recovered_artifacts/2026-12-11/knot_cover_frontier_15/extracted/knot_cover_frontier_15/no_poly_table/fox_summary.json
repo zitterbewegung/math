@@ -1,0 +1,431 @@
+{
+  "primes": [
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23,
+    29,
+    31
+  ],
+  "source_csv_sha256": "ed4447ff81dc50e2561764760d631356186c34e2dd35f89cc84e0a4d8fedd3d0",
+  "source_index_sha256": "1637ac99bbfb350208b7a72f93b16ac4278e5be10af1bae0c42b2e5d450a8547",
+  "brute_force_check": {
+    "braids": 9,
+    "primes": [
+      3,
+      5,
+      7,
+      11
+    ],
+    "successful_brute_comparisons": 36
+  },
+  "fox": {
+    "representatives": 2977,
+    "distinct_profiles": 78,
+    "singleton_names": 11,
+    "ambiguous_names": 2966,
+    "largest_bucket": 938,
+    "total_pairs": 4429776,
+    "unresolved_pairs": 525782,
+    "separated_pairs": 3903994,
+    "candidate_count_mean_over_table_names": 354.22942559623783,
+    "bucket_size_histogram": {
+      "1": 11,
+      "2": 3,
+      "3": 3,
+      "4": 2,
+      "6": 2,
+      "7": 1,
+      "8": 3,
+      "9": 1,
+      "10": 1,
+      "11": 2,
+      "12": 1,
+      "13": 2,
+      "15": 2,
+      "16": 2,
+      "17": 1,
+      "18": 2,
+      "19": 1,
+      "20": 4,
+      "21": 1,
+      "22": 3,
+      "23": 1,
+      "24": 1,
+      "28": 2,
+      "29": 1,
+      "31": 3,
+      "32": 1,
+      "33": 1,
+      "34": 2,
+      "35": 1,
+      "36": 1,
+      "37": 1,
+      "39": 1,
+      "40": 1,
+      "42": 1,
+      "44": 1,
+      "46": 2,
+      "50": 1,
+      "57": 1,
+      "58": 1,
+      "59": 1,
+      "94": 1,
+      "101": 1,
+      "138": 1,
+      "302": 1,
+      "938": 1
+    }
+  },
+  "seven_quandles": {
+    "representatives": 2977,
+    "distinct_profiles": 2043,
+    "singleton_names": 1686,
+    "ambiguous_names": 1291,
+    "largest_bucket": 37,
+    "total_pairs": 4429776,
+    "unresolved_pairs": 4389,
+    "separated_pairs": 4425387,
+    "candidate_count_mean_over_table_names": 3.948605979173665,
+    "bucket_size_histogram": {
+      "1": 1686,
+      "2": 196,
+      "3": 69,
+      "4": 39,
+      "5": 12,
+      "6": 7,
+      "7": 7,
+      "8": 5,
+      "9": 4,
+      "10": 2,
+      "11": 2,
+      "12": 4,
+      "13": 2,
+      "14": 1,
+      "17": 1,
+      "20": 1,
+      "21": 1,
+      "23": 1,
+      "25": 1,
+      "36": 1,
+      "37": 1
+    }
+  },
+  "fox_and_seven_quandles": {
+    "representatives": 2977,
+    "distinct_profiles": 2559,
+    "singleton_names": 2355,
+    "ambiguous_names": 622,
+    "largest_bucket": 23,
+    "total_pairs": 4429776,
+    "unresolved_pairs": 1192,
+    "separated_pairs": 4428584,
+    "candidate_count_mean_over_table_names": 1.8008061807188445,
+    "bucket_size_histogram": {
+      "1": 2355,
+      "2": 130,
+      "3": 32,
+      "4": 12,
+      "5": 12,
+      "6": 6,
+      "7": 5,
+      "8": 2,
+      "11": 3,
+      "15": 1,
+      "23": 1
+    }
+  },
+  "index_build_from_decoded_braids_seconds": 0.198078731,
+  "profile_time_per_table_braid": {
+    "total_seconds": 0.196865698,
+    "median_ms": 0.067782,
+    "p95_ms": 0.102455,
+    "max_ms": 0.446644
+  },
+  "timing_scope": "Warm Python process, one pass of 2977 validated braid profiles. Index build includes bucket insertion, excludes source file parsing, verification and reporting.",
+  "per_prime_count_histogram": {
+    "3": {
+      "3": 1893,
+      "9": 920,
+      "27": 157,
+      "81": 7
+    },
+    "5": {
+      "5": 2307,
+      "25": 640,
+      "125": 30
+    },
+    "7": {
+      "7": 2498,
+      "49": 467,
+      "343": 12
+    },
+    "11": {
+      "11": 2692,
+      "121": 279,
+      "1331": 6
+    },
+    "13": {
+      "13": 2728,
+      "169": 246,
+      "2197": 3
+    },
+    "17": {
+      "17": 2785,
+      "289": 191,
+      "4913": 1
+    },
+    "19": {
+      "19": 2818,
+      "361": 158,
+      "6859": 1
+    },
+    "23": {
+      "23": 2849,
+      "529": 128
+    },
+    "29": {
+      "29": 2880,
+      "841": 97
+    },
+    "31": {
+      "31": 2890,
+      "961": 87
+    }
+  },
+  "primed_queries": {
+    "source_sha256": "1eaabe9f06b95678d83a102bf37d2b2614aea4f6a97c7067af670ac928dbddf8",
+    "profile_and_bucket_lookup": {
+      "total_seconds": 0.003067466,
+      "median_ms": 0.084492,
+      "p95_ms": 0.210598,
+      "max_ms": 0.214784
+    },
+    "groups": {
+      "fresh_markov": {
+        "queries": 24,
+        "true_name_retained": 24,
+        "candidate_count_median": 94.0,
+        "candidate_count_max": 938,
+        "singleton_queries": 0
+      },
+      "previous_vogel": {
+        "queries": 10,
+        "true_name_retained": 10,
+        "candidate_count_median": 40.5,
+        "candidate_count_max": 302,
+        "singleton_queries": 0
+      }
+    },
+    "results": [
+      {
+        "id": "fresh-01",
+        "group": "fresh_markov",
+        "candidate_count": 59,
+        "true_name_retained": true
+      },
+      {
+        "id": "fresh-02",
+        "group": "fresh_markov",
+        "candidate_count": 938,
+        "true_name_retained": true
+      },
+      {
+        "id": "fresh-03",
+        "group": "fresh_markov",
+        "candidate_count": 94,
+        "true_name_retained": true
+      },
+      {
+        "id": "fresh-04",
+        "group": "fresh_markov",
+        "candidate_count": 302,
+        "true_name_retained": true
+      },
+      {
+        "id": "fresh-05",
+        "group": "fresh_markov",
+        "candidate_count": 22,
+        "true_name_retained": true
+      },
+      {
+        "id": "fresh-06",
+        "group": "fresh_markov",
+        "candidate_count": 46,
+        "true_name_retained": true
+      },
+      {
+        "id": "fresh-07",
+        "group": "fresh_markov",
+        "candidate_count": 101,
+        "true_name_retained": true
+      },
+      {
+        "id": "fresh-08",
+        "group": "fresh_markov",
+        "candidate_count": 20,
+        "true_name_retained": true
+      },
+      {
+        "id": "fresh-09",
+        "group": "fresh_markov",
+        "candidate_count": 302,
+        "true_name_retained": true
+      },
+      {
+        "id": "fresh-10",
+        "group": "fresh_markov",
+        "candidate_count": 31,
+        "true_name_retained": true
+      },
+      {
+        "id": "fresh-11",
+        "group": "fresh_markov",
+        "candidate_count": 59,
+        "true_name_retained": true
+      },
+      {
+        "id": "fresh-12",
+        "group": "fresh_markov",
+        "candidate_count": 21,
+        "true_name_retained": true
+      },
+      {
+        "id": "fresh-13",
+        "group": "fresh_markov",
+        "candidate_count": 938,
+        "true_name_retained": true
+      },
+      {
+        "id": "fresh-14",
+        "group": "fresh_markov",
+        "candidate_count": 938,
+        "true_name_retained": true
+      },
+      {
+        "id": "fresh-15",
+        "group": "fresh_markov",
+        "candidate_count": 46,
+        "true_name_retained": true
+      },
+      {
+        "id": "fresh-16",
+        "group": "fresh_markov",
+        "candidate_count": 11,
+        "true_name_retained": true
+      },
+      {
+        "id": "fresh-17",
+        "group": "fresh_markov",
+        "candidate_count": 24,
+        "true_name_retained": true
+      },
+      {
+        "id": "fresh-18",
+        "group": "fresh_markov",
+        "candidate_count": 938,
+        "true_name_retained": true
+      },
+      {
+        "id": "fresh-19",
+        "group": "fresh_markov",
+        "candidate_count": 138,
+        "true_name_retained": true
+      },
+      {
+        "id": "fresh-20",
+        "group": "fresh_markov",
+        "candidate_count": 50,
+        "true_name_retained": true
+      },
+      {
+        "id": "fresh-21",
+        "group": "fresh_markov",
+        "candidate_count": 101,
+        "true_name_retained": true
+      },
+      {
+        "id": "fresh-22",
+        "group": "fresh_markov",
+        "candidate_count": 94,
+        "true_name_retained": true
+      },
+      {
+        "id": "fresh-23",
+        "group": "fresh_markov",
+        "candidate_count": 938,
+        "true_name_retained": true
+      },
+      {
+        "id": "fresh-24",
+        "group": "fresh_markov",
+        "candidate_count": 94,
+        "true_name_retained": true
+      },
+      {
+        "id": "previous-01",
+        "group": "previous_vogel",
+        "candidate_count": 101,
+        "true_name_retained": true
+      },
+      {
+        "id": "previous-02",
+        "group": "previous_vogel",
+        "candidate_count": 20,
+        "true_name_retained": true
+      },
+      {
+        "id": "previous-03",
+        "group": "previous_vogel",
+        "candidate_count": 94,
+        "true_name_retained": true
+      },
+      {
+        "id": "previous-04",
+        "group": "previous_vogel",
+        "candidate_count": 19,
+        "true_name_retained": true
+      },
+      {
+        "id": "previous-05",
+        "group": "previous_vogel",
+        "candidate_count": 302,
+        "true_name_retained": true
+      },
+      {
+        "id": "previous-06",
+        "group": "previous_vogel",
+        "candidate_count": 22,
+        "true_name_retained": true
+      },
+      {
+        "id": "previous-07",
+        "group": "previous_vogel",
+        "candidate_count": 20,
+        "true_name_retained": true
+      },
+      {
+        "id": "previous-08",
+        "group": "previous_vogel",
+        "candidate_count": 20,
+        "true_name_retained": true
+      },
+      {
+        "id": "previous-09",
+        "group": "previous_vogel",
+        "candidate_count": 59,
+        "true_name_retained": true
+      },
+      {
+        "id": "previous-10",
+        "group": "previous_vogel",
+        "candidate_count": 59,
+        "true_name_retained": true
+      }
+    ]
+  }
+}

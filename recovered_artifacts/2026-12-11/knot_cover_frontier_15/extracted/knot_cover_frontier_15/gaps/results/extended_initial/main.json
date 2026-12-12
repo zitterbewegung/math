@@ -1,0 +1,84 @@
+{
+  "panel": "main",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "cover_available": true,
+  "prep_s": 2.021783429001516,
+  "seconds": 1,
+  "workers": 2,
+  "extended": true,
+  "summary": {
+    "all": {
+      "after": {
+        "cases": 55,
+        "certified": 55,
+        "verdicts": {
+          "equivalent": 22,
+          "inequivalent": 33
+        },
+        "methods": {
+          "diagram-bridge": 22,
+          "finite-group-longitude": 32,
+          "cover-homology": 1
+        },
+        "seconds": 2.4928868310125836,
+        "median_s": 0.03569655100000091,
+        "median_verified_replay_s": 0.01286372800313984,
+        "unknown": [],
+        "errors": []
+      }
+    },
+    "alexander_jones_tie": {
+      "after": {
+        "cases": 33,
+        "certified": 33,
+        "verdicts": {
+          "inequivalent": 33
+        },
+        "methods": {
+          "finite-group-longitude": 32,
+          "cover-homology": 1
+        },
+        "seconds": 1.2269197650166461,
+        "median_s": 0.026942996002617292,
+        "median_verified_replay_s": 0.016179283000383293,
+        "unknown": [],
+        "errors": []
+      }
+    },
+    "independent_positive": {
+      "after": {
+        "cases": 10,
+        "certified": 10,
+        "verdicts": {
+          "equivalent": 10
+        },
+        "methods": {
+          "diagram-bridge": 10
+        },
+        "seconds": 0.4059540779926465,
+        "median_s": 0.03581650349951815,
+        "median_verified_replay_s": 0.010450354999193223,
+        "unknown": [],
+        "errors": []
+      }
+    },
+    "published_exchange": {
+      "after": {
+        "cases": 12,
+        "certified": 12,
+        "verdicts": {
+          "equivalent": 12
+        },
+        "methods": {
+          "diagram-bridge": 12
+        },
+        "seconds": 0.860012988003291,
+        "median_s": 0.051184267502321745,
+        "median_verified_replay_s": 0.008701007500349078,
+        "unknown": [],
+        "errors": []
+      }
+    }
+  }
+}

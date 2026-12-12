@@ -1,0 +1,11 @@
+name: knot-geometry
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - sagelib=10.10
+  - pip
+  - pip:
+      - snappy==3.3.2
+      - spherogram==2.4.1
+      - scipy==1.18.1

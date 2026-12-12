@@ -1,0 +1,8 @@
+10240 complete-spectrum signed amplitude comparisons; both Gauss signs observed.
+Three signed-backend negative controls rejected.
+n,r,terms,chart_plan_from_anf_W_seconds,reference_amplitudes
+19,3,525,0.004212,64
+37,5,4197,0.020907,64
+82,10,45800,0.275496,64
+118,14,134917,0.866302,64
+172,20,414629,3.593319,64

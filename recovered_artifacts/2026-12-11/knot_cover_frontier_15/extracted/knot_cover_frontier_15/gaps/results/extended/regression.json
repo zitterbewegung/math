@@ -1,0 +1,57 @@
+{
+  "panel": "regression",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "cover_available": true,
+  "regina_available": true,
+  "prep_s": 1.0585186329990393,
+  "seconds": 1,
+  "workers": 2,
+  "extended": true,
+  "summary": {
+    "all": {
+      "after": {
+        "cases": 85,
+        "certified": 85,
+        "verdicts": {
+          "equivalent": 36,
+          "inequivalent": 49
+        },
+        "methods": {
+          "diagram-bridge": 34,
+          "skein": 2,
+          "cover-homology": 11,
+          "finite-group-longitude": 36,
+          "clifford-torus-swap": 2
+        },
+        "seconds": 1.4254941440012772,
+        "median_s": 0.011387162001483375,
+        "median_verified_replay_s": 0.006078962000174215,
+        "unknown": [],
+        "errors": []
+      }
+    },
+    "original": {
+      "after": {
+        "cases": 85,
+        "certified": 85,
+        "verdicts": {
+          "equivalent": 36,
+          "inequivalent": 49
+        },
+        "methods": {
+          "diagram-bridge": 34,
+          "skein": 2,
+          "cover-homology": 11,
+          "finite-group-longitude": 36,
+          "clifford-torus-swap": 2
+        },
+        "seconds": 1.4254941440012772,
+        "median_s": 0.011387162001483375,
+        "median_verified_replay_s": 0.006078962000174215,
+        "unknown": [],
+        "errors": []
+      }
+    }
+  }
+}

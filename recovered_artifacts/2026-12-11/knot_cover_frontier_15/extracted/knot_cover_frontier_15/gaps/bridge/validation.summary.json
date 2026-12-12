@@ -1,0 +1,14 @@
+{
+  "cases_sha256": "a8a81b2979e6a8b1c8232a5b36d03575c0bf715bdbe63e2712db2a69f6e2cee3",
+  "input_count": 20,
+  "seconds": 1.0,
+  "counts": {
+    "narrow": 7,
+    "baseline": 3,
+    "exhausted": 10
+  },
+  "median_discovery_s": 0.21935220249906706,
+  "total_discovery_s": 4.63261666800463,
+  "replays": 10,
+  "median_fresh_replay_s": 0.002975487999719917
+}

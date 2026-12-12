@@ -1,0 +1,132 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=.83in]{geometry}
+\usepackage{amsmath,amssymb,mathtools,microtype,booktabs,xcolor,hyperref,fancyhdr}
+\definecolor{ink}{HTML}{173B56}\hypersetup{colorlinks=true,urlcolor=ink,linkcolor=ink}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\textsf{STRUCTURAL SIMULATION OF QUANTUM CIRCUITS}}\rhead{\small\textsf{PROOF NOTE}}\cfoot{\thepage}
+\setlength{\emergencystretch}{2em}\setlength{\headheight}{14pt}\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\newcommand{\F}{\mathbb F_2}\newcommand{\gap}{\operatorname{gap}}\newcommand{\tw}{\operatorname{tw}}\newcommand{\poly}{\operatorname{poly}}
+\newcommand{\heading}[1]{\par\smallskip{\large\color{ink}\bfseries #1}\par}
+\newcommand{\pageheading}[1]{{\LARGE\bfseries\color{ink}#1}\par\medskip}
+\begin{document}
+\pageheading{Which quantum circuit queries are easy to simulate?}
+For Boolean cubic IQP circuits we prove a classification by requested output, a composition bound from an automatically identified cut, and an infinite connected family that defeats two separate structural bounds while admitting exact polynomial-time simulation. The results concern descriptions and queries. Strict runtime strata for BQP languages remain open.
+
+\heading{1. The requested measurement changes the problem}
+Let $f:\F^N\to\F$ be given in squarefree algebraic normal form (ANF) of degree at most three. Its IQP circuit is $U_f=H^{\otimes N}\operatorname{diag}((-1)^{f})H^{\otimes N}$, on zero input. Write $s$ for the explicit description length including $N$, and $Y$ for the output. All claims below count bit operations up to polynomial factors. Arbitrary basis input adds known linear signs.
+
+\textbf{Theorem 1.} Any output parity has an exactly computable bias in polynomial time. Any specified outcome of $k$ independent linear readouts has an exactly computable probability in $2^k\poly(s)$ time. On this same gate model an exact all-zero output probability is \#P-hard under a one-query polynomial-time metric reduction.
+
+\textit{Proof of the upper bounds.} The amplitude at $y$ is $2^{-N}\sum_x(-1)^{f(x)+y\cdot x}$. Squaring, multiplying by $(-1)^{a\cdot y}$, and summing over $y$ forces the second summation variable to equal $x+a$. Hence
+\[
+ C_a=\mathbb E[(-1)^{a\cdot Y}]=2^{-N}\sum_x(-1)^{f(x)+f(x+a)}.
+\]
+The highest-degree terms cancel in this derivative. A quadratic sign sum is computable by Gaussian elimination. Concretely, for any quadratic crossed pair write the exponent as $uv+uL+vM+Q$ with $L,M$ affine and $Q$ quadratic in the remaining variables. Summing $u,v$ gives $2(-1)^{Q+LM}$. Repeat until only affine terms remain. Each step has polynomial bit cost. For a $k$-row independent binary matrix $A$, character orthogonality gives
+\[
+  \Pr[AY=b]=2^{-k}\sum_{t\in\F^k}(-1)^{t\cdot b}C_{A^T t}.
+\]
+This also gives a randomized additive estimator at any $k$: choose uniform independent $t,x$ and average the sign with exponent $t\cdot b+f(x)+f(x+A^Tt)$. Its mean is the event probability. $O(\epsilon^{-2}\log(2/\delta))$ samples give error $\epsilon$ with failure probability at most $\delta$.
+
+\textit{Proof of hardness.} Take a Boolean counting circuit with $a$ inputs and $g\ge1$ fan-in-two gates in a complete basis such as AND and NOT. Introduce $g$ gate bits and $h=g+1$ equations $q_j=0$ of degree at most two for gate consistency and output one. With $h$ multiplier bits set $F=\sum_j u_j q_j$, a cubic on $N=a+g+h$ bits. Summing $u$ gives zero on an inconsistent assignment and $2^h$ otherwise. Each accepting input extends uniquely. If $K$ is the number of accepting inputs,
+\[
+ \langle 0^N|U_F|0^N\rangle=K/2^{a+g},\qquad \Pr[Y=0^N]=K^2/2^{2(a+g)}.
+\]
+An integer square root recovers $K$. This proves exact counting hardness while retaining a nonnegative amplitude.\hfill$\square$
+
+\newpage
+\pageheading{A composition theorem with discovery costs}
+\heading{2. A quadratic region can compress a dense interface}
+Read $X$ as the union of variables occurring in cubic terms of the normalized ANF and $Y$ as the complement. This cut is unique in the public coordinates. With constant and unary terms assigned once, collect the coefficients as
+\[
+ f(x,y)=p(x)+q(y)+x^T M y,\qquad \deg q\le2.
+\]
+Let $\rho=\operatorname{rank}_{\F}M$. Let $G_p$ connect two variables occurring together in a monomial of $p$. Write $w=\tw(G_p)$, using width zero for an empty graph. Gaussian elimination finds $M=UV$, where $U$ has $\rho$ columns and $V$ has $\rho$ independent rows. Extra output signs are unary and preserve the cut and graph.
+
+\textbf{Theorem 2.} Given a verified decomposition of $G_p$ of width $b$, an exact selected amplitude takes $2^{\rho+b+1}\poly(s)$ time, and any specified computational-basis event takes $2^{2\rho+2b+2}\poly(s)$ time, for a decomposition of polynomial size. Without a supplied decomposition, both have end-to-end time $2^{O(\rho+w)}\poly(s)$; exact full-output sampling has this bound in expectation.
+
+\textit{Proof.} Group the signed sum by the $\rho$ interface bits $v=Vy$:
+\[
+ \gap(f)=\sum_{v\in\F^\rho}
+ \left(\sum_{y:Vy=v}(-1)^{q(y)}\right)
+ \left(\sum_x(-1)^{p(x)+x^TUv}\right).
+\]
+Row reduction parameterizes each $y$-fibre by an affine map. Substitution preserves degree at most two, so the first sum is polynomial time by page 1. On the other side $Uv$ changes only unary terms. Standard variable elimination in a width-$b$ decomposition uses tables of at most $2^{b+1}$ entries. Every partial signed sum and its final normalization has polynomial bit length. There are $2^\rho$ labels. The complex matrix $K_{xy}=(-1)^{x^TMy}$ has exactly $2^\rho$ distinct orthogonal columns. Thus this label count is optimal for a decomposition of the entire kernel into separated functions of $x$ and $y$. It gives no lower bound on the work of computing a single scalar.
+
+For a computational-basis event specifying $k$ output wires, square the amplitude and sum over unspecified outputs. Orthogonality identifies the two path bits of each unspecified wire and the normalization becomes $2^{-(N+k)}$. The cross matrix on the remaining variables is $E_X^T\operatorname{diag}(M,M)E_Y$, where $E_X,E_Y$ duplicate the identified coordinates. Its rank is at most $2\rho$. The doubled $Y$ side stays quadratic. Replacing each vertex of each $X$ bag by its at most two copies gives valid bags of size at most $2(b+1)$. The event adds only linear signs. The amplitude argument now proves the event bound.
+
+Reading the explicit ANF and finding the rank factorization cost polynomial time. Try increasing integer treewidth budgets up to $w$ using the constructive constant-factor approximation of Bodlaender et al. [4]. By budget $w$ it returns a decomposition of width $O(w+1)$ in total $2^{O(w)}\poly(s)$ time. A supplied decomposition can instead be checked for scope coverage and running intersection. For sampling, compute successive exact prefix masses and draw the conditional Bernoulli choices. The rational conditional probabilities have $O(N)$ bits in numerator and denominator. Exact uniform-integer rejection costs expected polynomial time.\hfill$\square$
+
+\newpage
+\pageheading{A connected family that needs both ideas}
+\heading{3. Two large structural parameters can coexist with an easy simulation}
+Define $r(f)$ as the minimum codimension of a linear subspace on which $f$ has degree at most two. For fixed $d\ge1$, define $w_d(f)$ as the minimum treewidth of the primal graph of the mod-eight phase $4f-h$, over all partitions of the public variables into at most $d$ classes and all mod-eight functions $h$ of the class Hamming weights. Each $h$ has a unique squarefree ANF. This very generous measure charges zero for finding and subtracting $h$. A lower bound here applies to every weight-background recognizer restricted to these class counts.
+
+\textbf{Theorem 3.} For each fixed $d$, there is an explicit connected family with $r(f)=\Theta(N)$ and $w_d(f)=\Theta(N)$ that admits polynomial-time exact amplitudes and computational-basis event probabilities, and expected polynomial-time full samples, directly from its ANF.
+
+\textit{Construction.} For $t\ge3$, let $X$ consist of $t$ disjoint triples and $Y$ of $(d+1)$ blocks $A_j$ of size $t$. Put $D_t=\sum_{i=1}^{t}x_{3i-2}x_{3i-1}x_{3i}$, $e_2(A)=\sum_{i<j\in A}y_i y_j$, and
+\[
+ f_t=D_t+\sum_{j=1}^{d+1}e_2(A_j)+
+       \left(\sum_{i\in X}x_i\right)\left(\sum_{j\in Y}y_j\right)
+       \quad\text{over }\F .
+\]
+Here $N=(d+4)t$. Every $X$ variable couples to every $Y$ variable. Thus the graph is connected, and separating the two blocks by deleting endpoints of crossing edges needs at least $\min(|X|,|Y|)$ vertices. These same crossing interactions have binary rank one. Their entire effect depends on one parity in each block. The cubic-side graph is a union of triangles, of width two. Theorem 2 proves the simulation claim. An arbitrary permutation of the wires preserves every conclusion; the cubic terms reveal $X$.
+
+\textit{Codimension.} Setting one variable in each triple to zero gives $r(f_t)\le t$. Intersect any degree-drop subspace with the coordinate subspace $y=0$. Within that coordinate subspace the codimension can only decrease. There the phase restricts to $D_t$, whose degree-drop codimension is exactly $t$ by Theorem 9 of Carlet, Feukoua and Sălăgean [3]. Hence $r(f_t)=t$. Page 4 includes a direct cubic proof.
+
+\textit{Width obstruction.} Fix a proposed partition with at most $d$ classes. In each $A_j$ at least $u=\lceil t/d\rceil$ vertices share a class. Two distinct $A_j$ choose the same class. Let $S,T$ be the two like-class subsets of $u$ vertices. The quadratic coefficient of $h$ on any distinct same-class pair is a constant $c$ modulo eight, by permutation invariance and uniqueness of ANF (Boolean-lattice inversion works over this ring). If $c\ne4$, all within-$S$ edges survive in $4f_t-h$. If $c=4$, all edges between $S$ and $T$ appear. The former gives a $K_u$ subgraph and the latter a $K_{u,u}$ subgraph, which has a $K_{u+1}$ minor by contracting $u-1$ disjoint matched edges. Higher-degree terms can only add primal edges. Thus $w_d(f_t)\ge\lceil t/d\rceil-1$. Since any graph on $N$ vertices has width at most $N-1$, the bound is linear for each fixed $d$.\hfill$\square$
+
+The result compares certificate parameters. It permits other changes of variables, diagram methods or symbolic Clifford simplifications to be efficient on the same family. It does not measure a speedup over all previous simulators.
+
+\newpage
+\pageheading{Parameter independence and the decision boundary}
+\heading{4. Neither structural parameter bounds the other}
+For $D_t$ alone the zero background gives $w_d\le 2$, while $r=t$ grows arbitrarily large. Conversely take $(d+1)$ disjoint cliques of size $t$, their Boolean quadratic $\sum_j e_2(A_j)$, and one additional cubic monomial on three variables in the first clique. This polynomial has $r=1$ since one zero constraint kills its only cubic, and its degree before restriction is three. The same pair-coefficient argument from page 3 gives $w_d\ge\lceil t/d\rceil-1$. Thus neither parameter is bounded by any function of the other for fixed $d$.
+
+\textit{Direct proof of the disjoint-cubic degree-drop formula.}
+The third additive derivative of $D_t$ is the sum $T$ of determinant forms on its disjoint three-dimensional coordinate blocks. If $D_t$ drops to degree at most two on $U\le\F^{3t}$, then $T|_{U^3}=0$. Extend just the vector space and the trilinear form to an infinite field of characteristic two. Let $h$ be the number of blocks on which the extended $U$ projects nontrivially. One vector $u\in U$ has nonzero projection on every active block because a finite union of proper subspaces over an infinite field cannot exhaust $U$. On those $3h$ coordinates the alternating bilinear form $T(u,\cdot,\cdot)$ has rank $2h$: contraction of a volume form by a nonzero vector in dimension three has rank two. Its radical has dimension $h$ and the quotient is symplectic of dimension $2h$. An isotropic subspace in the quotient has dimension at most $h$, since it is contained in its orthogonal complement. Therefore $\dim U\le2h\le2t$. Setting one bit per block to zero attains codimension $t$. This recovers the cubic specialization of [3].
+
+\heading{5. Which classification follows for BQP?}
+For ordinary cubic sign-IQP with one designated output bit, exact probability computation is in deterministic polynomial time for every input. With a uniform polynomial-time classical compiler that maps the problem input to its circuit, any bounded-error decision problem of this form is in P: compare its exact acceptance probability with $1/2$. Under that compiler convention every P language is also attainable: its compiler evaluates the P predicate $b$ and outputs the single-wire circuit $HZ^bH$. That converse explicitly uses the compiler and does not apply without qualification to input-oblivious circuit families. The simulation statement itself holds for every explicit circuit. With bounded error and a single arbitrary affine output event, the estimator on page 1 gives a BPP upper bound even for large $k$.
+
+For general uniform polynomial-size quantum circuit families, a uniform classical algorithm that evaluates the designated acceptance probability within additive error strictly below $1/6$ deterministically in time $T$ decides the same promise problem in time $T$ plus compilation by thresholding at $1/2$. A randomized estimator with constant failure below $1/2$ gives the corresponding randomized bound after amplification. The parameter dependence must be converted to the original input length. This transfer does not supply the simulation algorithm on unrestricted families.
+
+Descriptions can contain an ignored ancilla circuit of arbitrary size within their polynomial budget. It changes the structural parameters of the description while preserving the acceptance predicate. Exact counting hardness for a different query does not put any BQP decision language outside P. The established distinction is between provable simulation guarantees and requested outputs; strictness of the proposed language tiers is unresolved.
+
+\newpage
+\pageheading{A certificate version of the proposed resource bound}
+\heading{6. Combining collective statistics, conditioned bits and width}
+There is also a precise version of the previously proposed $2^{O(b+k)}(N+1)^{O(d)}$ bound. Here the certificate specifies \emph{which} statistics to use. Unlike the cubic-support cut of Theorem 2, discovery of this certificate on arbitrary inputs is not established.
+
+Let the IQP phase be $\omega^{P(z)}$, $\omega=e^{\pi i/4}$, with sparse ANF coefficients in $\mathbb Z/8$. A candidate gives a sparse residual $R$, a set $K$ of $k$ coordinates and $d$ explicit lookup tables $g_j:G_j\to\mathbb Z/8$, on products of cyclic groups of orders $2,4,8$. It also gives weights $a_{ji}\in G_j$ and a width-$b$ order on the primal graph of $R$ after deleting $K$. Its claimed identity is
+\[
+ P(z)=R(z)+\sum_{j=1}^d g_j\Big(\sum_i a_{ji}z_i\Big)\pmod 8.
+\]
+The same wire can contribute to multiple statistics. Write $H=\prod_j |\operatorname{supp}\widehat{\omega^{g_j}}|$; the transform is on the explicit group $G_j$. Let $S$ include circuit and certificate length.
+
+\textbf{Proposition.} The identity and width order can be verified deterministically in $\poly(S)$ time. After verification a selected amplitude costs $\poly(S)2^{k+b+1}H$ and a computational-basis event costs $\poly(S)2^{2k+2b+2}H^2$. If a finder costs $D$, add $D$ to these bounds. If each $|G_j|\le (N+1)^c$ for a fixed $c$, the proposed exponent form follows for this model.
+
+\textit{Verification.} Read the bits $z_1,\ldots,z_N$ in sequence. A monomial can track whether all its required bits have remained one, with two states. A group statistic tracks its running group element, with $|G_j|$ states. Take the block-diagonal direct sum of their transition matrices over $\mathbb Z/8$, one block for each monomial or table. The initial row starts each block in its initial state; the final column uses the signed coefficients or table values. The resulting scalar for a bit string is exactly the difference of the two sides. Let $W$ be the sum of state counts. At step $i$ compute the submodule spanned by all reachable rows, taking the span of both bit transitions from the previous generators. Testing whether a new vector is in a span modulo eight is integer lattice membership after adjoining $8I$, computable by polynomial-time integer normal form. Greedily retaining a new generator only when it enlarges the subgroup keeps at most $3W$ generators per step: every enlargement at least doubles its size, and the ambient group has size $8^W$. The final column must annihilate every generator. This tests every Boolean input in polynomial time. Simulating fill in the supplied order verifies its width.
+
+\textit{Contraction.} The finite Fourier expansion of each phase table is exact in $\mathbb Q(\omega)$. A character on $\sum_i a_{ji}z_i$ factors into unary phases. Expanding introduces at most $H$ terms and no new edges. Condition the $k$ bits and contract each residual order. Doubling and identifying as on page 2 gives at most $H^2$ terms, at most $2k$ conditioned copies, and bags of size at most $2b+2$. Each unnormalized coefficient has size at most the group order; common denominators divide $\prod_j|G_j|$ for an amplitude and its square for an event. Thus integer bit lengths are polynomial in $S$. This derivation makes no exact-arithmetic assertion for arbitrary real rotation angles.\hfill$\square$
+
+Fourier methods for specified count vectors have explicit precedents, including Kuželka [7]. The verification above is a reachable-span test over the finite ring, with subgroup membership accounting for its zero divisors. This is a certificate theorem, with no assertion of priority for finite Fourier analysis or reachability tests.
+
+\newpage
+\pageheading{Relationship to prior work and verification}
+\textbf{Readout complexity.} The output-distribution Fourier formula is derived in Bremner--Montanaro--Shepherd [1], Section 3.1. Its specialization to cubic Boolean phases gives quadratic gaps. Montanaro [2], Proposition 6 proves \#P-hardness of cubic signed gaps and discusses the efficient quadratic case. The nonnegative counting embedding on page 1 supplies the probability reduction directly. We claim no new single-Pauli simulation or counting-hardness principle.
+
+\textbf{Degree-drop and rank.} The disjoint-monomial codimension is established by Carlet--Feukoua--Sălăgean [3], Theorem 9. Hein--Eisert--Briegel [5], Proposition 3, identify the graph-state Schmidt rank across a binary bilinear cut with $2^\rho$. Our earlier unified simulator also branches over $2^\rho$ labels in its balanced split of cubic components. The present orientation can be read from the cubic monomials. It confines dense affine substitutions to the quadratic side and keeps the cubic-side graph intact.
+
+\textbf{Closest competing combination.} De Colnet et al. [6], Appendix E Lemma 3(iv), already compute symbolic quadratic sums on fibres of a linear map. Appendix F Corollary 6 and Proposition 3 combine graph cuts with stabilizer computation and give a connected example with a polynomial hybrid. A coarse $2^{O(w+\rho)}\poly(s)$ bound can also be obtained from that framework: replace each cubic phase $4abc$ by the seven mod-eight unary parity phases on its three bits (singles positive, pairs negative, triple positive). Enforce each parity with one auxiliary bit $p$, a multiplier bit $t$, and a quadratic sign $(-1)^{t(p+\sum x_i)}$. Summing the multiplier gives the known factor two. Each constant-size gadget fits in a new bag attached to a bag containing the triple. Thus the expanded $X$ graph has treewidth $O(w+1)$ and admits a layout of cut-rank $O(w+1)$ by cutting its decomposition along bag separators. Keep the quadratic $Y$ region as one zero-magic block and the odd unary vertices in singleton blocks. Each active cut inside $X$ gains at most $\rho$ binary rank from $Y$. Corollary 6 now gives the coarse exponent. The direct native proof makes the exact sector count and the cost for arbitrary events explicit. No priority claim is made for combining stabilizer and graph methods.
+
+\textbf{Narrow contribution.} The connected construction proves a simultaneous obstruction for degree-drop codimension and for \emph{every} $d$-class mod-eight weight subtraction in the public coordinates, yet exposes a rank-one cut by reading the cubic terms. The sources checked do not give this particular pair of parameter bounds. A result implying that obstruction on the same certificate model would change that assessment. On 132 shuffled wires ($d=2,t=22$), the Python verifier identified all 66 cubic-side wires, found rank one and width two, and reproduced four independent signed amplitudes. The all-zero amplitude was $-2^{-77}$. On smaller inputs it checked 2,670 signed amplitudes and 1,284 computational-basis events against direct enumeration. These checks validate the rank composition on instances. The asymptotic statements are mathematical proofs.
+
+\heading{Primary sources}
+\small
+[1] M. Bremner, A. Montanaro and D. Shepherd, \href{https://arxiv.org/abs/1610.01808}{Achieving quantum supremacy with sparse and noisy commuting quantum computations}, Sec. 3.1.\par
+[2] A. Montanaro, \href{https://arxiv.org/abs/1607.08473}{Quantum circuits and low-degree polynomials over $\mathbb F_2$}, Props. 6 and 13.\par
+[3] C. Carlet, S. Feukoua and A. Sălăgean, \href{https://doi.org/10.1007/s10623-025-01702-z}{The stability of the algebraic degree of Boolean functions when restricted to affine spaces}, Thm. 9.\par
+[4] H. Bodlaender et al., \href{https://doi.org/10.1137/130947374}{A $c^k n$ 5-approximation algorithm for treewidth}.\par
+[5] M. Hein, J. Eisert and H. Briegel, \href{https://arxiv.org/abs/quant-ph/0307130}{Multiparty entanglement in graph states}, Prop. 3.\par
+[6] A. de Colnet et al., \href{https://arxiv.org/abs/2605.29944}{Quadratic Sums-of-Powers for Fixed-Parameter Tractable Quantum-Circuit Simulation}, Apps. E--F.\par
+[7] O. Kuželka, \href{https://arxiv.org/abs/2006.03432}{Lifted Inference in 2-Variable Markov Logic Networks with Function and Cardinality Constraints Using DFT}, Sec. 3.1.
+\end{document}

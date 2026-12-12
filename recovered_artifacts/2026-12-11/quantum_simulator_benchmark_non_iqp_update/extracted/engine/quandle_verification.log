@@ -1,0 +1,14 @@
+80 quadratic translations, 4772 exact all-basis comparisons; coefficient rank equals image-span rank
+1098 exhaustive linking graphs; 33864 selected-fiber projections passed
+6400 exact endpoint-support and interference-bound comparisons; max fiber H=8
+48 conditional-Clifford blocks with internal base H; 3072 exact basis equivalence tests
+40 universal real-gate-set circuits, 640 exact clean-fiber CCZ compilation comparisons
+120 exact Gauss-sum overlap tests; 60 complete Fourier-history probabilities (4860 overlap terms) passed
+Repeated-translation synthesis (no statevector for large p): p, rank, original H, optimized H, original gates, optimized gates, synthesis seconds
+1 1 2 2 3 3 0.000051
+8 1 16 2 24 17 0.000030
+32 1 64 2 96 65 0.000068
+100 1 200 2 300 201 0.003122
+256 1 512 2 768 513 0.000519
+1024 1 2048 2 3072 2049 0.002172
+102 total qubits, 2 fiber H, 4096 Monte Carlo overlap samples: estimate 0.51025391, analytic 0.5, time 2.757650s

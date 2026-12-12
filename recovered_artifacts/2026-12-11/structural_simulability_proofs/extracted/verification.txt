@@ -1,0 +1,10 @@
+Fixed random seed: 297147
+Signed amplitude numerator checks: 2670
+Computational-basis event checks: 1284
+Observed interface ranks: [0, 1, 2, 3]
+Connected rank-one signed checks: 5
+Large connected case: 132 qubits; 22 cubic triples; 5071 phase terms; width 2 and cross rank 1
+Large-case discovery: random permutation seed 853128; solver received only n and the public ANF; canonical cubic support matched all 66 X wires
+Independent large-case Walsh checks: 4
+Large-case zero-output signed numerator: -36028797018963968
+All comparisons passed exactly.

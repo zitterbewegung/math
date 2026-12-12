@@ -1,0 +1,101 @@
+{
+  "scope": "one private-label branch of the exact terminal hybrid sampler",
+  "source_variable_order_lsb_first": [
+    "c0",
+    "c1",
+    "c2",
+    "a0",
+    "a1",
+    "a2",
+    "b0",
+    "b1",
+    "b2"
+  ],
+  "source_polynomial": "a0*b0 + a1*b1 + a2*b2 + c0*a0*b1 + c1*a1*b2 + c2*a2",
+  "source_anf": {
+    "variables": 9,
+    "degree": 3,
+    "monomial_masks": [
+      36,
+      72,
+      137,
+      144,
+      274,
+      288
+    ],
+    "constant": 0
+  },
+  "source_input": "|0> on all 9 wires, then H on every wire, D_f, then H on every wire",
+  "private_fourier_labels": {
+    "u_integer": 0,
+    "v_integer": 1,
+    "u_lsb_first": [
+      0,
+      0,
+      0
+    ],
+    "v_lsb_first": [
+      1,
+      0,
+      0
+    ]
+  },
+  "each_private_label_pair_probability": "1/64",
+  "solved_private_b": [
+    {
+      "variables": 3,
+      "degree": 3,
+      "monomial_masks": [
+        7
+      ],
+      "constant": 0
+    },
+    {
+      "variables": 3,
+      "degree": 2,
+      "monomial_masks": [
+        6
+      ],
+      "constant": 0
+    },
+    {
+      "variables": 3,
+      "degree": 1,
+      "monomial_masks": [
+        4
+      ],
+      "constant": 0
+    }
+  ],
+  "residual_polynomial": "c0*c1*c2",
+  "residual_anf": {
+    "variables": 3,
+    "degree": 3,
+    "monomial_masks": [
+      7
+    ],
+    "constant": 0
+  },
+  "residual_program": {
+    "controls": 3,
+    "qubits": 3,
+    "clean_ancillas": 0,
+    "gate_count": 9,
+    "omitted_global_sign": 1
+  },
+  "supplied_coordinate_map_x_equals_M_y_rows": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "output_map": "identity coordinate map; combine z=w|(u<<3)|(v<<6); for this branch z=w+64",
+  "qasm_readout": "out[i] is c_i Fourier label; interpret w=sum(out[i]*2**i)",
+  "algorithm": "For a full sample, choose fresh uniform 3-bit u and v, compile their residual, execute it, and combine all labels. The attached QASM is only the u=0,v=1 branch.",
+  "proof_identity": "W_f(w,u,v)=2^3 W_G(w); p_f(w,u,v)=2^-6 p_G(w)"
+}

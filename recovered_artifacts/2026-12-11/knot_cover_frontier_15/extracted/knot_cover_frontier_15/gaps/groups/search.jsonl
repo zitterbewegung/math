@@ -1,0 +1,131 @@
+{"id": "tie-11a_2-11a_116", "name": "S4.2-2", "class_size": 3, "target_setup_s": 0.0003182199980074074, "search_s": 0.0011567349974939134, "certificate": null}
+{"id": "tie-11a_19-11a_25", "name": "S4.2-2", "class_size": 3, "target_setup_s": 0.0003182199980074074, "search_s": 0.0007737570012977812, "certificate": null}
+{"id": "tie-11a_24-11a_26", "name": "S4.2-2", "class_size": 3, "target_setup_s": 0.0003182199980074074, "search_s": 0.0008030720018723514, "certificate": null}
+{"id": "tie-11a_44-11a_47", "name": "S4.2-2", "class_size": 3, "target_setup_s": 0.0003182199980074074, "search_s": 0.002231886999652488, "certificate": null}
+{"id": "tie-11a_57-11a_231", "name": "S4.2-2", "class_size": 3, "target_setup_s": 0.0003182199980074074, "search_s": 0.0018266560000483878, "certificate": null}
+{"id": "tie-11a_252-11a_254", "name": "S4.2-2", "class_size": 3, "target_setup_s": 0.0003182199980074074, "search_s": 0.0007093500025803223, "certificate": null}
+{"id": "tie-11n_35-11n_43", "name": "S4.2-2", "class_size": 3, "target_setup_s": 0.0003182199980074074, "search_s": 0.0005803950007248204, "certificate": null}
+{"id": "tie-11n_39-11n_45", "name": "S4.2-2", "class_size": 3, "target_setup_s": 0.0003182199980074074, "search_s": 0.0006503910008177627, "certificate": null}
+{"id": "tie-11n_40-11n_46", "name": "S4.2-2", "class_size": 3, "target_setup_s": 0.0003182199980074074, "search_s": 0.0005692489976354409, "certificate": null}
+{"id": "tie-11n_41-11n_47", "name": "S4.2-2", "class_size": 3, "target_setup_s": 0.0003182199980074074, "search_s": 0.0005217979996814393, "certificate": null}
+{"id": "tie-11n_73-11n_74", "name": "S4.2-2", "class_size": 3, "target_setup_s": 0.0003182199980074074, "search_s": 0.0023271899990504608, "certificate": null}
+{"id": "tie-11n_151-11n_152", "name": "S4.2-2", "class_size": 3, "target_setup_s": 0.0003182199980074074, "search_s": 0.0007143180009734351, "certificate": null}
+{"id": "tie-11a_2-11a_116", "name": "S4.2-1-1", "class_size": 6, "target_setup_s": 0.00014654099868494086, "search_s": 0.0003346350022184197, "certificate": null}
+{"id": "tie-11a_19-11a_25", "name": "S4.2-1-1", "class_size": 6, "target_setup_s": 0.00014654099868494086, "search_s": 0.0002702080018934794, "certificate": null}
+{"id": "tie-11a_24-11a_26", "name": "S4.2-1-1", "class_size": 6, "target_setup_s": 0.00014654099868494086, "search_s": 0.0002523700022720732, "certificate": null}
+{"id": "tie-11a_44-11a_47", "name": "S4.2-1-1", "class_size": 6, "target_setup_s": 0.00014654099868494086, "search_s": 0.001311517997237388, "certificate": null}
+{"id": "tie-11a_57-11a_231", "name": "S4.2-1-1", "class_size": 6, "target_setup_s": 0.00014654099868494086, "search_s": 0.0011292430026514921, "certificate": null}
+{"id": "tie-11a_252-11a_254", "name": "S4.2-1-1", "class_size": 6, "target_setup_s": 0.00014654099868494086, "search_s": 0.00023140900157159194, "certificate": null}
+{"id": "tie-11n_35-11n_43", "name": "S4.2-1-1", "class_size": 6, "target_setup_s": 0.00014654099868494086, "search_s": 0.0002195310007664375, "certificate": null}
+{"id": "tie-11n_39-11n_45", "name": "S4.2-1-1", "class_size": 6, "target_setup_s": 0.00014654099868494086, "search_s": 0.0002228560006187763, "certificate": null}
+{"id": "tie-11n_40-11n_46", "name": "S4.2-1-1", "class_size": 6, "target_setup_s": 0.00014654099868494086, "search_s": 0.00019152899767505005, "certificate": null}
+{"id": "tie-11n_41-11n_47", "name": "S4.2-1-1", "class_size": 6, "target_setup_s": 0.00014654099868494086, "search_s": 0.00018625000302563421, "certificate": null}
+{"id": "tie-11n_73-11n_74", "name": "S4.2-1-1", "class_size": 6, "target_setup_s": 0.00014654099868494086, "search_s": 0.0011806809998233803, "certificate": null}
+{"id": "tie-11n_151-11n_152", "name": "S4.2-1-1", "class_size": 6, "target_setup_s": 0.00014654099868494086, "search_s": 0.0002585000002000015, "certificate": null}
+{"id": "tie-11a_2-11a_116", "name": "S4.4", "class_size": 6, "target_setup_s": 0.00012124299973947927, "search_s": 0.00023435299954144284, "certificate": null}
+{"id": "tie-11a_19-11a_25", "name": "S4.4", "class_size": 6, "target_setup_s": 0.00012124299973947927, "search_s": 0.00021396299780462869, "certificate": null}
+{"id": "tie-11a_24-11a_26", "name": "S4.4", "class_size": 6, "target_setup_s": 0.00012124299973947927, "search_s": 0.00021801799812237732, "certificate": null}
+{"id": "tie-11a_44-11a_47", "name": "S4.4", "class_size": 6, "target_setup_s": 0.00012124299973947927, "search_s": 0.0011198100000910927, "certificate": null}
+{"id": "tie-11a_57-11a_231", "name": "S4.4", "class_size": 6, "target_setup_s": 0.00012124299973947927, "search_s": 0.0010994180011039134, "certificate": null}
+{"id": "tie-11a_252-11a_254", "name": "S4.4", "class_size": 6, "target_setup_s": 0.00012124299973947927, "search_s": 0.00028494999787653796, "certificate": null}
+{"id": "tie-11n_35-11n_43", "name": "S4.4", "class_size": 6, "target_setup_s": 0.00012124299973947927, "search_s": 0.00018693200036068447, "certificate": null}
+{"id": "tie-11n_39-11n_45", "name": "S4.4", "class_size": 6, "target_setup_s": 0.00012124299973947927, "search_s": 0.00021299199943314306, "certificate": null}
+{"id": "tie-11n_40-11n_46", "name": "S4.4", "class_size": 6, "target_setup_s": 0.00012124299973947927, "search_s": 0.00022883600104250945, "certificate": null}
+{"id": "tie-11n_41-11n_47", "name": "S4.4", "class_size": 6, "target_setup_s": 0.00012124299973947927, "search_s": 0.00018661099966266192, "certificate": null}
+{"id": "tie-11n_73-11n_74", "name": "S4.4", "class_size": 6, "target_setup_s": 0.00012124299973947927, "search_s": 0.001082552997104358, "certificate": null}
+{"id": "tie-11n_151-11n_152", "name": "S4.4", "class_size": 6, "target_setup_s": 0.00012124299973947927, "search_s": 0.0002295260019309353, "certificate": null}
+{"id": "tie-11a_2-11a_116", "name": "S4.3-1", "class_size": 8, "target_setup_s": 0.00014423700122279115, "search_s": 0.00028126400138717145, "certificate": null}
+{"id": "tie-11a_19-11a_25", "name": "S4.3-1", "class_size": 8, "target_setup_s": 0.00014423700122279115, "search_s": 0.0002223350020358339, "certificate": null}
+{"id": "tie-11a_24-11a_26", "name": "S4.3-1", "class_size": 8, "target_setup_s": 0.00014423700122279115, "search_s": 0.00022306699975160882, "certificate": null}
+{"id": "tie-11a_44-11a_47", "name": "S4.3-1", "class_size": 8, "target_setup_s": 0.00014423700122279115, "search_s": 0.0006208659979165532, "certificate": null}
+{"id": "tie-11a_57-11a_231", "name": "S4.3-1", "class_size": 8, "target_setup_s": 0.00014423700122279115, "search_s": 0.0006546280019392725, "certificate": null}
+{"id": "tie-11a_252-11a_254", "name": "S4.3-1", "class_size": 8, "target_setup_s": 0.00014423700122279115, "search_s": 0.00026012300077127293, "certificate": null}
+{"id": "tie-11n_35-11n_43", "name": "S4.3-1", "class_size": 8, "target_setup_s": 0.00014423700122279115, "search_s": 0.0001916190012707375, "certificate": null}
+{"id": "tie-11n_39-11n_45", "name": "S4.3-1", "class_size": 8, "target_setup_s": 0.00014423700122279115, "search_s": 0.00022139399879961275, "certificate": null}
+{"id": "tie-11n_40-11n_46", "name": "S4.3-1", "class_size": 8, "target_setup_s": 0.00014423700122279115, "search_s": 0.00019224000061512925, "certificate": null}
+{"id": "tie-11n_41-11n_47", "name": "S4.3-1", "class_size": 8, "target_setup_s": 0.00014423700122279115, "search_s": 0.00019195999993826263, "certificate": null}
+{"id": "tie-11n_73-11n_74", "name": "S4.3-1", "class_size": 8, "target_setup_s": 0.00014423700122279115, "search_s": 0.0006795549998059869, "certificate": null}
+{"id": "tie-11n_151-11n_152", "name": "S4.3-1", "class_size": 8, "target_setup_s": 0.00014423700122279115, "search_s": 0.00022149399956106208, "certificate": null}
+{"id": "tie-11a_2-11a_116", "name": "S5.2-1-1-1", "class_size": 10, "target_setup_s": 0.00018210499911219813, "search_s": 0.0003251810012443457, "certificate": null}
+{"id": "tie-11a_19-11a_25", "name": "S5.2-1-1-1", "class_size": 10, "target_setup_s": 0.00018210499911219813, "search_s": 0.00027639700056170113, "certificate": null}
+{"id": "tie-11a_24-11a_26", "name": "S5.2-1-1-1", "class_size": 10, "target_setup_s": 0.00018210499911219813, "search_s": 0.00027989199952571653, "certificate": null}
+{"id": "tie-11a_44-11a_47", "name": "S5.2-1-1-1", "class_size": 10, "target_setup_s": 0.00018210499911219813, "search_s": 0.003872962999594165, "certificate": null}
+{"id": "tie-11a_57-11a_231", "name": "S5.2-1-1-1", "class_size": 10, "target_setup_s": 0.00018210499911219813, "search_s": 0.003184864999639103, "certificate": null}
+{"id": "tie-11a_252-11a_254", "name": "S5.2-1-1-1", "class_size": 10, "target_setup_s": 0.00018210499911219813, "search_s": 0.0002482049967511557, "certificate": null}
+{"id": "tie-11n_35-11n_43", "name": "S5.2-1-1-1", "class_size": 10, "target_setup_s": 0.00018210499911219813, "search_s": 0.00022794299729866907, "certificate": null}
+{"id": "tie-11n_39-11n_45", "name": "S5.2-1-1-1", "class_size": 10, "target_setup_s": 0.00018210499911219813, "search_s": 0.00026460899971425533, "certificate": null}
+{"id": "tie-11n_40-11n_46", "name": "S5.2-1-1-1", "class_size": 10, "target_setup_s": 0.00018210499911219813, "search_s": 0.0002105370003846474, "certificate": null}
+{"id": "tie-11n_41-11n_47", "name": "S5.2-1-1-1", "class_size": 10, "target_setup_s": 0.00018210499911219813, "search_s": 0.0001992799989238847, "certificate": null}
+{"id": "tie-11n_73-11n_74", "name": "S5.2-1-1-1", "class_size": 10, "target_setup_s": 0.00018210499911219813, "search_s": 0.003238515000703046, "certificate": null}
+{"id": "tie-11n_151-11n_152", "name": "S5.2-1-1-1", "class_size": 10, "target_setup_s": 0.00018210499911219813, "search_s": 0.00030305700056487694, "certificate": null}
+{"id": "tie-11a_2-11a_116", "name": "S5.2-2-1", "class_size": 15, "target_setup_s": 0.00026106400036951527, "search_s": 0.00028495999868027866, "certificate": null}
+{"id": "tie-11a_19-11a_25", "name": "S5.2-2-1", "class_size": 15, "target_setup_s": 0.00026106400036951527, "search_s": 0.0004791130013472866, "certificate": null}
+{"id": "tie-11a_24-11a_26", "name": "S5.2-2-1", "class_size": 15, "target_setup_s": 0.00026106400036951527, "search_s": 0.0002510580015950836, "certificate": null}
+{"id": "tie-11a_44-11a_47", "name": "S5.2-2-1", "class_size": 15, "target_setup_s": 0.00026106400036951527, "search_s": 0.0011897450021933764, "certificate": null}
+{"id": "tie-11a_57-11a_231", "name": "S5.2-2-1", "class_size": 15, "target_setup_s": 0.00026106400036951527, "search_s": 0.0012487340027291793, "certificate": null}
+{"id": "tie-11a_252-11a_254", "name": "S5.2-2-1", "class_size": 15, "target_setup_s": 0.00026106400036951527, "search_s": 0.0003157659994030837, "certificate": null}
+{"id": "tie-11n_35-11n_43", "name": "S5.2-2-1", "class_size": 15, "target_setup_s": 0.00026106400036951527, "search_s": 0.00042408000081195496, "certificate": null}
+{"id": "tie-11n_39-11n_45", "name": "S5.2-2-1", "class_size": 15, "target_setup_s": 0.00026106400036951527, "search_s": 0.0004803949996130541, "certificate": null}
+{"id": "tie-11n_40-11n_46", "name": "S5.2-2-1", "class_size": 15, "target_setup_s": 0.00026106400036951527, "search_s": 0.00041081900053541176, "certificate": null}
+{"id": "tie-11n_41-11n_47", "name": "S5.2-2-1", "class_size": 15, "target_setup_s": 0.00026106400036951527, "search_s": 0.00025886100047500804, "certificate": null}
+{"id": "tie-11n_73-11n_74", "name": "S5.2-2-1", "class_size": 15, "target_setup_s": 0.00026106400036951527, "search_s": 0.001207952002005186, "certificate": null}
+{"id": "tie-11n_151-11n_152", "name": "S5.2-2-1", "class_size": 15, "target_setup_s": 0.00026106400036951527, "search_s": 0.0002595609985291958, "certificate": null}
+{"id": "tie-11a_2-11a_116", "name": "S5.3-1-1", "class_size": 20, "target_setup_s": 0.0003377389984962065, "search_s": 0.0003563270001905039, "certificate": null}
+{"id": "tie-11a_19-11a_25", "name": "S5.3-1-1", "class_size": 20, "target_setup_s": 0.0003377389984962065, "search_s": 0.0002939240002888255, "certificate": null}
+{"id": "tie-11a_24-11a_26", "name": "S5.3-1-1", "class_size": 20, "target_setup_s": 0.0003377389984962065, "search_s": 0.0004303999994590413, "certificate": null}
+{"id": "tie-11a_44-11a_47", "name": "S5.3-1-1", "class_size": 20, "target_setup_s": 0.0003377389984962065, "search_s": 0.002273940001032315, "certificate": null}
+{"id": "tie-11a_57-11a_231", "name": "S5.3-1-1", "class_size": 20, "target_setup_s": 0.0003377389984962065, "search_s": 0.0020175340032437816, "certificate": null}
+{"id": "tie-11a_252-11a_254", "name": "S5.3-1-1", "class_size": 20, "target_setup_s": 0.0003377389984962065, "search_s": 0.0003175190031470265, "certificate": null}
+{"id": "tie-11n_35-11n_43", "name": "S5.3-1-1", "class_size": 20, "target_setup_s": 0.0003377389984962065, "search_s": 0.00031577699701301754, "certificate": null}
+{"id": "tie-11n_39-11n_45", "name": "S5.3-1-1", "class_size": 20, "target_setup_s": 0.0003377389984962065, "search_s": 0.0004656830024032388, "certificate": null}
+{"id": "tie-11n_40-11n_46", "name": "S5.3-1-1", "class_size": 20, "target_setup_s": 0.0003377389984962065, "search_s": 0.0006584529983229004, "certificate": null}
+{"id": "tie-11n_41-11n_47", "name": "S5.3-1-1", "class_size": 20, "target_setup_s": 0.0003377389984962065, "search_s": 0.0002892769989557564, "certificate": null}
+{"id": "tie-11n_73-11n_74", "name": "S5.3-1-1", "class_size": 20, "target_setup_s": 0.0003377389984962065, "search_s": 0.0015968179977789987, "certificate": null}
+{"id": "tie-11n_151-11n_152", "name": "S5.3-1-1", "class_size": 20, "target_setup_s": 0.0003377389984962065, "search_s": 0.00032472900056745857, "certificate": null}
+{"id": "tie-11a_2-11a_116", "name": "S5.3-2", "class_size": 20, "target_setup_s": 0.0002497370005585253, "search_s": 0.0003794919975916855, "certificate": {"method": "finite-group-longitude", "verdict": "inequivalent", "pair": [[5, [1, 1, -4, 3, -4, 3, 2, 2, 3, 3, 1, -2]], [5, [1, 1, 1, 4, 4, 3, -2, 3, 4, 1, -2, -3, -1, 2]]], "target": {"generators": [[1, 0, 2, 3, 4], [1, 2, 3, 4, 0]], "meridian": [1, 2, 0, 4, 3]}, "polynomials": [[[[0, 1, 2, 3, 4], 1], [[1, 2, 0, 3, 4], 6]], [[[0, 1, 2, 3, 4], 1], [[2, 0, 1, 3, 4], 6]]]}, "replay_s": 0.000567486000363715}
+{"id": "tie-11a_19-11a_25", "name": "S5.3-2", "class_size": 20, "target_setup_s": 0.0002497370005585253, "search_s": 0.00021347200163290836, "certificate": null}
+{"id": "tie-11a_24-11a_26", "name": "S5.3-2", "class_size": 20, "target_setup_s": 0.0002497370005585253, "search_s": 0.0002479840004525613, "certificate": null}
+{"id": "tie-11a_44-11a_47", "name": "S5.3-2", "class_size": 20, "target_setup_s": 0.0002497370005585253, "search_s": 0.0006716030002280604, "certificate": null}
+{"id": "tie-11a_57-11a_231", "name": "S5.3-2", "class_size": 20, "target_setup_s": 0.0002497370005585253, "search_s": 0.0010638250023475848, "certificate": null}
+{"id": "tie-11a_252-11a_254", "name": "S5.3-2", "class_size": 20, "target_setup_s": 0.0002497370005585253, "search_s": 0.0002548949996707961, "certificate": null}
+{"id": "tie-11n_35-11n_43", "name": "S5.3-2", "class_size": 20, "target_setup_s": 0.0002497370005585253, "search_s": 0.0001847890016506426, "certificate": null}
+{"id": "tie-11n_39-11n_45", "name": "S5.3-2", "class_size": 20, "target_setup_s": 0.0002497370005585253, "search_s": 0.00028930600092280656, "certificate": null}
+{"id": "tie-11n_40-11n_46", "name": "S5.3-2", "class_size": 20, "target_setup_s": 0.0002497370005585253, "search_s": 0.00018225500025437213, "certificate": null}
+{"id": "tie-11n_41-11n_47", "name": "S5.3-2", "class_size": 20, "target_setup_s": 0.0002497370005585253, "search_s": 0.00041057999987970106, "certificate": null}
+{"id": "tie-11n_73-11n_74", "name": "S5.3-2", "class_size": 20, "target_setup_s": 0.0002497370005585253, "search_s": 0.0009178139989671763, "certificate": null}
+{"id": "tie-11n_151-11n_152", "name": "S5.3-2", "class_size": 20, "target_setup_s": 0.0002497370005585253, "search_s": 0.00021415300216176547, "certificate": null}
+{"id": "tie-11a_19-11a_25", "name": "S5.5", "class_size": 24, "target_setup_s": 0.00029039800210739486, "search_s": 0.00029746899963356555, "certificate": null}
+{"id": "tie-11a_24-11a_26", "name": "S5.5", "class_size": 24, "target_setup_s": 0.00029039800210739486, "search_s": 0.0004229180012771394, "certificate": null}
+{"id": "tie-11a_44-11a_47", "name": "S5.5", "class_size": 24, "target_setup_s": 0.00029039800210739486, "search_s": 0.0021523260002140887, "certificate": null}
+{"id": "tie-11a_57-11a_231", "name": "S5.5", "class_size": 24, "target_setup_s": 0.00029039800210739486, "search_s": 0.002269102998980088, "certificate": null}
+{"id": "tie-11a_252-11a_254", "name": "S5.5", "class_size": 24, "target_setup_s": 0.00029039800210739486, "search_s": 0.0003012039996974636, "certificate": null}
+{"id": "tie-11n_35-11n_43", "name": "S5.5", "class_size": 24, "target_setup_s": 0.00029039800210739486, "search_s": 0.0002992920017277356, "certificate": null}
+{"id": "tie-11n_39-11n_45", "name": "S5.5", "class_size": 24, "target_setup_s": 0.00029039800210739486, "search_s": 0.00022815499687567353, "certificate": null}
+{"id": "tie-11n_40-11n_46", "name": "S5.5", "class_size": 24, "target_setup_s": 0.00029039800210739486, "search_s": 0.0003373590006958693, "certificate": null}
+{"id": "tie-11n_41-11n_47", "name": "S5.5", "class_size": 24, "target_setup_s": 0.00029039800210739486, "search_s": 0.0002952149989141617, "certificate": null}
+{"id": "tie-11n_73-11n_74", "name": "S5.5", "class_size": 24, "target_setup_s": 0.00029039800210739486, "search_s": 0.0022382370007107966, "certificate": null}
+{"id": "tie-11n_151-11n_152", "name": "S5.5", "class_size": 24, "target_setup_s": 0.00029039800210739486, "search_s": 0.0002803530005621724, "certificate": null}
+{"id": "tie-11a_19-11a_25", "name": "S5.4-1", "class_size": 30, "target_setup_s": 0.00042840600144700147, "search_s": 0.0006142570018710103, "certificate": {"method": "finite-group-longitude", "verdict": "inequivalent", "pair": [[4, [1, 1, -2, 1, -2, 1, 3, -2, -2, 3, 3]], [4, [1, 1, 1, 2, -1, -1, 3, -2, 3, -2, 3, 3, -2]]], "target": {"generators": [[1, 0, 2, 3, 4], [1, 2, 3, 4, 0]], "meridian": [1, 2, 3, 0, 4]}, "polynomials": [[[[0, 1, 2, 3, 4], 17], [[2, 3, 0, 1, 4], 4]], [[[0, 1, 2, 3, 4], 13], [[2, 3, 0, 1, 4], 4]]]}, "replay_s": 0.0009475699989707209}
+{"id": "tie-11a_24-11a_26", "name": "S5.4-1", "class_size": 30, "target_setup_s": 0.00042840600144700147, "search_s": 0.00037475599674507976, "certificate": {"method": "finite-group-longitude", "verdict": "inequivalent", "pair": [[4, [1, 1, 1, 2, -1, -1, 3, -2, -2, 3, -2, 3, -2]], [4, [1, 1, 3, -2, 3, -2, -2, 3, 1, -2, -2]]], "target": {"generators": [[1, 0, 2, 3, 4], [1, 2, 3, 4, 0]], "meridian": [1, 2, 3, 0, 4]}, "polynomials": [[[[0, 1, 2, 3, 4], 5], [[2, 3, 0, 1, 4], 4]], [[[0, 1, 2, 3, 4], 5]]]}, "replay_s": 0.0007322250021388754}
+{"id": "tie-11a_44-11a_47", "name": "S5.4-1", "class_size": 30, "target_setup_s": 0.00042840600144700147, "search_s": 0.0030604459971073084, "certificate": {"method": "finite-group-longitude", "verdict": "inequivalent", "pair": [[4, [-1, -1, -1, -1, -2, -2, 1, 3, 2, 2, 2, 3, 3]], [4, [1, 1, -2, -2, 1, 3, -2, -2, -2, 3, 3]]], "target": {"generators": [[1, 0, 2, 3, 4], [1, 2, 3, 4, 0]], "meridian": [1, 2, 3, 0, 4]}, "polynomials": [[[[0, 1, 2, 3, 4], 29], [[2, 3, 0, 1, 4], 16]], [[[0, 1, 2, 3, 4], 25], [[2, 3, 0, 1, 4], 20]]]}, "replay_s": 0.0034611000010045245}
+{"id": "tie-11a_57-11a_231", "name": "S5.4-1", "class_size": 30, "target_setup_s": 0.00042840600144700147, "search_s": 0.0037013140026829205, "certificate": {"method": "finite-group-longitude", "verdict": "inequivalent", "pair": [[4, [-1, -1, -1, -1, 2, 2, 1, 3, -2, -2, -2, 3, 3]], [4, [1, 1, -2, -2, -2, 1, 3, -2, -2, -2, 3]]], "target": {"generators": [[1, 0, 2, 3, 4], [1, 2, 3, 4, 0]], "meridian": [1, 2, 3, 0, 4]}, "polynomials": [[[[0, 1, 2, 3, 4], 29], [[2, 3, 0, 1, 4], 16]], [[[0, 1, 2, 3, 4], 25], [[2, 3, 0, 1, 4], 20]]]}, "replay_s": 0.0043004569997719955}
+{"id": "tie-11a_252-11a_254", "name": "S5.4-1", "class_size": 30, "target_setup_s": 0.00042840600144700147, "search_s": 0.00043284300045343116, "certificate": {"method": "finite-group-longitude", "verdict": "inequivalent", "pair": [[4, [-1, -3, 2, 2, 2, -3, -1, 2, 2, -1, 2]], [4, [1, 1, 1, 1, -3, 2, -3, 2, 2, -3, -1, -2, -2]]], "target": {"generators": [[1, 0, 2, 3, 4], [1, 2, 3, 4, 0]], "meridian": [1, 2, 3, 0, 4]}, "polynomials": [[[[0, 1, 2, 3, 4], 1], [[2, 3, 0, 1, 4], 4]], [[[0, 1, 2, 3, 4], 1], [[2, 3, 0, 1, 4], 8]]]}, "replay_s": 0.0008816100016701967}
+{"id": "tie-11n_35-11n_43", "name": "S5.4-1", "class_size": 30, "target_setup_s": 0.00042840600144700147, "search_s": 0.000730531999579398, "certificate": {"method": "finite-group-longitude", "verdict": "inequivalent", "pair": [[4, [1, 1, -2, 1, -2, 1, 3, 2, 2, 3, 3]], [4, [1, 1, 3, 2, 2, 2, 3, 1, -2, 1, -2]]], "target": {"generators": [[1, 0, 2, 3, 4], [1, 2, 3, 4, 0]], "meridian": [1, 2, 3, 0, 4]}, "polynomials": [[[[0, 1, 2, 3, 4], 17], [[2, 3, 0, 1, 4], 12]], [[[0, 1, 2, 3, 4], 17], [[2, 3, 0, 1, 4], 4]]]}, "replay_s": 0.0010925179994956125}
+{"id": "tie-11n_39-11n_45", "name": "S5.4-1", "class_size": 30, "target_setup_s": 0.00042840600144700147, "search_s": 0.0007204060020740144, "certificate": {"method": "finite-group-longitude", "verdict": "inequivalent", "pair": [[4, [1, 1, 1, 2, -1, -1, -3, 2, 2, -3, 2, -3, -2]], [4, [1, 1, -2, -2, 1, -3, 2, 2, -3, 2, -3]]], "target": {"generators": [[1, 0, 2, 3, 4], [1, 2, 3, 4, 0]], "meridian": [1, 2, 3, 0, 4]}, "polynomials": [[[[0, 1, 2, 3, 4], 13], [[2, 3, 0, 1, 4], 8]], [[[0, 1, 2, 3, 4], 13], [[2, 3, 0, 1, 4], 16]]]}, "replay_s": 0.0010512560002098326}
+{"id": "tie-11n_40-11n_46", "name": "S5.4-1", "class_size": 30, "target_setup_s": 0.00042840600144700147, "search_s": 0.0003210640024917666, "certificate": null}
+{"id": "tie-11n_41-11n_47", "name": "S5.4-1", "class_size": 30, "target_setup_s": 0.00042840600144700147, "search_s": 0.0005746770002588164, "certificate": {"method": "finite-group-longitude", "verdict": "inequivalent", "pair": [[4, [-1, 3, 2, 2, 2, 3, -1, 2, 2, -1, 2]], [4, [1, 1, -3, 2, -3, 2, 2, -3, 1, 2, 2]]], "target": {"generators": [[1, 0, 2, 3, 4], [1, 2, 3, 4, 0]], "meridian": [1, 2, 3, 0, 4]}, "polynomials": [[[[0, 1, 2, 3, 4], 13], [[2, 3, 0, 1, 4], 4]], [[[0, 1, 2, 3, 4], 17], [[2, 3, 0, 1, 4], 4]]]}, "replay_s": 0.001076864999049576}
+{"id": "tie-11n_73-11n_74", "name": "S5.4-1", "class_size": 30, "target_setup_s": 0.00042840600144700147, "search_s": 0.004085242999281036, "certificate": {"method": "finite-group-longitude", "verdict": "inequivalent", "pair": [[4, [1, 1, -2, -2, 1, -3, 2, 2, 2, -3, -3]], [4, [1, 1, 1, 1, -2, -2, -1, 3, -2, -2, -2, 3, 3]]], "target": {"generators": [[1, 0, 2, 3, 4], [1, 2, 3, 4, 0]], "meridian": [1, 2, 3, 0, 4]}, "polynomials": [[[[0, 1, 2, 3, 4], 29], [[2, 3, 0, 1, 4], 16]], [[[0, 1, 2, 3, 4], 25], [[2, 3, 0, 1, 4], 20]]]}, "replay_s": 0.0047445169984712265}
+{"id": "tie-11n_151-11n_152", "name": "S5.4-1", "class_size": 30, "target_setup_s": 0.00042840600144700147, "search_s": 0.0006021079971105792, "certificate": {"method": "finite-group-longitude", "verdict": "inequivalent", "pair": [[4, [1, 1, 1, 1, 3, 3, -2, 3, -2, 3, -1, -2, -2]], [4, [1, 1, -2, 1, -2, 1, -3, 2, 2, 2, -3]]], "target": {"generators": [[1, 0, 2, 3, 4], [1, 2, 3, 4, 0]], "meridian": [1, 2, 3, 0, 4]}, "polynomials": [[[[0, 1, 2, 3, 4], 5], [[2, 3, 0, 1, 4], 12]], [[[0, 1, 2, 3, 4], 1], [[2, 3, 0, 1, 4], 12]]]}, "replay_s": 0.0010600289970170707}
+{"id": "tie-11n_40-11n_46", "name": "PSL2(7).t0.s1", "class_size": 21, "target_setup_s": 0.0003200629980710801, "search_s": 0.00038282799869193695, "certificate": null}
+{"id": "tie-11n_40-11n_46", "name": "PSL2(7).t2.s1", "class_size": 24, "target_setup_s": 0.00031210000088321976, "search_s": 0.00045483600115403533, "certificate": null}
+{"id": "tie-11n_40-11n_46", "name": "PSL2(7).t2.s3", "class_size": 24, "target_setup_s": 0.0003072040017286781, "search_s": 0.000375315998098813, "certificate": null}
+{"id": "tie-11n_40-11n_46", "name": "PSL2(7).t3.s1", "class_size": 42, "target_setup_s": 0.000811554000392789, "search_s": 0.0005269040011626203, "certificate": null}
+{"id": "tie-11n_40-11n_46", "name": "PSL2(7).t1.s1", "class_size": 56, "target_setup_s": 0.0008605779985373374, "search_s": 0.0005949179976596497, "certificate": null}
+{"id": "tie-11n_40-11n_46", "name": "S6.2-1-1-1-1", "class_size": 15, "target_setup_s": 0.00022822400205768645, "search_s": 0.0002378089993726462, "certificate": null}
+{"id": "tie-11n_40-11n_46", "name": "S6.2-2-2", "class_size": 15, "target_setup_s": 0.00017585500245331787, "search_s": 0.00019752800290007144, "certificate": null}
+{"id": "tie-11n_40-11n_46", "name": "S6.3-1-1-1", "class_size": 40, "target_setup_s": 0.0005993839986331295, "search_s": 0.0017087679989344906, "certificate": null}
+{"id": "tie-11n_40-11n_46", "name": "S6.3-3", "class_size": 40, "target_setup_s": 0.0006314120000752155, "search_s": 0.0016411149990744889, "certificate": null}
+{"id": "tie-11n_40-11n_46", "name": "S6.2-2-1-1", "class_size": 45, "target_setup_s": 0.000609350001468556, "search_s": 0.000924994998058537, "certificate": null}
+{"id": "tie-11n_40-11n_46", "name": "S6.4-1-1", "class_size": 90, "target_setup_s": 0.0016440399995190091, "search_s": 0.001084526000340702, "certificate": null}
+{"id": "tie-11n_40-11n_46", "name": "S6.4-2", "class_size": 90, "target_setup_s": 0.001989841999602504, "search_s": 0.0014914200000930578, "certificate": null}
+{"id": "tie-11n_40-11n_46", "name": "S6.3-2-1", "class_size": 120, "target_setup_s": 0.0023890640004538, "search_s": 0.0018996560029336251, "certificate": {"method": "finite-group-longitude", "verdict": "inequivalent", "pair": [[4, [1, 3, 2, 2, 2, 3, 1, -2, -2, 1, -2]], [4, [1, 1, 3, -2, 3, -2, -2, 3, 1, 2, 2]]], "target": {"generators": [[1, 0, 2, 3, 4, 5], [1, 2, 3, 4, 5, 0]], "meridian": [1, 2, 0, 4, 3, 5]}, "polynomials": [[[[0, 1, 2, 3, 4, 5], 1], [[2, 0, 1, 3, 4, 5], 6]], [[[0, 1, 2, 3, 4, 5], 1]]]}, "replay_s": 0.004269159999239491}

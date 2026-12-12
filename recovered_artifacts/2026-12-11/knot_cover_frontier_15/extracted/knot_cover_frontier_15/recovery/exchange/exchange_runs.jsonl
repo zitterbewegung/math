@@ -1,0 +1,12 @@
+{"id":"exchange-6_1","certificate":{"method":"four-braid-exchange","pair":[[4,[-1,-1,-2,1,3,-2,3]],[4,[-3,-3,-2,1,1,2,-1,3,-2]]],"moves":[{"alpha":[-1,-1,-2,1],"beta":[3,-2,3],"turns":-1,"conjugator":[]},{"alpha":[-2,1,1,2,-1],"beta":[3,-2,-3,-3],"turns":1,"conjugator":[-3,-3]}],"conjugator":[2,1,3,2,1,1,2,1,3,1,3,2,1,2,3],"verdict":"equivalent"},"discovery_ns":8159240,"replay_ns":211459,"status":"equivalent"}
+{"id":"exchange-7_2","certificate":null,"discovery_ns":3576135,"replay_ns":null,"status":"unknown"}
+{"id":"exchange-7_4","certificate":{"method":"four-braid-exchange","pair":[[4,[1,1,2,-1,2,2,3,-2,3]],[4,[3,3,2,1,1,2,-1,-3,2]]],"moves":[null,{"alpha":[2,1,1,2,-1],"beta":[-3,2,3,3],"turns":-1,"conjugator":[3,3]}],"conjugator":[1,2,3,1,2,1,2,1,3,2,1,1,2,1,3,1],"verdict":"equivalent"},"discovery_ns":1757131,"replay_ns":199731,"status":"equivalent"}
+{"id":"exchange-7_6","certificate":null,"discovery_ns":2718271,"replay_ns":null,"status":"unknown"}
+{"id":"exchange-7_7","certificate":{"method":"four-braid-exchange","pair":[[4,[1,-2,1,-2,3,-2,3]],[4,[-3,-3,-2,1,-2,1,3,2,2]]],"moves":[{"alpha":[1,-2,1],"beta":[-2,3,-2,3],"turns":-1,"conjugator":[]},{"alpha":[-2,1,-2,1],"beta":[3,2,2,-3,-3],"turns":-1,"conjugator":[-3,-3]}],"conjugator":[1,2,3,1,2,1,1,2,3,2,2,1,3,2,1,1,2,1,3,1,2,3,2,1,3,2,2,1,3,1,2,3,2,1,3,2,2,2],"verdict":"equivalent"},"discovery_ns":4351605,"replay_ns":240513,"status":"equivalent"}
+{"id":"exchange-8_4","certificate":null,"discovery_ns":228795,"replay_ns":null,"status":"unknown"}
+{"id":"exchange-8_6","certificate":null,"discovery_ns":2518029,"replay_ns":null,"status":"unknown"}
+{"id":"exchange-8_8","certificate":null,"discovery_ns":252891,"replay_ns":null,"status":"unknown"}
+{"id":"exchange-8_11","certificate":null,"discovery_ns":6143218,"replay_ns":null,"status":"unknown"}
+{"id":"exchange-8_13","certificate":null,"discovery_ns":303868,"replay_ns":null,"status":"unknown"}
+{"id":"exchange-8_14","certificate":null,"discovery_ns":250307,"replay_ns":null,"status":"unknown"}
+{"id":"exchange-8_15","certificate":null,"discovery_ns":184749,"replay_ns":null,"status":"unknown"}

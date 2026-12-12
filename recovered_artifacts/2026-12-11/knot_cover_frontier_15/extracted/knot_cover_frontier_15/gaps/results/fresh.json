@@ -1,0 +1,151 @@
+{
+  "panel": "fresh",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "cover_available": true,
+  "prep_s": 0.7315313200015225,
+  "seconds": 1,
+  "workers": 2,
+  "summary": {
+    "all": {
+      "after": {
+        "cases": 30,
+        "certified": 30,
+        "verdicts": {
+          "inequivalent": 20,
+          "equivalent": 10
+        },
+        "methods": {
+          "finite-group-longitude": 18,
+          "diagram-bridge": 10,
+          "cover-homology": 2
+        },
+        "seconds": 2.26398619000247,
+        "median_s": 0.0167328900006396,
+        "median_verified_replay_s": 0.006985446001635864,
+        "unknown": [],
+        "errors": []
+      },
+      "before": {
+        "cases": 30,
+        "certified": 12,
+        "verdicts": {
+          "equivalent": 10,
+          "inequivalent": 2
+        },
+        "methods": {
+          "diagram-bridge": 10,
+          "projective-class": 2
+        },
+        "seconds": 19.649848914010363,
+        "median_s": 1.004103325500182,
+        "median_verified_replay_s": 0.005874623997442541,
+        "unknown": [
+          "fresh-tie-12a_7-12a_14",
+          "fresh-tie-12a_44-12a_64",
+          "fresh-tie-12a_101-12a_115",
+          "fresh-tie-12a_36-12a_694",
+          "fresh-tie-12a_83-12a_397",
+          "fresh-tie-12a_48-12a_60",
+          "fresh-tie-12a_45-12a_65",
+          "fresh-tie-12a_91-12a_111",
+          "fresh-tie-12a_67-12a_136",
+          "fresh-tie-12a_5-12a_343",
+          "fresh-tie-12a_24-12a_299",
+          "fresh-tie-12a_30-12a_33",
+          "fresh-tie-12a_71-12a_416",
+          "fresh-tie-12a_13-12a_15",
+          "fresh-tie-12a_14-12a_417",
+          "fresh-tie-12a_81-12a_401",
+          "fresh-tie-12a_7-12a_417",
+          "fresh-tie-12a_59-12a_63"
+        ],
+        "errors": []
+      }
+    },
+    "fresh_independent_positive": {
+      "after": {
+        "cases": 10,
+        "certified": 10,
+        "verdicts": {
+          "equivalent": 10
+        },
+        "methods": {
+          "diagram-bridge": 10
+        },
+        "seconds": 1.369582328992692,
+        "median_s": 0.1607298399994761,
+        "median_verified_replay_s": 0.005679449501258205,
+        "unknown": [],
+        "errors": []
+      },
+      "before": {
+        "cases": 10,
+        "certified": 10,
+        "verdicts": {
+          "equivalent": 10
+        },
+        "methods": {
+          "diagram-bridge": 10
+        },
+        "seconds": 1.3928151290019741,
+        "median_s": 0.16995441899962316,
+        "median_verified_replay_s": 0.005456798999148305,
+        "unknown": [],
+        "errors": []
+      }
+    },
+    "fresh_twelve_crossing_tie": {
+      "after": {
+        "cases": 20,
+        "certified": 20,
+        "verdicts": {
+          "inequivalent": 20
+        },
+        "methods": {
+          "finite-group-longitude": 18,
+          "cover-homology": 2
+        },
+        "seconds": 0.8944038610097778,
+        "median_s": 0.012418654501743731,
+        "median_verified_replay_s": 0.008222857000873773,
+        "unknown": [],
+        "errors": []
+      },
+      "before": {
+        "cases": 20,
+        "certified": 2,
+        "verdicts": {
+          "inequivalent": 2
+        },
+        "methods": {
+          "projective-class": 2
+        },
+        "seconds": 18.25703378500839,
+        "median_s": 1.0058164245019725,
+        "median_verified_replay_s": 0.02656922099959047,
+        "unknown": [
+          "fresh-tie-12a_7-12a_14",
+          "fresh-tie-12a_44-12a_64",
+          "fresh-tie-12a_101-12a_115",
+          "fresh-tie-12a_36-12a_694",
+          "fresh-tie-12a_83-12a_397",
+          "fresh-tie-12a_48-12a_60",
+          "fresh-tie-12a_45-12a_65",
+          "fresh-tie-12a_91-12a_111",
+          "fresh-tie-12a_67-12a_136",
+          "fresh-tie-12a_5-12a_343",
+          "fresh-tie-12a_24-12a_299",
+          "fresh-tie-12a_30-12a_33",
+          "fresh-tie-12a_71-12a_416",
+          "fresh-tie-12a_13-12a_15",
+          "fresh-tie-12a_14-12a_417",
+          "fresh-tie-12a_81-12a_401",
+          "fresh-tie-12a_7-12a_417",
+          "fresh-tie-12a_59-12a_63"
+        ],
+        "errors": []
+      }
+    }
+  }
+}

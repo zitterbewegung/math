@@ -1,0 +1,1591 @@
+{
+  "versions": {
+    "regina": "7.4.1",
+    "snappy": "3.3.2",
+    "spherogram": "2.4.1",
+    "low-index": "1.3",
+    "sympy": "1.14.0"
+  },
+  "observations": [
+    {
+      "p": 2,
+      "q": 3,
+      "first_homology_distinction_theorem": 2,
+      "first_cover_count_distinction_theorem": 3,
+      "also_verified_from_raw_braid": true,
+      "observations": [
+        {
+          "degree": 2,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                3,
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 3,
+          "covers": 2,
+          "spectrum": [
+            [
+              [
+                0,
+                0
+              ],
+              1
+            ],
+            [
+              [
+                2,
+                2,
+                0
+              ],
+              1
+            ]
+          ]
+        }
+      ],
+      "cyclic_checks": [
+        {
+          "degree": 2,
+          "factors": [
+            3,
+            0
+          ]
+        },
+        {
+          "degree": 3,
+          "factors": [
+            2,
+            2,
+            0
+          ]
+        },
+        {
+          "degree": 4,
+          "factors": [
+            3,
+            0
+          ]
+        },
+        {
+          "degree": 5,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 6,
+          "factors": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "degree": 7,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 8,
+          "factors": [
+            3,
+            0
+          ]
+        },
+        {
+          "degree": 9,
+          "factors": [
+            2,
+            2,
+            0
+          ]
+        },
+        {
+          "degree": 10,
+          "factors": [
+            3,
+            0
+          ]
+        },
+        {
+          "degree": 11,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 12,
+          "factors": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "degree": 13,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 14,
+          "factors": [
+            3,
+            0
+          ]
+        },
+        {
+          "degree": 15,
+          "factors": [
+            2,
+            2,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "q": 5,
+      "first_homology_distinction_theorem": 3,
+      "first_cover_count_distinction_theorem": 5,
+      "also_verified_from_raw_braid": true,
+      "observations": [
+        {
+          "degree": 2,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 3,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                5,
+                5,
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 4,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 5,
+          "covers": 5,
+          "spectrum": [
+            [
+              [
+                3,
+                0,
+                0,
+                0
+              ],
+              4
+            ],
+            [
+              [
+                3,
+                3,
+                3,
+                3,
+                0
+              ],
+              1
+            ]
+          ]
+        }
+      ],
+      "cyclic_checks": [
+        {
+          "degree": 2,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 3,
+          "factors": [
+            5,
+            5,
+            0
+          ]
+        },
+        {
+          "degree": 4,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 5,
+          "factors": [
+            3,
+            3,
+            3,
+            3,
+            0
+          ]
+        },
+        {
+          "degree": 6,
+          "factors": [
+            5,
+            5,
+            0
+          ]
+        },
+        {
+          "degree": 7,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 8,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 9,
+          "factors": [
+            5,
+            5,
+            0
+          ]
+        },
+        {
+          "degree": 10,
+          "factors": [
+            3,
+            3,
+            3,
+            3,
+            0
+          ]
+        },
+        {
+          "degree": 11,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 12,
+          "factors": [
+            5,
+            5,
+            0
+          ]
+        },
+        {
+          "degree": 13,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 14,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 15,
+          "factors": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "p": 4,
+      "q": 9,
+      "first_homology_distinction_theorem": 2,
+      "first_cover_count_distinction_theorem": 3,
+      "also_verified_from_raw_braid": true,
+      "observations": [
+        {
+          "degree": 2,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                9,
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 3,
+          "covers": 2,
+          "spectrum": [
+            [
+              [
+                2,
+                0,
+                0
+              ],
+              1
+            ],
+            [
+              [
+                4,
+                4,
+                0
+              ],
+              1
+            ]
+          ]
+        }
+      ],
+      "cyclic_checks": [
+        {
+          "degree": 2,
+          "factors": [
+            9,
+            0
+          ]
+        },
+        {
+          "degree": 3,
+          "factors": [
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "degree": 4,
+          "factors": [
+            9,
+            9,
+            9,
+            0
+          ]
+        },
+        {
+          "degree": 5,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 6,
+          "factors": [
+            2,
+            6,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "degree": 7,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 8,
+          "factors": [
+            9,
+            9,
+            9,
+            0
+          ]
+        },
+        {
+          "degree": 9,
+          "factors": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "degree": 10,
+          "factors": [
+            9,
+            0
+          ]
+        },
+        {
+          "degree": 11,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 12,
+          "factors": [
+            3,
+            3,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "degree": 13,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 14,
+          "factors": [
+            9,
+            0
+          ]
+        },
+        {
+          "degree": 15,
+          "factors": [
+            4,
+            4,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "p": 9,
+      "q": 25,
+      "first_homology_distinction_theorem": 3,
+      "first_cover_count_distinction_theorem": 5,
+      "also_verified_from_raw_braid": true,
+      "observations": [
+        {
+          "degree": 2,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 3,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                25,
+                25,
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 4,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 5,
+          "covers": 5,
+          "spectrum": [
+            [
+              [
+                3,
+                9,
+                0,
+                0,
+                0
+              ],
+              4
+            ],
+            [
+              [
+                9,
+                9,
+                9,
+                9,
+                0
+              ],
+              1
+            ]
+          ]
+        }
+      ],
+      "cyclic_checks": [
+        {
+          "degree": 2,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 3,
+          "factors": [
+            25,
+            25,
+            0
+          ]
+        },
+        {
+          "degree": 4,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 5,
+          "factors": [
+            9,
+            9,
+            9,
+            9,
+            0
+          ]
+        },
+        {
+          "degree": 6,
+          "factors": [
+            25,
+            25,
+            0
+          ]
+        },
+        {
+          "degree": 7,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 8,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 9,
+          "factors": [
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            0
+          ]
+        },
+        {
+          "degree": 10,
+          "factors": [
+            9,
+            9,
+            9,
+            9,
+            0
+          ]
+        },
+        {
+          "degree": 11,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 12,
+          "factors": [
+            25,
+            25,
+            0
+          ]
+        },
+        {
+          "degree": 13,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 14,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 15,
+          "factors": [
+            3,
+            3,
+            15,
+            15,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "p": 5,
+      "q": 7,
+      "first_homology_distinction_theorem": 5,
+      "first_cover_count_distinction_theorem": 7,
+      "also_verified_from_raw_braid": true,
+      "observations": [
+        {
+          "degree": 2,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 3,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 4,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 5,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                7,
+                7,
+                7,
+                7,
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 6,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 7,
+          "covers": 73,
+          "spectrum": [
+            [
+              [
+                5,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              72
+            ],
+            [
+              [
+                5,
+                5,
+                5,
+                5,
+                5,
+                5,
+                0
+              ],
+              1
+            ]
+          ]
+        }
+      ],
+      "cyclic_checks": [
+        {
+          "degree": 2,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 3,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 4,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 5,
+          "factors": [
+            7,
+            7,
+            7,
+            7,
+            0
+          ]
+        },
+        {
+          "degree": 6,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 7,
+          "factors": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            0
+          ]
+        },
+        {
+          "degree": 8,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 9,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 10,
+          "factors": [
+            7,
+            7,
+            7,
+            7,
+            0
+          ]
+        },
+        {
+          "degree": 11,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 12,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 13,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 14,
+          "factors": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            0
+          ]
+        },
+        {
+          "degree": 15,
+          "factors": [
+            7,
+            7,
+            7,
+            7,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "p": 7,
+      "q": 11,
+      "first_homology_distinction_theorem": 7,
+      "first_cover_count_distinction_theorem": 11,
+      "also_verified_from_raw_braid": true,
+      "observations": [
+        {
+          "degree": 2,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 3,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 4,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 5,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 6,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 7,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                11,
+                11,
+                11,
+                11,
+                11,
+                11,
+                0
+              ],
+              1
+            ]
+          ]
+        }
+      ],
+      "cyclic_checks": [
+        {
+          "degree": 2,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 3,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 4,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 5,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 6,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 7,
+          "factors": [
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            0
+          ]
+        },
+        {
+          "degree": 8,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 9,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 10,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 11,
+          "factors": [
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            0
+          ]
+        },
+        {
+          "degree": 12,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 13,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 14,
+          "factors": [
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            0
+          ]
+        },
+        {
+          "degree": 15,
+          "factors": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "p": 7,
+      "q": 13,
+      "first_homology_distinction_theorem": 7,
+      "first_cover_count_distinction_theorem": 13,
+      "also_verified_from_raw_braid": true,
+      "observations": [
+        {
+          "degree": 2,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 3,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 4,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 5,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 6,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 7,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                13,
+                13,
+                13,
+                13,
+                13,
+                13,
+                0
+              ],
+              1
+            ]
+          ]
+        }
+      ],
+      "cyclic_checks": [
+        {
+          "degree": 2,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 3,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 4,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 5,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 6,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 7,
+          "factors": [
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            0
+          ]
+        },
+        {
+          "degree": 8,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 9,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 10,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 11,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 12,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 13,
+          "factors": [
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            0
+          ]
+        },
+        {
+          "degree": 14,
+          "factors": [
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            0
+          ]
+        },
+        {
+          "degree": 15,
+          "factors": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "p": 11,
+      "q": 13,
+      "first_homology_distinction_theorem": 11,
+      "first_cover_count_distinction_theorem": 13,
+      "also_verified_from_raw_braid": true,
+      "observations": [
+        {
+          "degree": 2,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 3,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 4,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 5,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 6,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 7,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        }
+      ],
+      "cyclic_checks": [
+        {
+          "degree": 2,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 3,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 4,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 5,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 6,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 7,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 8,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 9,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 10,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 11,
+          "factors": [
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            0
+          ]
+        },
+        {
+          "degree": 12,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 13,
+          "factors": [
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            0
+          ]
+        },
+        {
+          "degree": 14,
+          "factors": [
+            0
+          ]
+        },
+        {
+          "degree": 15,
+          "factors": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "p": 25,
+      "q": 49,
+      "first_homology_distinction_theorem": 5,
+      "first_cover_count_distinction_theorem": 7,
+      "also_verified_from_raw_braid": false,
+      "observations": [
+        {
+          "degree": 2,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 3,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 4,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 5,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                49,
+                49,
+                49,
+                49,
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 6,
+          "covers": 1,
+          "spectrum": [
+            [
+              [
+                0
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 7,
+          "covers": 73,
+          "spectrum": [
+            [
+              [
+                5,
+                25,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              72
+            ],
+            [
+              [
+                25,
+                25,
+                25,
+                25,
+                25,
+                25,
+                0
+              ],
+              1
+            ]
+          ]
+        }
+      ],
+      "cyclic_checks": []
+    }
+  ]
+}

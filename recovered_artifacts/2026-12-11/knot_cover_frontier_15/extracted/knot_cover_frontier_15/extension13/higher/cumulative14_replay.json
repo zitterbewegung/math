@@ -1,0 +1,12 @@
+{
+  "endpoints": 26,
+  "matched_by_degree": {
+    "2": 26,
+    "3": 26,
+    "4": 26,
+    "5": 26,
+    "6": 26,
+    "7": 26
+  },
+  "pending_in_census_ledger": []
+}
